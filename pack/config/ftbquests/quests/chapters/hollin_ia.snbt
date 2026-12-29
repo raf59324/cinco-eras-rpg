@@ -1,0 +1,173 @@
+{
+	id: "01BDCB26FD535BF1"
+	filename: "hollin_ia"
+	group: ""
+	order_index: 5
+	icon: { count: 1, id: "hollin_asedio:nucleo_del_regente" }
+	default_quest_shape: "rsquare"
+	default_hide_dependency_lines: false
+	quest_links: [ ]
+	images: [ ]
+	quests: [
+		{
+			id: "0077D38539FDD8CE"
+			x: 0.00d
+			y: -1.00d
+			icon: { count: 1, id: "cbbees:mechanical_bee" }
+			tasks: [
+				{ id: "0EE78C6DF5E0EEDB", type: "item", item: { count: 1, id: "cbbees:mechanical_bee" }, count: 4L }
+				{ id: "0CADD4870CEE9067", type: "item", item: { count: 1, id: "cbbees:mechanical_beehive" } }
+			]
+			rewards: [
+				{ id: "01D1E6F7320992B5", type: "item", item: { count: 1, id: "cbbees:rapid_wings" } }
+			]
+		}
+		{
+			id: "0F61797CA6124E50"
+			x: 2.00d
+			y: -2.25d
+			icon: { count: 1, id: "computercraft:turtle_advanced" }
+			dependencies: ["0077D38539FDD8CE"]
+			tasks: [
+				{ id: "0BC941BCB34797D0", type: "item", item: { count: 1, id: "computercraft:turtle_advanced" }, count: 4L }
+			]
+			rewards: [
+				{ id: "0DA3BFB6C9D2CAB9", type: "item", item: { count: 1, id: "minecraft:diamond_pickaxe" }, count: 2 }
+				{ id: "0E617F639AC0F9C4", type: "item", item: { count: 1, id: "computercraft:wireless_modem_advanced" }, count: 2 }
+				{ id: "0A1DC11060FE5642", type: "xp_levels", xp_levels: 5 }
+			]
+		}
+		{
+			id: "0381AD2E3D37E146"
+			x: 0.00d
+			y: 1.00d
+			icon: { count: 1, id: "hollin_metales:bloque_de_acero_vivo" }
+			tasks: [
+				{ id: "02658E3313922D71", type: "item", item: { count: 1, id: "hollin_metales:bloque_de_acero_vivo" } }
+				{ id: "0B0F3F00563B332C", type: "item", item: { count: 1, id: "hollin_metales:bloque_de_estelio" } }
+			]
+			rewards: [
+				{ id: "099352CDA35E03B1", type: "xp_levels", xp_levels: 5 }
+			]
+		}
+		{
+			id: "073707F933FED31C"
+			x: 2.00d
+			y: 0.75d
+			icon: { count: 1, id: "minecraft:dragon_egg" }
+			dependencies: ["0381AD2E3D37E146"]
+			tasks: [
+				{ id: "0C2703BAC9E54FAB", type: "item", item: { count: 1, id: "minecraft:dragon_egg" } }
+			]
+			rewards: [
+				{ id: "0E2FB10A9E5E8DDC", type: "item", item: { count: 1, id: "minecraft:dragon_breath" }, count: 8 }
+				{ id: "0ABD4962BB4FD3F8", type: "xp_levels", xp_levels: 5 }
+			]
+		}
+		{
+			id: "0DA503832331E3E5"
+			x: 2.00d
+			y: -0.75d
+			icon: { count: 1, id: "hollin_asedio:torreta_de_vapor" }
+			dependencies: ["0077D38539FDD8CE"]
+			tasks: [
+				{ id: "072B673D358BABB0", type: "item", item: { count: 1, id: "hollin_asedio:torreta_de_vapor" }, count: 8L }
+				{ id: "09578B92FA05001D", type: "item", item: { count: 1, id: "hollin_asedio:remache_de_ascua" }, count: 64L }
+			]
+			rewards: [
+				{ id: "025DD500D89AD69B", type: "item", item: { count: 1, id: "hollin_asedio:remache_de_ascua" }, count: 64 }
+			]
+		}
+		{
+			id: "085165E5200FB217"
+			x: 2.00d
+			y: 2.25d
+			icon: { count: 1, id: "hollin:corona" }
+			dependencies: ["0381AD2E3D37E146"]
+			tasks: [
+				{ id: "08E728B6ECEC8302", type: "item", item: { count: 1, id: "hollin:monolito" }, count: 4L }
+				{ id: "0F577D4DB0323702", type: "item", item: { count: 1, id: "hollin:corona" }, count: 4L }
+			]
+			rewards: [
+				{ id: "087DBD481AF8F737", type: "item", item: { count: 1, id: "hollin:ascua_viva" }, count: 16 }
+				{ id: "0B41F8C7EE5DDA27", type: "xp_levels", xp_levels: 8 }
+			]
+		}
+		{
+			id: "012774CB28FD65A4"
+			x: 0.00d
+			y: -2.75d
+			icon: { count: 1, id: "hollin_ruinas:filtro_de_sculk" }
+			tasks: [
+				{ id: "0D2BD9992ABA92BB", type: "dimension", dimension: "deeperdarker:otherside" }
+				{ id: "074BBDD567ABE9DB", type: "item", item: { count: 1, id: "hollin_ruinas:filtro_de_sculk" } }
+			]
+			rewards: [
+				{ id: "01C77AC57CB1EBE8", type: "item", item: { count: 1, id: "minecraft:experience_bottle" }, count: 32 }
+				{ id: "08E38A0870235EF1", type: "item", item: { count: 1, id: "hollin:ascua_viva" }, count: 8 }
+			]
+		}
+		{
+			id: "04C1479355C66C38"
+			x: 0.00d
+			y: 3.75d
+			icon: { count: 1, id: "creatingspace:rocket_engine" }
+			tasks: [
+				{ id: "0B9917500F3C705C", type: "dimension", dimension: "creatingspace:earth_orbit" }
+			]
+			rewards: [
+				{ id: "0B1D79D74304E200", type: "item", item: { count: 1, id: "creatingspace:cryogenic_tank" }, count: 2 }
+				{ id: "0A29992F5F0AD6ED", type: "xp_levels", xp_levels: 6 }
+			]
+		}
+		{
+			id: "0B9F8DE2BBA9EBAA"
+			x: 2.00d
+			y: 3.75d
+			icon: { count: 1, id: "creatingspace:basic_spacesuit_helmet" }
+			dependencies: ["04C1479355C66C38"]
+			tasks: [
+				{ id: "02F594ED316A94CE", type: "item", item: { count: 1, id: "creatingspace:basic_spacesuit_helmet" } }
+				{ id: "05D3C426BA3AB6AE", type: "item", item: { count: 1, id: "creatingspace:copper_oxygen_backtank" } }
+				{ id: "07CFABC287F8DBA3", type: "dimension", dimension: "creatingspace:the_moon" }
+			]
+			rewards: [
+				{ id: "008FC98642D2C35B", type: "item", item: { count: 1, id: "creatingspace:oxygen_sealer" } }
+				{ id: "037B554E59AAADA5", type: "item", item: { count: 1, id: "creatingspace:space_food" }, count: 16 }
+				{ id: "0D413965FC73D3D3", type: "xp_levels", xp_levels: 6 }
+			]
+		}
+		{
+			id: "0C13A2A6FFACA5E4"
+			x: 4.00d
+			y: 3.75d
+			icon: { count: 1, id: "hollin_ruinas:nucleo_de_memoria" }
+			dependencies: ["0B9F8DE2BBA9EBAA"]
+			tasks: [
+				{ id: "061FBD2331EFB4BF", type: "advancement", advancement: "hollin_ruinas:refugio", criterion: "" }
+				{ id: "086942D84743A138", type: "item", item: { count: 1, id: "hollin_ruinas:nucleo_de_memoria" } }
+			]
+			rewards: [
+				{ id: "04511DA505730708", type: "item", item: { count: 1, id: "hollin_metales:lingote_de_acero_vivo" }, count: 6 }
+				{ id: "0881398B3AD82AE0", type: "item", item: { count: 1, id: "minecraft:enchanted_golden_apple" } }
+				{ id: "0B55837E23527EAF", type: "xp_levels", xp_levels: 10 }
+			]
+		}
+		{
+			id: "0E21C6D97DAB6D51"
+			x: 6.00d
+			y: 0.00d
+			icon: { count: 1, id: "hollin_asedio:nucleo_del_regente" }
+			dependencies: ["073707F933FED31C", "0DA503832331E3E5", "085165E5200FB217", "0C13A2A6FFACA5E4"]
+			tasks: [
+				{ id: "09F5D72B4182928E", type: "kill", entity: "hollin_asedio:regente", value: 1L }
+			]
+			rewards: [
+				{ id: "09DF7E9E8CB964A1", type: "item", item: { count: 1, id: "minecraft:netherite_block" } }
+				{ id: "0A33F81E0692C491", type: "xp_levels", xp_levels: 30 }
+			]
+			shape: "hexagon"
+			size: 1.5d
+		}
+	]
+}

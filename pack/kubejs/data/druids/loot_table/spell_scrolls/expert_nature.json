@@ -1,0 +1,45 @@
+{
+ "pools": [
+  {
+   "rolls": 1,
+   "entries": [
+    {
+     "type": "minecraft:item",
+     "name": "spell_engine:spell_scroll",
+     "functions": [
+      {
+       "function": "minecraft:set_components",
+       "components": {
+        "spell_engine:spell_container": {
+         "spell_ids": [
+          "druids:vine_whip"
+         ],
+         "max_spell_count": 1
+        },
+        "minecraft:rarity": "rare"
+       }
+      }
+     ]
+    },
+    {
+     "type": "minecraft:item",
+     "name": "spell_engine:spell_scroll",
+     "functions": [
+      {
+       "function": "minecraft:set_components",
+       "components": {
+        "spell_engine:spell_container": {
+         "spell_ids": [
+          "druids:mass_entanglement"
+         ],
+         "max_spell_count": 1
+        },
+        "minecraft:rarity": "epic"
+       }
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

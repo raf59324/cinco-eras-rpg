@@ -1,0 +1,106 @@
+{
+	id: "087BC12512CC8508"
+	filename: "hollin_inicio"
+	group: ""
+	order_index: 0
+	icon: { count: 1, id: "hollin:gran_proyecto" }
+	default_quest_shape: "rsquare"
+	default_hide_dependency_lines: false
+	quest_links: [ ]
+	images: [ ]
+	quests: [
+		{
+			id: "084D06B342B39B62"
+			x: 0.00d
+			y: 0.00d
+			icon: { count: 1, id: "hollin:gran_proyecto" }
+			tasks: [
+				{ id: "0BFD3E2CC6445906", type: "checkmark" }
+			]
+			rewards: [
+				{ id: "024DAFFF44ABD5D1", type: "item", item: { count: 1, id: "minecraft:bread" }, count: 8 }
+				{ id: "024F08C8D19A9A18", type: "xp_levels", xp_levels: 1 }
+			]
+		}
+		{
+			id: "0E5745FB301EAD70"
+			x: 2.00d
+			y: -1.50d
+			icon: { count: 1, id: "minecraft:clock" }
+			dependencies: ["084D06B342B39B62"]
+			tasks: [
+				{ id: "09235E326C6B15AF", type: "checkmark" }
+			]
+			rewards: [
+				{ id: "0D8BFBD2326FA85A", type: "item", item: { count: 1, id: "minecraft:campfire" }, count: 2 }
+			]
+		}
+		{
+			id: "03790F41E6AE9E12"
+			x: 2.00d
+			y: 0.00d
+			icon: { count: 1, id: "minecraft:brick" }
+			dependencies: ["084D06B342B39B62"]
+			tasks: [
+				{ id: "08A56CF75D78E378", type: "checkmark" }
+			]
+			rewards: [
+				{ id: "0F7979B56143C558", type: "xp_levels", xp_levels: 1 }
+			]
+		}
+		{
+			id: "0B19B3D0CB5A3B78"
+			x: 4.00d
+			y: 0.00d
+			icon: { count: 1, id: "hollin:gran_proyecto" }
+			dependencies: ["03790F41E6AE9E12"]
+			tasks: [
+				{ id: "092BD09F78E0259A", type: "item", item: { count: 1, id: "hollin:gran_proyecto" } }
+			]
+			rewards: [
+				{ id: "0D01959FB82C9C36", type: "item", item: { count: 1, id: "minecraft:torch" }, count: 32 }
+			]
+			shape: "hexagon"
+			size: 1.5d
+		}
+		{
+			id: "0607C95FCDD94058"
+			x: 6.00d
+			y: -1.00d
+			icon: { count: 1, id: "create:wrench" }
+			dependencies: ["0B19B3D0CB5A3B78"]
+			tasks: [
+				{ id: "040F392910FDE75D", type: "checkmark" }
+			]
+			rewards: [
+				{ id: "09ADED31AF100B85", type: "item", item: { count: 1, id: "minecraft:cooked_beef" }, count: 16 }
+			]
+		}
+		{
+			id: "08594237EDACEF3F"
+			x: 6.00d
+			y: 1.00d
+			icon: { count: 1, id: "minecraft:map" }
+			dependencies: ["0B19B3D0CB5A3B78"]
+			tasks: [
+				{ id: "0EDF9FB72FDB1A80", type: "checkmark" }
+			]
+			rewards: [
+				{ id: "0C297F235FE7BDB9", type: "item", item: { count: 1, id: "minecraft:spyglass" } }
+			]
+		}
+		{
+			id: "042B4EBBE26A7B1E"
+			x: 4.00d
+			y: 2.00d
+			icon: { count: 1, id: "hollin_metales:lingote_de_acero_vivo" }
+			dependencies: ["03790F41E6AE9E12"]
+			tasks: [
+				{ id: "0F5B7911A92F2D8F", type: "checkmark" }
+			]
+			rewards: [
+				{ id: "05A7A1E99408B038", type: "xp_levels", xp_levels: 2 }
+			]
+		}
+	]
+}

@@ -1,0 +1,7 @@
+{
+ "access": "MAGIC",
+ "spell_ids": [
+  "rpg_series:ground_slam",
+  "mrpg_lib:dragonclaw_melee"
+ ]
+}

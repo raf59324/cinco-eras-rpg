@@ -1,0 +1,8 @@
+{
+  "id": "cryptic_eye",
+  "rarity": "epic",
+  "loot_to_inject_id": "hollin_ruinas:ojos/cryptic_eye",
+  "loot_tables_id": [
+    "mebahelcreaturesdwarven:chests/dwemer_ruin_epic"
+  ]
+}

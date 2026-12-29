@@ -1,0 +1,190 @@
+{
+	id: "05DDC08FFA8E4850"
+	filename: "hollin_gusto"
+	group: ""
+	order_index: 17
+	icon: { count: 1, id: "exposure:camera" }
+	default_quest_shape: "rsquare"
+	default_hide_dependency_lines: false
+	quest_links: [ ]
+	images: [ ]
+	quests: [
+		{
+			id: "0B81FDC8A8A2F342"
+			x: 0.00d
+			y: -2.25d
+			icon: { count: 1, id: "twilightforest:magic_map" }
+			tasks: [
+				{ id: "0B91A117A415F84E", type: "dimension", dimension: "twilightforest:twilight_forest" }
+			]
+			rewards: [
+				{ id: "0E55B9704C9AF492", type: "item", item: { count: 1, id: "minecraft:golden_carrot" }, count: 8 }
+				{ id: "0D5D11828203151B", type: "xp_levels", xp_levels: 3 }
+			]
+		}
+		{
+			id: "052FC7EDFF97957B"
+			x: 1.50d
+			y: -2.25d
+			icon: { count: 1, id: "exposure:camera" }
+			tasks: [
+				{ id: "0F35FFAF26AF315F", type: "item", item: { count: 1, id: "exposure:camera" } }
+			]
+			rewards: [
+				{ id: "072F1BB00AA998EB", type: "item", item: { count: 1, id: "exposure:color_film" }, count: 4 }
+				{ id: "00EF2780C53E6C1A", type: "item", item: { count: 1, id: "exposure:album" } }
+			]
+		}
+		{
+			id: "08D7E84431B24070"
+			x: 3.00d
+			y: -2.25d
+			icon: { count: 1, id: "vinery:fermentation_barrel" }
+			tasks: [
+				{ id: "00E535E74F46136E", type: "item", item: { count: 1, id: "vinery:grapevine_pot" } }
+				{ id: "0B511116962A5596", type: "item", item: { count: 1, id: "vinery:fermentation_barrel" } }
+			]
+			rewards: [
+				{ id: "022D2F01881231D9", type: "item", item: { count: 1, id: "vinery:wine_bottle" }, count: 8 }
+			]
+		}
+		{
+			id: "091B51BCFA0484E7"
+			x: 4.50d
+			y: -2.25d
+			icon: { count: 1, id: "comforts:sleeping_bag_red" }
+			tasks: [
+				{ id: "08B355F73CFAE21D", type: "item", item: { count: 1, id: "comforts:sleeping_bag_white" } }
+			]
+			rewards: [
+				{ id: "04A7D8CF948A08A3", type: "item", item: { count: 1, id: "minecraft:phantom_membrane" }, count: 2 }
+			]
+		}
+		{
+			id: "0961373A2EBBA7D7"
+			x: 0.00d
+			y: -0.75d
+			icon: { count: 1, id: "create:schematicannon" }
+			tasks: [
+				{ id: "069B9C72F135D4A3", type: "item", item: { count: 1, id: "create:schematic_table" } }
+				{ id: "0003405BDB049D56", type: "item", item: { count: 1, id: "create:schematicannon" } }
+			]
+			rewards: [
+				{ id: "086DBA34AD4C2EC9", type: "item", item: { count: 1, id: "create:empty_schematic" }, count: 4 }
+				{ id: "0401FFE84A39BEAF", type: "item", item: { count: 1, id: "minecraft:gunpowder" }, count: 32 }
+			]
+		}
+		{
+			id: "000DC5FD8C080193"
+			x: 1.50d
+			y: -0.75d
+			icon: { count: 1, id: "chipped:mason_table" }
+			tasks: [
+				{ id: "08B7988482B25AB5", type: "item", item: { count: 1, id: "chipped:mason_table" } }
+				{ id: "05875A6DD13DFCDF", type: "item", item: { count: 1, id: "chipped:carpenters_table" } }
+			]
+			rewards: [
+				{ id: "01BB7F3C17495899", type: "item", item: { count: 1, id: "minecraft:bricks" }, count: 64 }
+			]
+		}
+		{
+			id: "0ACB20107B76471D"
+			x: 3.00d
+			y: -0.75d
+			icon: { count: 1, id: "handcrafted:oak_couch" }
+			tasks: [
+				{ id: "0AB1611DDB0B60B9", type: "checkmark" }
+			]
+			rewards: [
+				{ id: "010334912E7FDB75", type: "item", item: { count: 1, id: "handcrafted:hammer" } }
+				{ id: "03674B9A3314DA0B", type: "item", item: { count: 1, id: "minecraft:white_wool" }, count: 16 }
+			]
+		}
+		{
+			id: "03B3EBE9758FBD38"
+			x: 4.50d
+			y: -0.75d
+			icon: { count: 1, id: "numismatics:vendor" }
+			tasks: [
+				{ id: "051BB0BA8A6FCA2F", type: "item", item: { count: 1, id: "numismatics:vendor" } }
+			]
+			rewards: [
+				{ id: "0C8FE843375F3691", type: "item", item: { count: 1, id: "numismatics:cog" }, count: 4 }
+			]
+		}
+		{
+			id: "03057BA4DE00E8EF"
+			x: 1.50d
+			y: 0.75d
+			icon: { count: 1, id: "apotheosis:gem_dust" }
+			tasks: [
+				{ id: "01E3B575AC02941E", type: "item", item: { count: 1, id: "apotheosis:gem_dust" } }
+			]
+			rewards: [
+				{ id: "08EF514D5051FC31", type: "item", item: { count: 1, id: "minecraft:diamond" }, count: 2 }
+				{ id: "002782BB1CDF5CB2", type: "xp_levels", xp_levels: 2 }
+			]
+		}
+		{
+			id: "052BDFB8D68EE469"
+			x: 3.00d
+			y: 0.75d
+			icon: { count: 1, id: "jewelry:jewelers_kit" }
+			tasks: [
+				{ id: "0C93567DDABC750F", type: "item", item: { count: 1, id: "jewelry:jewelers_kit" } }
+			]
+			rewards: [
+				{ id: "0DF14922FDBE77ED", type: "item", item: { count: 1, id: "minecraft:gold_ingot" }, count: 8 }
+			]
+		}
+		{
+			id: "0FB97AFD83AFBDB9"
+			x: 4.50d
+			y: 0.75d
+			icon: { count: 1, id: "minecraft:spawner" }
+			tasks: [
+				{ id: "03C59C464402F0DD", type: "checkmark" }
+			]
+			rewards: [
+				{ id: "0E23C729AC878EFF", type: "item", item: { count: 1, id: "minecraft:experience_bottle" }, count: 16 }
+			]
+		}
+		{
+			id: "02AB4A5CCC5EB168"
+			x: 0.75d
+			y: 2.25d
+			icon: { count: 1, id: "create_enchantment_industry:printer" }
+			tasks: [
+				{ id: "0A3B6FCD6A04D0AE", type: "item", item: { count: 1, id: "create_enchantment_industry:printer" } }
+			]
+			rewards: [
+				{ id: "0C51508DC51E67C5", type: "item", item: { count: 1, id: "minecraft:lapis_lazuli" }, count: 32 }
+				{ id: "0595649738115B48", type: "xp_levels", xp_levels: 3 }
+			]
+		}
+		{
+			id: "037B9F7DD8DB0DC5"
+			x: 2.25d
+			y: 2.25d
+			icon: { count: 1, id: "sophisticatedstorage:controller" }
+			tasks: [
+				{ id: "070DE99DD5B9C1DF", type: "item", item: { count: 1, id: "sophisticatedstorage:controller" } }
+			]
+			rewards: [
+				{ id: "028BBFC38FE82D54", type: "item", item: { count: 1, id: "sophisticatedstorage:stack_upgrade_tier_1" } }
+			]
+		}
+		{
+			id: "096590753E125DA4"
+			x: 3.75d
+			y: 2.25d
+			icon: { count: 1, id: "sophisticatedbackpacks:backpack" }
+			tasks: [
+				{ id: "052B95531B42694D", type: "item", item: { count: 1, id: "sophisticatedbackpacks:backpack" } }
+			]
+			rewards: [
+				{ id: "0CF1F2262DD9973D", type: "item", item: { count: 1, id: "sophisticatedbackpacks:upgrade_base" }, count: 2 }
+			]
+		}
+	]
+}

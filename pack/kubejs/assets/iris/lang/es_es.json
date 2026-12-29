@@ -1,0 +1,4 @@
+{
+ "iris.nec.failure.description": "No es recomendable usar Not Enough Crashes porque puede romper el juego severamente al manejar los errores y no brindar resultados precisos.\nBuenas alternativas son MixinTrace y Crafty Crashes, que pueden identificar la causa de un error de manera más confiable y no dejan al juego en un estado inválido.",
+ "iris.nec.failure.title": "¡[%s] Not Enough Crashes detectado!"
+}

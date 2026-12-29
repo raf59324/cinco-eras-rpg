@@ -1,0 +1,110 @@
+{
+	id: "00A758C385EE164A"
+	filename: "hollin_ciencia"
+	group: ""
+	order_index: 14
+	icon: { count: 1, id: "hollin_ciencia:laboratorio" }
+	default_quest_shape: "rsquare"
+	default_hide_dependency_lines: false
+	quest_links: [ ]
+	images: [ ]
+	quests: [
+		{
+			id: "0C7F3ADACC76F471"
+			x: 0.00d
+			y: 0.00d
+			icon: { count: 1, id: "hollin_ciencia:laboratorio" }
+			tasks: [
+				{ id: "0FD94724946D0D94", type: "item", item: { count: 1, id: "hollin_ciencia:laboratorio" } }
+			]
+			rewards: [
+				{ id: "053DE9B8A331CEF3", type: "item", item: { count: 1, id: "hollin_ciencia:ensayo_piedra" }, count: 8 }
+				{ id: "02F5CE1E22EE219C", type: "xp_levels", xp_levels: 3 }
+			]
+		}
+		{
+			id: "03AD320A080ED9EC"
+			x: 1.75d
+			y: 0.00d
+			icon: { count: 1, id: "create:belt_connector" }
+			dependencies: ["0C7F3ADACC76F471"]
+			tasks: [
+				{ id: "056D6C053B92EB34", type: "item", item: { count: 1, id: "hollin_ciencia:ensayo_piedra" }, count: 32L }
+			]
+			rewards: [
+				{ id: "0FE12920A70D2483", type: "item", item: { count: 1, id: "create:andesite_funnel" }, count: 4 }
+				{ id: "05B13B462DD14B6E", type: "xp_levels", xp_levels: 3 }
+			]
+		}
+		{
+			id: "0021C961EAF73409"
+			x: 1.75d
+			y: 1.50d
+			icon: { count: 1, id: "create:shaft" }
+			dependencies: ["0C7F3ADACC76F471"]
+			tasks: [
+				{ id: "03312801C4CA000B", type: "checkmark" }
+			]
+			rewards: [
+				{ id: "0679C4D1D89FB285", type: "item", item: { count: 1, id: "create:shaft" }, count: 16 }
+				{ id: "0BC78E33C2B7434E", type: "item", item: { count: 1, id: "create:cogwheel" }, count: 8 }
+			]
+		}
+		{
+			id: "00A5DB58FA36ACEB"
+			x: 3.50d
+			y: 0.00d
+			icon: { count: 1, id: "hollin_ciencia:ensayo_vapor" }
+			dependencies: ["03AD320A080ED9EC"]
+			tasks: [
+				{ id: "010BAFDA2FFDE887", type: "item", item: { count: 1, id: "hollin_ciencia:ensayo_vapor" }, count: 32L }
+			]
+			rewards: [
+				{ id: "09396E811A1BC435", type: "item", item: { count: 1, id: "create:brass_funnel" }, count: 4 }
+				{ id: "039FD08B029C421A", type: "xp_levels", xp_levels: 4 }
+			]
+		}
+		{
+			id: "047FD8131D581EBE"
+			x: 5.25d
+			y: 0.00d
+			icon: { count: 1, id: "hollin_ciencia:ensayo_acero" }
+			dependencies: ["00A5DB58FA36ACEB"]
+			tasks: [
+				{ id: "03C7D0F65FA07800", type: "item", item: { count: 1, id: "hollin_ciencia:ensayo_acero" }, count: 32L }
+			]
+			rewards: [
+				{ id: "02D7B8C4C4C09ABF", type: "item", item: { count: 1, id: "create:mechanical_arm" } }
+				{ id: "0EB947011D0F1015", type: "xp_levels", xp_levels: 5 }
+			]
+		}
+		{
+			id: "07591AF5D40A6637"
+			x: 7.00d
+			y: 0.00d
+			icon: { count: 1, id: "hollin_ciencia:ensayo_atomo" }
+			dependencies: ["047FD8131D581EBE"]
+			tasks: [
+				{ id: "0F476995B4E871A0", type: "item", item: { count: 1, id: "hollin_ciencia:ensayo_atomo" }, count: 32L }
+			]
+			rewards: [
+				{ id: "0AF3B4A6FDB17BBC", type: "item", item: { count: 1, id: "create:precision_mechanism" }, count: 4 }
+				{ id: "0AB3A23BB439AA17", type: "xp_levels", xp_levels: 6 }
+			]
+		}
+		{
+			id: "05E5A4A92FCA0459"
+			x: 8.75d
+			y: 0.00d
+			icon: { count: 1, id: "hollin_ciencia:ensayo_ia" }
+			dependencies: ["07591AF5D40A6637"]
+			tasks: [
+				{ id: "03F522D6437C3FC2", type: "item", item: { count: 1, id: "hollin_ciencia:ensayo_ia" }, count: 32L }
+			]
+			rewards: [
+				{ id: "01E5E8AAA0EC918E", type: "item", item: { count: 1, id: "minecraft:netherite_ingot" } }
+				{ id: "0C43D98FD27AA8DE", type: "xp_levels", xp_levels: 8 }
+			]
+		}
+	]
+}

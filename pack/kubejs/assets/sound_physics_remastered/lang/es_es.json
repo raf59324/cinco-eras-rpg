@@ -1,0 +1,6 @@
+{
+ "cloth_config.sound_physics_remastered.evaluate_ambient_sounds": "Evaluar sonidos ambientales",
+ "cloth_config.sound_physics_remastered.evaluate_ambient_sounds.description": "Si los sonidos como los de cuevas, nether o bajo el agua deben tener física de sonido",
+ "cloth_config.sound_physics_remastered.reverb_distance": "Distancia de reverberación",
+ "cloth_config.sound_physics_remastered.reverb_distance.description": "La distancia de la reverberación en relación con la distancia del sonido."
+}

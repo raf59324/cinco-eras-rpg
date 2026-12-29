@@ -1,0 +1,14 @@
+# bloque: clases y magia
+name = "Jewelry (RPG Series)"
+filename = "jewelry-neoforge-2.5.2+1.21.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/sNJAIjUm/versions/oMcgQpnd/jewelry-neoforge-2.5.2%2B1.21.1.jar"
+hash-format = "sha512"
+hash = "e9403e9a9a6a9cee45ac288358b540a8a858ff0cf1021306de7275fd49c4a2d831e455e659e36a2b22f4093d44a8c66b4e6afc0847de6808947ddfd1f9eb9155"
+
+[update]
+[update.modrinth]
+mod-id = "sNJAIjUm"
+version = "oMcgQpnd"

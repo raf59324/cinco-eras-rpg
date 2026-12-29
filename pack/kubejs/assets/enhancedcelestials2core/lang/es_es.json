@@ -1,0 +1,19 @@
+{
+ "enhancedcelestials2core.commands.disabled": "¡En este mundo no hay eventos lunares!",
+ "enhancedcelestials2core.debug.blend": "Mezcla: %s",
+ "enhancedcelestials2core.debug.current_event": "Evento actual: %s",
+ "enhancedcelestials2core.debug.day_time": "Hora: %s",
+ "enhancedcelestials2core.debug.dimension": "Dimensión: %s",
+ "enhancedcelestials2core.debug.event_active": "Evento activo: %s",
+ "enhancedcelestials2core.debug.last_event": "Último evento: %s",
+ "enhancedcelestials2core.debug.moon_phase": "Fase de la luna: %s",
+ "enhancedcelestials2core.debug.next_event": "Próximo evento: %s",
+ "enhancedcelestials2core.description.none": "ninguno",
+ "enhancedcelestials2core.lunar_text_components": "Sale: %s | Se pone: %s",
+ "enhancedcelestials2core.lunarforecast.days_left": "(en %s d)",
+ "enhancedcelestials2core.lunarforecast.empty": "No hay eventos lunares a la vista.",
+ "enhancedcelestials2core.lunarforecast.header": "Previsión lunar:\n%s",
+ "enhancedcelestials2core.lunarforecast.recompute": "¡Previsión lunar calculada de nuevo!",
+ "enhancedcelestials2core.sleep.fail": "Ahora no puedes dormir: la luna de esta noche no te deja.",
+ "lunar.event.enhancedcelestials2core.default": "Luna normal"
+}

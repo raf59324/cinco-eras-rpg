@@ -1,0 +1,28 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "key": {
+  "I": [
+   {
+    "item": "minecraft:gold_ingot"
+   }
+  ],
+  "D": [
+   {
+    "item": "minecraft:diamond"
+   }
+  ],
+  "$": {
+   "item": "create:precision_mechanism"
+  }
+ },
+ "pattern": [
+  "  I",
+  " D ",
+  "I$I"
+ ],
+ "result": {
+  "id": "artificers:firecannon"
+ },
+ "category": "equipment",
+ "show_notification": true
+}

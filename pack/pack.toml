@@ -1,0 +1,13 @@
+name = "Cinco Eras RPG"
+author = "El equipo de Cinco Eras RPG"
+version = "0.1.0"
+pack-format = "packwiz:1.1.0"
+
+[index]
+file = "index.toml"
+hash-format = "sha256"
+hash = "5e337e27b8a28d494846e7ec48b9c9efac9af52a39e78cc980b0bed6154a757a"
+
+[versions]
+minecraft = "1.21.1"
+neoforge = "21.1.269"

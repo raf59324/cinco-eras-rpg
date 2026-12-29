@@ -1,0 +1,10 @@
+{
+ "ability.cataclysm.amethyst_cluster": "Racimo de amatista",
+ "ability.cataclysm.amethyst_cluster.desc": "Lanza racimos de amatista a tu alrededor que dañan a las criaturas.",
+ "block.cataclysm.obsidian_fence": "Valla de obsidiana",
+ "death.attack.cataclysm.storm_bringer": "%s dio caza a %s",
+ "ignis_armor_break": "Se rompe la armadura de Ignis",
+ "ignis_shield_break": "Se rompe el escudo de Ignis",
+ "notice.no.more": "No volver a ver avisos",
+ "notice.yes": "Sí"
+}

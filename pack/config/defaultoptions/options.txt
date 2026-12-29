@@ -1,0 +1,15 @@
+lang:es_es
+guiScale:3
+renderDistance:12
+simulationDistance:8
+maxFps:165
+fov:0.25
+tutorialStep:none
+joinedFirstServer:true
+skipMultiplayerWarning:true
+onboardAccessibility:false
+narrator:0
+realmsNotifications:false
+soundCategory_music:0.4
+soundCategory_weather:0.6
+darkMojangStudiosBackground:true

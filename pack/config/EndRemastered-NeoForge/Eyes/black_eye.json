@@ -1,0 +1,14 @@
+{
+  "id": "black_eye",
+  "rarity": "common",
+  "loot_to_inject_id": "hollin_ruinas:ojos/black_eye",
+  "loot_tables_id": [
+    "minecraft:chests/buried_treasure",
+    "minecraft:chests/shipwreck_treasure",
+    "nova_structures:chests/conduit_ruin/conduit_ruin_main",
+    "supplementaries:loot/galleon/chest",
+    "dungeons_arise:chests/undead_pirate_ship/undead_pirate_ship_treasure",
+    "dungeons_arise:chests/illager_corsair/illager_corsair_treasure",
+    "dungeons_arise:chests/illager_galley/illager_galley_treasure"
+  ]
+}

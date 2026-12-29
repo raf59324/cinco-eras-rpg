@@ -1,0 +1,20 @@
+{
+ "text.autoconfig.bettercombat.option.client.firstPersonAnimations": "Animaciones del jugador en primera persona",
+ "text.autoconfig.bettercombat.option.client.firstPersonAnimations.@Tooltip": "Animaciones de ataque en primera persona. Se recomienda cambiar sólo si usas mods de cámara personalizada.",
+ "text.autoconfig.bettercombat.option.client.isAttackInsteadOfMineWhenEnemiesCloseEnabled": "Atacar en lugar de minar",
+ "text.autoconfig.bettercombat.option.client.isAttackInsteadOfMineWhenEnemiesCloseEnabled.@Tooltip": "Atacar en lugar de minar al hacer clic izquierdo, cuando los enemigos estén lo suficientemente cerca para golpear",
+ "text.autoconfig.bettercombat.option.client.isDebugOBBEnabled": "Caja de colisión de depuración",
+ "text.autoconfig.bettercombat.option.client.isDebugOBBEnabled.@Tooltip": "Mostrar la caja de colisión del arma cuando se muestran las cajas de colisión de las entidades",
+ "text.autoconfig.bettercombat.option.client.isShowingWeaponTrails": "Mostrar estelas de armas al atacar",
+ "text.autoconfig.bettercombat.option.client.isShowingWeaponTrails.@Tooltip": "Renderiza partículas de estela de arma en los ataques desde todas las perspectivas",
+ "text.autoconfig.bettercombat.option.client.isSwingThruGrassSmart": "Golpe inteligente a través del pasto",
+ "text.autoconfig.bettercombat.option.client.isSwingThruGrassSmart.@Tooltip": "Sólo golpea a través del pasto si hay enemigos en rango de ataque",
+ "text.autoconfig.bettercombat.option.client.isTooltipAttackRangeReformat": "Tooltip del ítem: reformatear el rango vanilla",
+ "text.autoconfig.bettercombat.option.client.isTooltipAttackRangeReformat.@Tooltip": "Formatear el rango de interacción de entidad como rango de ataque",
+ "text.autoconfig.bettercombat.option.client.legAnimationThreshold": "Desactivar animaciones de piernas",
+ "text.autoconfig.bettercombat.option.client.legAnimationThreshold.@Tooltip": "EXPERIMENTAL: Desactiva las animaciones de piernas al correr a más de esta velocidad",
+ "text.autoconfig.bettercombat.option.client.mineWithWeaponBlacklist": "Lista negra de minar con arma",
+ "text.autoconfig.bettercombat.option.client.mineWithWeaponBlacklist.@Tooltip": "Las armas con una ID que coincida con esta expresión regular nunca se utilizarán para recolectar bloques",
+ "text.autoconfig.bettercombat.option.client.swingThruGrassBlacklist": "Lista negra de atravezar hierba",
+ "text.autoconfig.bettercombat.option.client.swingThruGrassBlacklist.@Tooltip": "Las armas con una ID que coincida con esta expresión regular nunca golpearán a través de la hierba"
+}

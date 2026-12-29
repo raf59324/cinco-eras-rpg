@@ -1,0 +1,6 @@
+{
+ "text.autoconfig.combat_roll.option.client.keybindingLabelPosition": "Posición de la etiqueta de la tecla",
+ "text.autoconfig.combat_roll.option.client.showHUDInCreative": "Mostrar flecha en modo Creativo",
+ "text.autoconfig.combat_roll.option.client.showKeybinding": "Mostrar tecla asignada en el HUD",
+ "text.autoconfig.combat_roll.option.client.showWhenFull": "Mostrar flecha al estar llena"
+}

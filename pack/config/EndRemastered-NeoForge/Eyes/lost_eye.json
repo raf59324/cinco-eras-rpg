@@ -1,0 +1,23 @@
+{
+  "id": "lost_eye",
+  "rarity": "common",
+  "loot_to_inject_id": "hollin_ruinas:ojos/lost_eye",
+  "loot_tables_id": [
+    "minecraft:chests/abandoned_mineshaft",
+    "minecraft:chests/simple_dungeon",
+    "betterdungeons:skeleton_dungeon/chests/middle",
+    "betterdungeons:zombie_dungeon/chests/special",
+    "betterdungeons:spider_dungeon/chests/egg_room",
+    "nova_structures:chests/badland_miner_outpost",
+    "nova_structures:chests/dungeon_1",
+    "nova_structures:chests/dungeon_2",
+    "nova_structures:chests/dungeon_3",
+    "nova_structures:chests/dungeon_4",
+    "nova_structures:chests/dungeon_5",
+    "nova_structures:chests/dungeon_6",
+    "nova_structures:chests/dungeon_7",
+    "dungeons_arise:chests/mines_treasure_medium",
+    "dungeons_arise:chests/mines_treasure_big",
+    "dungeons_arise:chests/mining_system/mining_system_treasure"
+  ]
+}

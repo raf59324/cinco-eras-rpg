@@ -1,0 +1,8 @@
+{
+ "spell.archers.barrage.description": "Dispara seis flechas seguidas, rápidas y rectas. Para vaciar el carcaj desde lejos.",
+ "spell.archers.entangling_roots.name": "Flecha de Raíces",
+ "spell.archers.entangling_roots.description": "Una flecha que echa raíces donde cae, hasta a 72 bloques: {damage} de daño y nadie sale de ahí durante {effect_duration} segundos, en {impact_range} bloques. Para que no lleguen a ti.",
+ "spell.archers.power_shot.description": "Un flechazo tremendo, hasta a 90 bloques: {damage} de daño, y marca a la presa {effect_duration} segundos. Marcada recibe un {effect|archers:hunters_mark} más de todos, hasta {effect_amplifier} veces.",
+ "spell.archers.magic_arrow.description": "Mantén pulsado para cargarla: una flecha de luz que atraviesa todo lo que encuentra, con {damage} de daño a cada uno. Cargada llega a 96 bloques.",
+ "spell.archers.rain_of_arrows.description": "Apunta hasta a 80 bloques: cuarenta flechas caen ahí durante 6 segundos, cada una con {damage} de daño."
+}

@@ -1,0 +1,13 @@
+{
+ "type": "minecraft:blasting",
+ "category": "misc",
+ "cookingtime": 100,
+ "experience": 0.5,
+ "group": "steel",
+ "ingredient": {
+  "tag": "c:storage_blocks/iron"
+ },
+ "result": {
+  "id": "witcher_rpg:steel_ingot"
+ }
+}

@@ -1,0 +1,13 @@
+// Solo lo que cambiamos; el resto lo rellena el propio mod.
+{
+  hordes: {
+    // HOLLÍN: los asedios ya los pone el humo
+    enabled: false
+  },
+  corruptedChampion: {
+    summoning: {
+      // HOLLÍN: la sangre es de illager, no de aldeano
+      bloodEntities: ["entity.minecraft.pillager", "entity.minecraft.vindicator", "entity.minecraft.evoker", "entity.minecraft.illusioner", "entity.illagerinvasion.alchemist", "entity.illagerinvasion.archivist", "entity.illagerinvasion.basher", "entity.illagerinvasion.firecaller", "entity.illagerinvasion.inquisitor", "entity.illagerinvasion.invoker", "entity.illagerinvasion.marauder", "entity.illagerinvasion.necromancer", "entity.illagerinvasion.provoker", "entity.illagerinvasion.sorcerer", "entity.friendsandfoes.iceologer", "entity.friendsandfoes.illusioner"]
+    }
+  }
+}

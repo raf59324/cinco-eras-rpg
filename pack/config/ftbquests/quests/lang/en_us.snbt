@@ -1,0 +1,1193 @@
+{
+	"chapter.00A758C385EE164A.chapter_subtitle": [
+		"Una fábrica que sirve para tener mejor fábrica"
+	]
+	"chapter.00A758C385EE164A.title": "Ciencia"
+	"chapter.01BDCB26FD535BF1.chapter_subtitle": [
+		"La última cuenta"
+	]
+	"chapter.01BDCB26FD535BF1.title": "5 · Era de la IA"
+	"chapter.02E51F84F216564D.chapter_subtitle": [
+		"Energía sin humo, pero con otras consecuencias"
+	]
+	"chapter.02E51F84F216564D.title": "4 · Era del Átomo"
+	"chapter.02EBDE53288D34F2.chapter_subtitle": [
+		"Quién va antes, dónde vive y qué abre"
+	]
+	"chapter.02EBDE53288D34F2.title": "La escalera de los jefes"
+	"chapter.038566A0D8484C17.chapter_subtitle": [
+		"Quién es quién en el grupo"
+	]
+	"chapter.038566A0D8484C17.title": "Magia y clases"
+	"chapter.03B5E6EE865C8666.chapter_subtitle": [
+		"Alto horno, motores y circuitos"
+	]
+	"chapter.03B5E6EE865C8666.title": "3 · Era del Acero"
+	"chapter.048F64790B89A11A.chapter_subtitle": [
+		"Instalarse, comer bien y dar la primera vuelta de rueda"
+	]
+	"chapter.048F64790B89A11A.title": "1 · Era de Piedra"
+	"chapter.051F7093A15B0D1A.chapter_subtitle": [
+		"Lo que hace falta para abrir el End, y dónde está"
+	]
+	"chapter.051F7093A15B0D1A.title": "Los doce ojos"
+	"chapter.055D881583B3702E.chapter_subtitle": [
+		"Contaminar menos, o aguantar lo que venga"
+	]
+	"chapter.055D881583B3702E.title": "Aire y defensa"
+	"chapter.05DDC08FFA8E4850.chapter_subtitle": [
+		"Nada de esto lo pide nadie. Por eso está bien"
+	]
+	"chapter.05DDC08FFA8E4850.title": "Por gusto"
+	"chapter.087BC12512CC8508.chapter_subtitle": [
+		"Qué es esto y cómo se juega"
+	]
+	"chapter.087BC12512CC8508.title": "Empieza aquí"
+	"chapter.090B5BC6A67ADEA1.chapter_subtitle": [
+		"Los que encendieron antes que vosotros"
+	]
+	"chapter.090B5BC6A67ADEA1.title": "Los Antiguos"
+	"chapter.0A5DFBD7987B668F.chapter_subtitle": [
+		"Comer, beber, escuchar y presumir"
+	]
+	"chapter.0A5DFBD7987B668F.title": "La taberna"
+	"chapter.0CD1509B77082EB5.chapter_subtitle": [
+		"Lo que pasa cuando la fábrica y la torre del mago comparten tejado"
+	]
+	"chapter.0CD1509B77082EB5.title": "Magia y máquina"
+	"chapter.0D11CCE90E730947.chapter_subtitle": [
+		"Motivos para tender vía, o para ir por el aire"
+	]
+	"chapter.0D11CCE90E730947.title": "Rutas"
+	"chapter.0DAFB9037C123481.chapter_subtitle": [
+		"Gente con ganas de trabajar, si vais a por ella y le dais casa"
+	]
+	"chapter.0DAFB9037C123481.title": "El pueblo"
+	"chapter.0E6D257C1F0B1E6E.chapter_subtitle": [
+		"De quién es cada sitio, y con quién se puede contar"
+	]
+	"chapter.0E6D257C1F0B1E6E.title": "Fronteras y vecinos"
+	"chapter.0EC98E6D980B7603.chapter_subtitle": [
+		"Latón, trenes y la primera chimenea"
+	]
+	"chapter.0EC98E6D980B7603.title": "2 · Era del Vapor"
+	"file.0000000000000001.title": "Cinco Eras RPG"
+	"quest.000DC5FD8C080193.quest_desc": [
+		"En las mesas de Chipped metéis un bloque corriente y elegís entre decenas de versiones. Hay una mesa para cada oficio: piedra, madera, telas, cristal…"
+		""
+		"Con los bloques copia de Copycats+, hasta una tubería se disfraza de pared."
+	]
+	"quest.000DC5FD8C080193.title": "Mil maneras de poner un ladrillo"
+	"quest.00152D6F6DCC346B.quest_desc": [
+		"El paladín aguanta y protege. El sacerdote cura y, aquí, además limpia: su hechizo &bAire puro&r quita la radiación y se lleva el humo."
+	]
+	"quest.00152D6F6DCC346B.title": "Paladines y sacerdotes"
+	"quest.001B95BD1AAF6DB6.quest_desc": [
+		"Que alguien congele a un enemigo y dadle con un martillo, una maza o la llave del Ingeniero."
+	]
+	"quest.001B95BD1AAF6DB6.title": "Romper el hielo"
+	"quest.0021C961EAF73409.quest_desc": [
+		"El laboratorio funciona solo, pero con un eje por debajo va hasta cinco veces más rápido. Con las gafas de ingeniero se ve qué investiga y qué le falta."
+		""
+		"Y si ponéis varios, empujan todos la misma investigación. Una cinta larga con un embudo en cada uno y a mirar."
+	]
+	"quest.0021C961EAF73409.title": "Darle vueltas"
+	"quest.004B38386660CF65.quest_desc": [
+		"La clase nuestra: monta torretas que disparan solas y pelea entre ellas a llavazos. Mantened pulsado para soltar una ráfaga de remaches."
+		""
+		"Dadle con la llave a una torreta vuestra y se arregla; agachados, la recogéis. Las torretas gastan pepitas de hierro o runas."
+	]
+	"quest.004B38386660CF65.title": "El Ingeniero"
+	"quest.0077D38539FDD8CE.quest_desc": [
+		"Abejas mecánicas que construyen los planos por vosotros. Les da igual que sea de noche. A vosotros no debería."
+	]
+	"quest.0077D38539FDD8CE.title": "Que trabajen ellas"
+	"quest.0081E9288A9A3A3C.quest_desc": [
+		"El otro remate del &8Acero&r. La Monstruosidad de Netherita duerme en la forja de almas del Nether y se despierta al acercarse."
+		""
+		"A los grandes de Cataclysm no los revienta un cañonazo: tienen tope de daño por golpe, y desde lejos ni se enteran. Hay que ir."
+		""
+		"Suelta celdas de lava a puñados, y cada una son trece minutos de quemador al rojo. Su martillo ya viene con hechizo."
+	]
+	"quest.0081E9288A9A3A3C.title": "El horno que camina"
+	"quest.00A5DB58FA36ACEB.quest_desc": [
+		"Cinta, embudo de andesita y una runa cualquiera. Sí, una runa: la mitad de la receta es de la fábrica y la otra mitad, de quien lleve la magia."
+	]
+	"quest.00A5DB58FA36ACEB.title": "Ensayos de vapor"
+	"quest.00A7B47436389DA1.quest_desc": [
+		"Tocad con la vara una máquina de Create, sin nadie elegido, y decid qué queréis que haga. Quien va de porteador le echa los ingredientes justos y recoge lo que sale; quien va de operario le da el giro si está parada."
+		""
+		"Vale para el molino, las ruedas de trituración, la prensa, la mezcladora, la sierra y el ventilador. Lo que se pida en el tablón también va a parar a ellas."
+		""
+		"Si algo la tiene parada, os dice qué. A mano va despacio: cuando queráis cantidad, poned cintas y embudos."
+	]
+	"quest.00A7B47436389DA1.title": "Dos láminas, por favor"
+	"quest.00D1E82EAE05F74C.quest_desc": [
+		"Andesita y pepitas de hierro. Es el pan de cada día de Create. Aquí la receta da el doble que en el Create normal."
+	]
+	"quest.00D1E82EAE05F74C.title": "Aleación de andesita"
+	"quest.00EDAA31CB5A1124.quest_desc": [
+		"En lo alto de su torre, en el Bosque del Crepúsculo. Primero hay que romperle los escudos devolviéndole sus propias bolas."
+		""
+		"Guarda el &bojo mágico&r y suelta un cetro, que ahora lleva dentro un hechizo pasivo. Su trofeo se convierte en el &bAnillo de Omnipotencia&r de los magos arcanos."
+	]
+	"quest.00EDAA31CB5A1124.title": "El Liche del Crepúsculo"
+	"quest.0101DA1821FCA994.quest_desc": [
+		"Lo llevan los invocadores, los de las mansiones del bosque. También hay en las cabañas de los hechiceros y en las torres de los ilusionistas."
+	]
+	"quest.0101DA1821FCA994.title": "Truco de mago"
+	"quest.0105272182CBFC1C.quest_desc": [
+		"Cuenta la variedad, no el montón: con seis cosas distintas, dos de ellas bebidas, empiezan a llegar mercenarios. Una ronda anima a toda la sala, guardias incluidos."
+	]
+	"quest.0105272182CBFC1C.title": "Bodega surtida"
+	"quest.010FFA71A6FCDCC6.quest_desc": [
+		"El principio de lo que viene después. También sirven para los ordenadores."
+	]
+	"quest.010FFA71A6FCDCC6.title": "Circuitos"
+	"quest.012774CB28FD65A4.quest_desc": [
+		"Con el corazón de un warden se abre el portal de las ciudades antiguas. Lo de detrás no es bonito, pero de ahí salen las piezas de un filtro que limpia siete por siete chunks él solo."
+		""
+		"Come humo y se paga con &bexperiencia&r. Recoge los orbes que caigan cerca; si no hay, os la quita a quien pase a menos de seis bloques. Treinta niveles dan para limpiar una fábrica enorme."
+		""
+		"Ponedlo lejos de la mesa de encantar. Con una señal de redstone se calla."
+	]
+	"quest.012774CB28FD65A4.title": "El que se come el humo"
+	"quest.0153A2F3D962A3A3.quest_desc": [
+		"Sube el daño, y con él lo que pegan y aguantan las torretas que montéis con el mono puesto. Las gafas valen como las de Create."
+	]
+	"quest.0153A2F3D962A3A3.title": "El mono de ingeniero"
+	"quest.01552BAFA7A86FEE.quest_desc": [
+		"En las islas exteriores del End. El equipo de estelio pesa menos que vosotros: se salta más y se cae más despacio."
+	]
+	"quest.01552BAFA7A86FEE.title": "Estelio"
+	"quest.016722AE7C29DE6D.quest_desc": [
+		"El primer motor, el primer tren, una villa, un asedio ganado, curar a los demás: cada cosa sube vuestra clase una vez. Está todo en la pestaña de progresos «Oficio y puentes»."
+	]
+	"quest.016722AE7C29DE6D.title": "El oficio también enseña"
+	"quest.0179ACB82179865B.quest_desc": [
+		"Mesa, horno y cama. El terreno es enorme: subid a una montaña antes de elegir sitio. Cerca de un río es buena idea, que luego hará falta para las ruedas de agua."
+	]
+	"quest.0179ACB82179865B.title": "Un techo"
+	"quest.0191C3756E247761.quest_desc": [
+		"Lleva la señal del sensor al embrague de tus máquinas, con un comparador en modo resta para elegir cuándo salta. Se pararán antes de que huelan el humo."
+	]
+	"quest.0191C3756E247761.title": "La fábrica se frena sola"
+	"quest.01E7B0591B802F9E.quest_desc": [
+		"Con circuitos, plomo y un módem se monta una PDA. Tocad con ella el tablón de vuestro pueblo y ya es suya."
+		""
+		"Desde la Era del Átomo llega a todas partes, también al Nether: mirad qué falta, encargad cosas y repartid oficios sin volver a casa."
+		""
+		"Levantar algo nuevo sigue pidiendo estar allí. Y si el pueblo está parado, no contesta."
+	]
+	"quest.01E7B0591B802F9E.title": "El pueblo en el bolsillo"
+	"quest.01FF55EAE828E59C.quest_desc": [
+		"En la cima del palacio de la aurora, al final de la rama helada del Crepúsculo. Antes toca el Yeti alfa. Los golpes, desde abajo."
+		""
+		"Suelta arcos y guarda el &6cristal del General&r, el de los &aarqueros&r. También tiene un &bojo frío&r, por si se os escapó el del Frostmaw."
+	]
+	"quest.01FF55EAE828E59C.title": "La Reina de las Nieves"
+	"quest.0211A950F075DA95.quest_desc": [
+		"Pistolas de chispa, cañones de fuego, picas y ballestas de repetición. Mantened pulsado y soltad: cuanto más carguéis, más duele. Cada disparo gasta una runa de fuego."
+		""
+		"La pistola y la ballesta piden un tubo de electrones; el cañón, un mecanismo de precisión. Primero, taller."
+		""
+		"La misiva del mercenario es para quien dispara; el manual de asedio, para quien prefiere que llueva fuego."
+	]
+	"quest.0211A950F075DA95.title": "Mercenarios y artificieros"
+	"quest.0227E10CC14B9ADC.quest_desc": [
+		"El cobre y el zinc se gastan a sacos. El Gran Proyecto pide cobre en esta fase."
+	]
+	"quest.0227E10CC14B9ADC.title": "Cobre, y mucho"
+	"quest.023347D2A5CDA088.quest_desc": [
+		"Quien os acompaña puede quedarse a vivir. Llevadle al pueblo, con una cama libre, y tocadle dos veces con la vara de capataz."
+		""
+		"Mercenario, pícaro y mago errante, desde la Era del Vapor; templario y coloso, desde la del Acero. Uno de cada por pueblo. Pelean mucho mejor que un guardia, y cada cual con lo suyo."
+	]
+	"quest.023347D2A5CDA088.title": "Colgar la mochila"
+	"quest.024D48B2A7813B1B.quest_desc": [
+		"Dos cristales que no te sirvan, un ascua viva y ocho runas de tu oficio, a fuego de blaze con pastel: sale el tuyo."
+	]
+	"quest.024D48B2A7813B1B.title": "El cristal que falta"
+	"quest.0251AF5B264E07F4.quest_desc": [
+		"Una daga de hueso y unos cuantos illagers: su sangre llena el vial. De noche, en el altar y con las tres piezas del bastón, despierta el Campeón Corrupto. Los aldeanos no tienen nada que ver."
+	]
+	"quest.0251AF5B264E07F4.title": "Sangre de la mala"
+	"quest.028F77994DD24640.quest_desc": [
+		"Vuestra primera cadena de montaje en serio. Aquí hacen falta tres vueltas, no cinco."
+	]
+	"quest.028F77994DD24640.title": "Mecanismo de precisión"
+	"quest.029B40B37896EECA.quest_desc": [
+		"El último hechizo de cada libro. Pide nivel 48, treinta niveles, treinta de lapislázuli y la mesa rodeada de estanterías."
+		""
+		"Gasta entre 8 y 12 runas, flechas o cargas y tarda más de tres minutos en volver. Nada la baja de dos."
+	]
+	"quest.029B40B37896EECA.title": "La definitiva"
+	"quest.029BA6C01B4A1DD8.quest_desc": [
+		"La primera capa del Gran Proyecto: cuatro cimientos en las esquinas y cuatro fogones en los lados. Fabricadlos y clic derecho en el núcleo con cada uno."
+		""
+		"Cuando la capa está entera se enciende, y los anillos suben y crecen. Lo mismo en cada era."
+	]
+	"quest.029BA6C01B4A1DD8.title": "Los cimientos"
+	"quest.029FF0244D137B76.quest_desc": [
+		"A un jefe, cada definitiva le quita como mucho un 15 % de la vida; el Bastión, un 20 %. Turnaos."
+		""
+		"El Arpón del glaciar abre brecha y todos pegáis más. El Segundo amanecer, guardadlo para cuando la cosa se tuerza."
+	]
+	"quest.029FF0244D137B76.title": "Todos a una"
+	"quest.02A7054C8D880EC4.quest_desc": [
+		"Naves de ladrillo con el tejado de cobre. Las arañas siguen haciendo su ronda."
+		""
+		"En el atril está el cuaderno de la ingeniera. Merece la pena leerlo."
+	]
+	"quest.02A7054C8D880EC4.title": "Nadie les da cuerda"
+	"quest.02AB4A5CCC5EB168.quest_desc": [
+		"La experiencia se vuelve líquida: se bombea, se guarda en depósitos y copia libros encantados. El sueño de cualquier mago con prisa."
+	]
+	"quest.02AB4A5CCC5EB168.title": "Encantar a máquina"
+	"quest.02C1570A74B30F18.quest_desc": [
+		"Muchísima potencia y ni una pizca de humo: el malestar baja solo. Con el controlador en la mano, mantened &bW&r: enseña cómo se monta, piso a piso."
+		""
+		"El más pequeño ya mueve una fábrica entera."
+	]
+	"quest.02C1570A74B30F18.title": "La central"
+	"quest.02E3BA7E83BBD430.quest_desc": [
+		"Empapado y viento, rayo o vapor. Congelado y martillo, llave o puños. En llamas y viento. En el aire y flecha o puños. Marcado y pistola o ballesta."
+		""
+		"El remate duele más y gasta el efecto. Si lo preparó otra persona, duele bastante más."
+	]
+	"quest.02E3BA7E83BBD430.title": "Uno prepara, otro remata"
+	"quest.02E527636A82B23B.quest_desc": [
+		"Dos centuriones y un invocador. Torretas con remaches de acero, un curandero y alguien que aguante delante."
+	]
+	"quest.02E527636A82B23B.title": "Encender la Era del Átomo"
+	"quest.02E7FA974767C8EE.quest_desc": [
+		"El bardo sube a los demás, el druida invoca, el brujo de The Witcher mezcla espada y señales, y el maestro de la fuerza pega puñetazos a distancia."
+	]
+	"quest.02E7FA974767C8EE.title": "Bardo, druida, brujo, maestro de la fuerza"
+	"quest.02EFC6FBC689FCA5.quest_desc": [
+		"Diez vecinos en la Era del Vapor. Más gente, más terreno, más bocas y más que defender."
+	]
+	"quest.02EFC6FBC689FCA5.title": "Villa"
+	"quest.03037E5DA01FD900.quest_desc": [
+		"Cuatro contrafuertes en el suelo y ocho tramos de acero para el segundo cuerpo de la torre. Con esta capa sale el haz de luz: a partir de aquí se ve desde lejos, y no solo vosotros."
+	]
+	"quest.03037E5DA01FD900.title": "Más alta que el pueblo"
+	"quest.03057BA4DE00E8EF.quest_desc": [
+		"El equipo con nombre de colores lleva huecos para gemas. Las que no queráis, al suelo y un yunque encima: con el polvo se mejoran las otras. La primera vez es a yunquazos; luego hay una mesa."
+	]
+	"quest.03057BA4DE00E8EF.title": "Con piedras"
+	"quest.0329F4EF11DF4BC5.quest_desc": [
+		"El remate del &6Vapor&r. Duerme en la nieve y parece una loma con pelo. Llevad ropa de abrigo."
+		""
+		"Guarda el &6cristal del Devastador&r, el del &cBerserker&r y el &bCazador de la Tundra&r, y el &bojo frío&r. Su cristal de hielo se transforma en la &bPiedra de Permafrost&r."
+	]
+	"quest.0329F4EF11DF4BC5.title": "No despertéis al Frostmaw"
+	"quest.03350F7BD2F6998B.quest_desc": [
+		"Un hechizo de fuego sobrecalienta un quemador medio minuto. Uno de escarcha da un respiro a un reactor que se dispara. Cada máquina hace caso una vez cada diez minutos."
+	]
+	"quest.03350F7BD2F6998B.title": "Hay un mago en la sala"
+	"quest.033D538ED20CBDCB.quest_desc": [
+		"Se programan en Lua y leen lo que hay en cofres, depósitos y entradas del reactor. Uno que cuente las varillas de grafito y avise antes de que falten ya se ha pagado solo."
+	]
+	"quest.033D538ED20CBDCB.title": "Ordenadores"
+	"quest.0351F0A00B118F78.quest_desc": [
+		"La cámara del tesoro de un bastión. Algo de oro encima ayuda; abrirles el cofre delante, no."
+	]
+	"quest.0351F0A00B118F78.title": "Lo que guardan los piglins"
+	"quest.036BF6D07A4CBAEC.quest_desc": [
+		"Veintidós vecinos en la Era del Átomo. Empezó con un fuego y dos camas."
+	]
+	"quest.036BF6D07A4CBAEC.title": "Imperio"
+	"quest.036D8CD33DEF47BE.quest_desc": [
+		"Los hechizos de las clases gastan runas. En el altar salen cuatro veces más que a mano. Y con Create, muchísimas más (mirad «Magia y clases»)."
+	]
+	"quest.036D8CD33DEF47BE.title": "Las primeras runas"
+	"quest.03790F41E6AE9E12.quest_desc": [
+		"&7Piedra&r, &6Vapor&r, &8Acero&r, &aÁtomo&r e &bIA&r. Cada facción va por la suya: que otros vayan por delante no os cambia nada a vosotros."
+		""
+		"Las eras no bloquean nada: podéis fabricar y explorar lo que queráis desde el primer día. Pasar de era os da mejoras permanentes a toda la facción y deja crecer a vuestros asentamientos."
+		""
+		"Eso sí: en la tierra de cada cual, hasta los monstruos van por la era de su dueño. Mirad de quién es antes de entrar."
+	]
+	"quest.03790F41E6AE9E12.title": "Cinco eras"
+	"quest.037B9F7DD8DB0DC5.quest_desc": [
+		"El controlador junta los barriles y cofres que tenga al lado: soltáis todo en uno y cada cosa va a su sitio. Con embudos de Create funciona igual."
+	]
+	"quest.037B9F7DD8DB0DC5.title": "Un sitio para cada cosa"
+	"quest.0381AD2E3D37E146.quest_desc": [
+		"La última fase pide bloques, no lingotes. Si no está automatizado, no se acaba nunca."
+	]
+	"quest.0381AD2E3D37E146.title": "A lo grande"
+	"quest.038776C3CB084628.quest_desc": [
+		"Para empezar, dos lingotes de hierro y un carbón en una mezcladora con el quemador encendido: dos de acero."
+		""
+		"Cuando os hagan falta cientos, alto horno: da el doble por cada mineral. Pide hierro en bruto o triturado, arena de cal, polvo de coque para arder y aire caliente, que sale de una estufa de alto horno con su entrada de aire. Mantened &bW&r sobre cada pieza y os enseña cómo se monta."
+		""
+		"Es lo que más humo echa del pack: lejos de casa, con chimenea alta y filtros."
+	]
+	"quest.038776C3CB084628.title": "Acero"
+	"quest.03AD320A080ED9EC.quest_desc": [
+		"Un engranaje y un lingote de cobre dan dos ensayos de piedra. A mano sirve para empezar; luego, una mezcladora encima de una cuenca lo hace sola, y un embudo los deja caer en el laboratorio."
+		""
+		"Es la primera fábrica de verdad: lo que falla se ve, se arregla y sigue."
+	]
+	"quest.03AD320A080ED9EC.title": "Que no pare"
+	"quest.03B3E2E4AFBABAD7.quest_desc": [
+		"Nadie llega gratis. Soltad a quien cogieron de camino a vuestro fuego, sacad a quien tengan en las ruinas de los Antiguos o convenced a alguien en una aldea."
+		""
+		"Hablad con quien llegue y dadle un oficio. Sin casa no se quedan; sin comida trabajan a medio gas."
+	]
+	"quest.03B3E2E4AFBABAD7.title": "Ya somos dos"
+	"quest.03B3EBE9758FBD38.quest_desc": [
+		"Monedas, banco y máquinas expendedoras. Para vender remaches a precio de oro a quien se ha olvidado los suyos."
+	]
+	"quest.03B3EBE9758FBD38.title": "Negocios entre amigos"
+	"quest.03C1D6229522C4E8.quest_desc": [
+		"El remate del &aÁtomo&r. Una acrópolis que flota sobre los mares cálidos, a unos doscientos de altura. Se sube en dirigible, no nadando."
+		""
+		"Guarda el &6cristal del Guardián&r, el de los &9magos de agua y de tierra&r. Y su esencia de la tormenta tiene un quemador al rojo media hora."
+	]
+	"quest.03C1D6229522C4E8.title": "Scylla"
+	"quest.03C99FAF677CB0C7.quest_desc": [
+		"El guardián anciano del monumento oceánico. Con pociones de respiración y alguien que cure se hace en una tarde."
+	]
+	"quest.03C99FAF677CB0C7.title": "El ojo grande"
+	"quest.03CB050004BD0369.quest_desc": [
+		"Si confían del todo, se unen a vosotros. Su terreno pasa a ser vuestro y mandan envíos al almacén."
+		""
+		"También pasa a ser cosa vuestra que lleguen vivos a la mañana."
+	]
+	"quest.03CB050004BD0369.title": "Bajo la misma bandera"
+	"quest.03E3A8B9974321C7.quest_desc": [
+		"Cinco vecinos. Ya hay quien discute por el sitio de las gallinas."
+	]
+	"quest.03E3A8B9974321C7.title": "Aldea"
+	"quest.03F1C6A97DA349B9.quest_desc": [
+		"Una tolva debajo recoge el premio y un comparador avisa al llenarse. Con dos encargos completos, la aldea gana guardia y paga mejor."
+	]
+	"quest.03F1C6A97DA349B9.title": "La línea regular"
+	"quest.042B4EBBE26A7B1E.quest_desc": [
+		"Todo lo que sale en la pestaña creativa &6Cinco Eras RPG&r es nuestro: el Gran Proyecto, las facciones, los asedios, las torretas, la clase Ingeniero y los metales."
+		""
+		"Si algo falla o se os ocurre algo mejor, está en el repositorio: se cambia y punto."
+	]
+	"quest.042B4EBBE26A7B1E.title": "Lo hecho en casa"
+	"quest.04356FC292E11E18.quest_desc": [
+		"A quien lleve la obra se le pide una casa, una torre, un almacén o una muralla entera entre dos esquinas. La levanta con lo que haya en el almacén."
+		""
+		"Si tenéis un plano de Create, también vale: lo construye igual."
+		""
+		"Si algo revienta, se le pide que lo repare. Se acuerda de cómo estaba."
+	]
+	"quest.04356FC292E11E18.title": "Una muralla para el jueves"
+	"quest.043903B5871DE8D3.quest_desc": [
+		"El Gran Proyecto pide dos trofeos menores. Valen los de la Naga, el Lich, el Minoseta y los Caballeros fantasma del Bosque Crepuscular; los del Wroughtnaut, el Umvuthi, el Frostmaw o el Escultor; un tótem… Si vale, lo pone en su ayuda, en dorado."
+	]
+	"quest.043903B5871DE8D3.title": "Un trofeo menor"
+	"quest.047FD8131D581EBE.quest_desc": [
+		"Acero, tubo de electrones y un ladrillo de hollín. El ladrillo sale de lo que recogen los filtros, así que cuanto más limpiéis el aire, más investigáis."
+	]
+	"quest.047FD8131D581EBE.title": "Ensayos de acero"
+	"quest.04850F8D85749A33.quest_desc": [
+		"Una canción de bardo en la taberna o en la plaza, al caer la tarde, deja a guardias y vecinos con más ánimo para la noche."
+	]
+	"quest.04850F8D85749A33.title": "Una antes de la noche"
+	"quest.0493B119518D2136.quest_desc": [
+		"Aquí acaba la escalera. Al &bRegente&r no hay que ir a buscarlo: viene él, cuando encendáis la última fase del Gran Proyecto."
+		""
+		"Si habéis subido los demás peldaños, llegáis con las doce miradas del End, la armadura de vuestra clase y un arma con alma. Con eso se le gana."
+	]
+	"quest.0493B119518D2136.title": "El último peldaño"
+	"quest.0495E36022C991DE.quest_desc": [
+		"El más duro de todos y el más raro de encontrar: su prisión flota sobre el océano profundo. Hay que reunir los trozos de su bastón por las ruinas y hacer un rito de noche. La Ahorcada sin Nombre vende trozos y mapas."
+		""
+		"Pelea en varias fases, así que guardad comida para la última. Guarda el &balma de no muerto&r, de la que sale otro de los doce ojos, y un bastón de hueso que levanta un compañero."
+	]
+	"quest.0495E36022C991DE.title": "El Campeón Corrupto"
+	"quest.04C1479355C66C38.quest_desc": [
+		"La mesa de ingeniería de cohetes regala el plano del motor; las piezas se montan en cadena. Empezad por ciclo abierto y tobera de campana, que quema metano y oxígeno."
+		""
+		"El oxígeno sale del licuador de aire. El metano, de juntar en caliente hidrógeno (electrolizador y agua) con CO₂ (el licuador, delante de una hoguera). Se guardan en tanques criogénicos."
+		""
+		"Mandos, tanques, motores, un asiento y todo pegado. La caja negra os dirá por qué no despega. Llevad combustible para &ovolver&r."
+	]
+	"quest.04C1479355C66C38.title": "Encender algo muy grande"
+	"quest.04E7462B3340C2AF.quest_desc": [
+		"Ponlo junto a las chimeneas: da más redstone cuanto más humo hay, y 15 al llegar al límite de la era. Con las gafas de ingeniería se lee la cifra."
+	]
+	"quest.04E7462B3340C2AF.title": "¿Cuánto aguanta el aire?"
+	"quest.04F3260558783204.quest_desc": [
+		"Creating Space monta cohetes con piezas de Create. La Luna está más cerca de lo que parece. Lo de volver, ya es otra cosa."
+	]
+	"quest.04F3260558783204.title": "Más allá"
+	"quest.04F7058C8E6CBD24.quest_desc": [
+		"Fortalezas del Nether: en los torreones y al lado de los altares. Agua no, pero ropa fresca sí."
+	]
+	"quest.04F7058C8E6CBD24.title": "Abajo también miran"
+	"quest.04F94816C0977348.quest_desc": [
+		"La bolsa talla runas en cualquier sitio, pero las piedras las ponéis vosotros: dos o cuatro runas en blanco por ingrediente. La fábrica sigue saliendo más a cuenta."
+	]
+	"quest.04F94816C0977348.title": "Runas de bolsillo"
+	"quest.052BDFB8D68EE469.quest_desc": [
+		"Anillos y colgantes para la clase de cada uno (tecla G). Dan más de lo que parece y no estorban a la armadura."
+	]
+	"quest.052BDFB8D68EE469.title": "Con brillo"
+	"quest.052FC7EDFF97957B.quest_desc": [
+		"Una cámara de carrete, con su revelado y todo. Las fotos se enmarcan, se copian y se guardan en álbumes."
+		""
+		"La primera, la de grupo delante de la fábrica. Luego os hará gracia."
+	]
+	"quest.052FC7EDFF97957B.title": "¡Patata!"
+	"quest.053F1DBD3C4878C2.quest_desc": [
+		"Desde el Acero, si el humo dobla lo que aguanta la zona, alguien con nombre abre el asedio. Vencedlo y una pieza de su equipo es vuestra."
+	]
+	"quest.053F1DBD3C4878C2.title": "Quien manda ahí"
+	"quest.05875F58E53D090E.quest_desc": [
+		"En lo más hondo de las ruinas enanas, en los cofres buenos. Y dicen que, a quien encanta mucho, un día le aparece en la mochila."
+	]
+	"quest.05875F58E53D090E.title": "No se deja leer"
+	"quest.05A96A9C317D6AFF.quest_desc": [
+		"La capa del vapor: ocho columnas, que levantan el primer cuerpo de la torre y su pasarela, y cuatro calderas con sus tubos. Llevan muchas chapas: que las haga la prensa sola."
+	]
+	"quest.05A96A9C317D6AFF.title": "Columnas y calderas"
+	"quest.05BD4B3A601C0268.quest_desc": [
+		"Vienen de un lado, siempre el que avisa el mensaje. Unos van a por vuestra obra y otros a por vosotros: el del pico va al Gran Proyecto, el de la espada os busca. Si os acercáis o le pegáis, el del pico se gira; así se le aparta."
+		""
+		"Vigilad la barra del Gran Proyecto: si llega a cero durante la prueba, hay que volver a encenderlo. Se abren paso por puertas y tablones, pero si ganáis todo vuelve a su sitio, y tenéis un buen rato de calma."
+	]
+	"quest.05BD4B3A601C0268.title": "Aguantar un asedio"
+	"quest.05DB31E12E008C2A.quest_desc": [
+		"Poneos el traje antes de tocar nada. Si os irradiáis, el hechizo &bAire puro&r del sacerdote lo cura."
+	]
+	"quest.05DB31E12E008C2A.title": "Uranio"
+	"quest.05E5A4A92FCA0459.quest_desc": [
+		"Un ordenador, esencia de manipulación, una pepita de estelio y un ascua viva. Las investigaciones de esta era no se acaban nunca: cada nivel cuesta más y suma un poco más."
+		""
+		"O sea, que la fábrica ya no tiene excusa para parar."
+	]
+	"quest.05E5A4A92FCA0459.title": "Ensayos de IA"
+	"quest.0607C95FCDD94058.quest_desc": [
+		"Ideas para repartirse: quien monta fábricas, quien explora y pelea, quien hace magia, quien cultiva y cocina, y quien lo conecta todo con trenes y dirigibles."
+		""
+		"La experiencia sube árboles de habilidades (tecla K) y las clases del capítulo «Clases» se combinan entre sí."
+	]
+	"quest.0607C95FCDD94058.title": "Cada uno, un oficio"
+	"quest.060B4E6B24DD732D.quest_desc": [
+		"Los tres de Cataclysm que más pegan. &cIgnis&r, en su arena del Nether: se le llama con cenizas ardientes en el altar. &bMaledictus&r, en la prisión helada de las llanuras nevadas. Y &9el Leviatán&r, en la ciudad hundida, que solo recibe daño dentro del agua."
+		""
+		"Guardan el &bojo del Nether&r, el &bojo maldito&r y el &bojo perdido&r."
+	]
+	"quest.060B4E6B24DD732D.title": "Fuego, hielo y abismo"
+	"quest.06395643B549C409.quest_desc": [
+		"El doble de calor que el uranio y el doble de cráter. Enfríalo con escarcha líquida, hecha con el cristal de Frostmaw; con agua, tres varillas juntas lo revientan."
+	]
+	"quest.06395643B549C409.title": "El reactor que come estrellas"
+	"quest.0647925B289EF106.quest_desc": [
+		"Las sueltan los que vienen a apagar vuestros fuegos. O sea, que alguna visita os interesa. Sirven para casi todo lo nuestro."
+	]
+	"quest.0647925B289EF106.title": "Ascuas vivas"
+	"quest.067B9D56AEDE0B45.quest_desc": [
+		"Tesoros enterrados (el mapa está en los barcos hundidos) y barcos pirata, de los que flotan y de los que vuelan."
+	]
+	"quest.067B9D56AEDE0B45.title": "La niña del pirata"
+	"quest.06A702B26B9D69CB.quest_desc": [
+		"Una torre de cobre con engranajes del tamaño de una casa. Se ve desde la playa donde empezáis, al norte."
+		""
+		"Es la única obra de los Antiguos que sigue en marcha. Está llena de gente que no quiere visitas: subid en grupo y con comida."
+	]
+	"quest.06A702B26B9D69CB.title": "Alguien sigue dándoles cuerda"
+	"quest.06BD527508ADFC02.quest_desc": [
+		"Cuanta más gente viva en vuestro pueblo, más grande es el asedio, hasta un 45 % más. El premio crece el doble de rápido."
+	]
+	"quest.06BD527508ADFC02.title": "Se os ve desde lejos"
+	"quest.06C500BFD051A1A4.quest_desc": [
+		"El indicador de abajo a la izquierda enseña el humo de vuestra zona y su &cmalestar&r. El malestar sube si pasáis del límite y baja solo en cuanto limpiáis."
+		""
+		"Con &o/hollin estado&r veis los números."
+		""
+		"Y desde la Era del Vapor, donde el aire está cargado &cnacen mutantes&r: 150 de vida y muy mal carácter. En el campo limpio no hay ninguno."
+	]
+	"quest.06C500BFD051A1A4.title": "Medir"
+	"quest.06C9274AEDDB020C.quest_desc": [
+		"Pon de modelo un pergamino sencillo que ya tengas: no se gasta. Papel en blanco, experiencia líquida, y al final un brazo lo sella con su runa."
+	]
+	"quest.06C9274AEDDB020C.title": "La imprenta"
+	"quest.0707531B2333E6A9.quest_desc": [
+		"Piedra, prensa, sierra, prensa: ocho runas en blanco. Al mezclador con pólvora, amatista, nieve… y salen runas. Con un ascua viva, cuatro veces más."
+		""
+		"Montad una y los magos dejarán de pedir."
+	]
+	"quest.0707531B2333E6A9.title": "Runas en cadena"
+	"quest.070FE19EA5E63672.quest_desc": [
+		"Si al caer la noche el humo pasa del cuarenta por ciento del límite, tapa la luna: hasta el amanecer salen muchos más monstruos alrededor de quien esté por allí."
+		""
+		"Donde hay luz no salen. Iluminad más allá de los muros, no solo dentro, y dormid cuando podáis: la noche se acaba igual."
+		""
+		"Con cada era aguantan y pegan más. Un equipo bueno en la Era del Vapor se queda corto en la del Acero."
+	]
+	"quest.070FE19EA5E63672.title": "Noches negras"
+	"quest.073707F933FED31C.quest_desc": [
+		"Ocho trofeos mayores y el huevo del dragón. Este es el momento de ir a por los jefes que os habéis ido dejando."
+	]
+	"quest.073707F933FED31C.title": "Ocho trofeos"
+	"quest.07410964EB90BAE3.quest_desc": [
+		"Poner una Lumbre funda vuestra facción y reclama el terreno. Nadie de otra facción podrá romper, construir ni abrir cofres en él."
+		""
+		"Con el botón «Facción» de la Lumbre, o con &o/faccion&r, se invita a gente y se eligen nombre y color. Con la vara en la mano se ve la frontera."
+		""
+		"Mientras juguéis todos en la misma, no notaréis nada de esto."
+	]
+	"quest.07410964EB90BAE3.title": "Esta tierra es nuestra"
+	"quest.0753DA1BA5BE6CB6.quest_desc": [
+		"Cada árbol y cada cultivo que crece se lleva humo. Una granja grande al lado de la fábrica compensa bastante."
+	]
+	"quest.0753DA1BA5BE6CB6.title": "Plantar limpia"
+	"quest.07591AF5D40A6637.quest_desc": [
+		"Yellowcake de uranio, mecanismo de precisión, gema fuente y perla de ender. Cuatro líneas que acaban en la misma cuenca."
+	]
+	"quest.07591AF5D40A6637.title": "Ensayos del átomo"
+	"quest.0765A9F478C3E419.quest_desc": [
+		"Tres centuriones y un esqueleto mutante. A partir de aquí, el Regente ya sabe dónde vivís."
+	]
+	"quest.0765A9F478C3E419.title": "Encender la Era de la IA"
+	"quest.0775A0E6099E3F32.quest_desc": [
+		"Acero, cinerio y ascuas en un mezclador supercalentado. El equipo de acero vivo respira: donde hay humo se repara solo y de paso se lo come."
+	]
+	"quest.0775A0E6099E3F32.title": "Acero vivo"
+	"quest.0775A238EEF7083F.quest_desc": [
+		"Una chimenea de doce bloques manda casi todo el humo arriba, donde molesta la mitad y se lo lleva el viento."
+	]
+	"quest.0775A238EEF7083F.title": "Chimeneas altas"
+	"quest.07995104F54D7379.quest_desc": [
+		"Umvuthi y sus enmascarados bailan en las arboledas de la sabana. Tumbad antes a la tribu o le curarán."
+		""
+		"Baila, así que guarda el &6cristal del Virtuoso&r: el de la armadura épica del &dBardo&r. Su máscara se transforma en el &bSello de la Llamarada Solar&r."
+	]
+	"quest.07995104F54D7379.title": "El ave solar"
+	"quest.079DD6644280CAFE.quest_desc": [
+		"Haz clic en el panel con el enlace y pégalo al sensor, al Gran Proyecto o a la sirena: dirá cuánto humo hay, qué falta o por dónde vienen."
+		""
+		"Con ComputerCraft es lo mismo: los tres se leen como periféricos."
+	]
+	"quest.079DD6644280CAFE.title": "A la vista de todos"
+	"quest.07AD3AB0BB97D7EB.quest_desc": [
+		"Con buena opinión se firma una alianza: pagan mejor y, si os asedian cerca, mandan gente."
+	]
+	"quest.07AD3AB0BB97D7EB.title": "Aliados"
+	"quest.07B376F452C2F8CD.quest_desc": [
+		"Con Create Aeronautics se construyen naves que vuelan de verdad, con su peso y su equilibrio. Empezad por algo pequeño. Y no lo aparquéis encima de la casa."
+	]
+	"quest.07B376F452C2F8CD.title": "Dirigible"
+	"quest.07D7F3ED78A2F03D.quest_desc": [
+		"Arcos, ballestas y trampas. En los asedios valen por dos torretas."
+	]
+	"quest.07D7F3ED78A2F03D.title": "Arqueros"
+	"quest.07F78FA017D1D1E6.quest_desc": [
+		"Iglús con sótano y cabañas de escarchadores, en la nieve. Abrigaos."
+	]
+	"quest.07F78FA017D1D1E6.title": "Mirada helada"
+	"quest.07F79AF619C5C44A.quest_desc": [
+		"Con cada era sube, para todos a la vez, lo bueno que sale en los cofres y lo alto que llegan las mesas de encantar: Eterna 30, 45, 60, 75 y 100."
+		""
+		"No hay que activar nada, y los monstruos no se hacen más fuertes por esto."
+	]
+	"quest.07F79AF619C5C44A.title": "El mundo sube con vosotros"
+	"quest.08330EBBD7C7EDA3.quest_desc": [
+		"Manda en los laberintos y fuertes de los illagers. Flota, se escuda y llama a los suyos: que alguien se ocupe de la tropa."
+		""
+		"Guarda el &bojo astuto&r. Su esencia primigenia da de comer a la mesa de imbuir."
+	]
+	"quest.08330EBBD7C7EDA3.title": "El Invoker"
+	"quest.083F7E3E964CCD4C.quest_desc": [
+		"Una carcasa con pólvora y dos rellenos: plata para los muertos, escarcha para frenar al resto. También salen de un dispensador."
+	]
+	"quest.083F7E3E964CCD4C.title": "Bombas en cadena"
+	"quest.084D06B342B39B62.quest_desc": [
+		"Hubo otra gente antes que vosotros. Llegaron muy lejos y ahogaron el cielo, así que construyeron una máquina para que lo cuidase: el &bRegente&r."
+		""
+		"El Regente hizo sus cuentas y apagó todos los fuegos. Y a quienes los encendían. Sus ruinas y sus autómatas siguen ahí abajo."
+		""
+		"Ahora el mundo vuelve a repartirse. Hay potencias que ya levantan murallas y dos que nunca dejaron de avanzar. Os toca a vosotros: fundar la vuestra y llegar de la piedra a la IA."
+	]
+	"quest.084D06B342B39B62.title": "El cielo de antes"
+	"quest.085165E5200FB217.quest_desc": [
+		"La última capa: cuatro monolitos con un ordenador dentro y los cuatro brazos que se cierran sobre la esfera. Mirad lo que era cuando lo pusisteis y lo que es ahora."
+	]
+	"quest.085165E5200FB217.title": "La corona"
+	"quest.08594237EDACEF3F.quest_desc": [
+		"J: este libro · M: mapa · P: marcar un sitio · en el inventario, R y U sobre un objeto: receta y usos."
+		""
+		"K: habilidades · B: mochila · G: anillos y colgantes · R: rodar para esquivar · V: rueda de hechizos de Ars."
+		""
+		"Botón 5 del ratón: señalar algo a los demás. N: silenciar el micro. La tecla a la izquierda del 1: ajustes de voz."
+	]
+	"quest.08594237EDACEF3F.title": "Teclas que vienen bien"
+	"quest.0893B77EF0074556.quest_desc": [
+		"Talan, pican, siembran, crían, cuecen y fabrican. No hace falta mirarlos: decidles dónde y marchaos a otra cosa."
+		""
+		"Quien mina se señala con una zona, y la vacía, o con una pared, y abre una mina con galerías."
+		""
+		"Lo que hacen es más lento que una buena máquina de Create. Para eso está la máquina."
+	]
+	"quest.0893B77EF0074556.title": "Cada cual a lo suyo"
+	"quest.08A32B266C329DBC.quest_desc": [
+		"Cinco por cinco en fabricadores mecánicos. Con él, la llave de netherita del Ingeniero pasa a ser de acero vivo."
+	]
+	"quest.08A32B266C329DBC.title": "Núcleo de sobrepresión"
+	"quest.08ABB928D6773F02.quest_desc": [
+		"Cuando una aldea se fíe de vosotros (opinión 20), ponedlo allí o justo al lado. Pedirán mercancía por cientos, y sin prisa."
+	]
+	"quest.08ABB928D6773F02.title": "Próxima parada"
+	"quest.08AF57C5D9F74C80.quest_desc": [
+		"Exponed el trofeo de un jefe en la taberna o en el pueblo: cada jefe da algo distinto a quien ande cerca. Se recupera al romperla, pero el mismo trofeo no sirve a la vez para el Gran Proyecto."
+	]
+	"quest.08AF57C5D9F74C80.title": "Para presumir"
+	"quest.08B751E09FA395D9.quest_desc": [
+		"Mucha fuerza a cambio de fuego. Y el fuego, humo. A partir de aquí mirad el indicador de aire de abajo a la izquierda."
+	]
+	"quest.08B751E09FA395D9.title": "Máquina de vapor"
+	"quest.08D7DC63037495BF.quest_desc": [
+		"Da redstone según el malestar: 15 cuando están a punto de venir. Conectada a un embrague, para la fábrica ella sola."
+	]
+	"quest.08D7DC63037495BF.title": "La sirena"
+	"quest.08D7E84431B24070.quest_desc": [
+		"Uvas, pisarlas en la cuba, barrica y paciencia. Cada vino da un efecto distinto y mejora con los años."
+		""
+		"La viña, además, limpia el aire."
+	]
+	"quest.08D7E84431B24070.title": "Cosecha propia"
+	"quest.08E5362C18CA95D5.quest_desc": [
+		"Torres enanas, solo en tierras frías. Llevad abrigo."
+	]
+	"quest.08E5362C18CA95D5.title": "Vigías"
+	"quest.08E745BC450F116C.quest_desc": [
+		"La Vigilia y la Compañía pagan la foto de un jefe vivo a menos de diez pasos. Cada toma vale una vez; ni copias ni proyector."
+	]
+	"quest.08E745BC450F116C.title": "Sonría, por favor"
+	"quest.090D753ED96CB388.quest_desc": [
+		"Está en el Nether, pegado al suelo, y hace falta pico de diamante. No se funde: se tritura y se mezcla con cuarzo y lava en un mezclador caliente."
+		""
+		"Mejora el equipo de diamante: el fuego dura menos encima y las explosiones os mueven menos."
+	]
+	"quest.090D753ED96CB388.title": "Cinerio"
+	"quest.091B51BCFA0484E7.quest_desc": [
+		"Con el saco se duerme fuera sin mover el punto de reaparición. Y con la hamaca, de día, para quien trabaja de noche."
+	]
+	"quest.091B51BCFA0484E7.title": "Dormir donde pille"
+	"quest.093FAADC76B16AB4.quest_desc": [
+		"La veta da unos pocos bultos por minuto y sigue ahí. Ponle un taladro y ve pensando en la vuelta."
+		""
+		"Un bulto no cabe en mochilas ni en saquitos, y pesa. En casa, con ruedas trituradoras, da lo que decenas de menas."
+	]
+	"quest.093FAADC76B16AB4.title": "No se acaba"
+	"quest.09412980466744BC.quest_desc": [
+		"Puestos de saqueadores, torres de bandidos y escondites de illagers. Tienen el cofre arriba del todo, cómo no."
+	]
+	"quest.09412980466744BC.title": "Ojo avaricioso"
+	"quest.0941883E1B25521F.quest_desc": [
+		"En las ruinas de los Antiguos aún queda gente enjaulada. Primero los que vigilan, o de cabeza a por un barrote: vosotros veréis."
+		""
+		"Preguntad a quien saquéis si sabe de alguien más. Suele saber."
+	]
+	"quest.0941883E1B25521F.title": "Fuera de ahí"
+	"quest.0961373A2EBBA7D7.quest_desc": [
+		"Guardáis una construcción como plano y el cañón la levanta sola con los materiales de un cofre. También vale para las que os paséis entre vosotros."
+	]
+	"quest.0961373A2EBBA7D7.title": "Copiar y pegar"
+	"quest.0965500114CD79DD.quest_desc": [
+		"Hay un plato para cada forma de pelear, y cuatro vinos. Solo cuenta el último que toméis: elegid según lo que venga."
+	]
+	"quest.0965500114CD79DD.title": "Cocina de clase"
+	"quest.096590753E125DA4.quest_desc": [
+		"Mochila (tecla B) con mejoras: que recoja sola, que os dé de comer, que lleve un yunque dentro. Si morís, se queda en el cuerpo: id a buscarla."
+	]
+	"quest.096590753E125DA4.title": "Lo que quepa"
+	"quest.09958609121BF1FD.quest_desc": [
+		"Siete personas con nombre propio, cada una a partir de su era: una buhonera, una ingeniera, una médica, una herrera, una maga de runas, una química y… Doce."
+		""
+		"Hacen cosas que no hace nadie más, y con solo estar vivas ya ayudan a todo el pueblo. Cuidadlas."
+	]
+	"quest.09958609121BF1FD.title": "Gente que no hay dos"
+	"quest.099D068F50DFE01E.quest_desc": [
+		"Quince vecinos en la Era del Acero. Desde la muralla ya no se ve el otro lado."
+	]
+	"quest.099D068F50DFE01E.title": "Ciudad"
+	"quest.099F87290B9AF810.quest_desc": [
+		"Completad un encargo grande. El apeadero solo coge lo que falta, así que un tren puede descargar sin miedo a perder nada."
+		""
+		"A cambio dan monedas y un cajón con cosas de esa gente."
+	]
+	"quest.099F87290B9AF810.title": "Mercancía a granel"
+	"quest.09A53FA2DB09A5B8.quest_desc": [
+		"Los cartógrafos y algunos cofres dan mapas con destino. En una mesa de navegación, el mapa marca el rumbo de tu nave."
+	]
+	"quest.09A53FA2DB09A5B8.title": "Una equis en el mapa"
+	"quest.09D942561D89959D.quest_desc": [
+		"Un enemigo empapado y un chorro de vapor del Ingeniero: sale lento, flojo y escaldado."
+	]
+	"quest.09D942561D89959D.title": "Agua y vapor"
+	"quest.09E755E3839733F0.quest_desc": [
+		"Templos de la jungla: el cofre bueno está detrás del mecanismo."
+		""
+		"Si no tenéis jungla cerca, los templos infestados y las casas de los árboles también valen."
+	]
+	"quest.09E755E3839733F0.title": "La palanca que no era"
+	"quest.0A35343B5158B01E.quest_desc": [
+		"Alma de no muerto, hueso, carne podrida, membrana de fantasma y lágrima de ghast."
+		""
+		"El alma es de los caballos esqueleto que salen con las tormentas. Si no os cae un rayo en el momento justo, buscad en las criptas grandes."
+	]
+	"quest.0A35343B5158B01E.title": "El jinete de la tormenta"
+	"quest.0A37C154B808BF85.quest_desc": [
+		"El &6Caballero de hierro forjado&r espera en una cámara bajo tierra. Pega como una casa, pero solo se le hace daño justo después de que falle: paciencia, esquivar y a la espalda."
+		""
+		"Su hacha hace temblar armaduras. Y su yelmo, en el aparato de encantar de Ars, se vuelve la &bSortija del Coloso&r, para quien aguanta los golpes."
+	]
+	"quest.0A37C154B808BF85.title": "El caballero que duerme"
+	"quest.0A3996D1D52185AD.quest_desc": [
+		"Templos del desierto. También las ruinas y los palacios que asoman entre las dunas."
+		""
+		"Cuidado con dónde pisáis: los templos de aquí son bastante más grandes que los de siempre."
+	]
+	"quest.0A3996D1D52185AD.title": "Arena en los ojos"
+	"quest.0A3D42D1F7CC0F9F.quest_desc": [
+		"Un barril lleva veintisiete bultos y no se queja. Tiende la vía o ve por el aire."
+	]
+	"quest.0A3D42D1F7CC0F9F.title": "Con vía se llega antes"
+	"quest.0A47DB57626EDB16.quest_desc": [
+		"Las facciones grandes son siempre de personas. Si el servidor crece, podéis aliaros o retaros, pero nada empieza si la otra parte no acepta."
+		""
+		"Un pueblo se gana aguantando junto a su Lumbre sin que nadie la defienda. Los cofres no se tocan ni en guerra: perder no es perderlo todo."
+	]
+	"quest.0A47DB57626EDB16.title": "Si llega más gente"
+	"quest.0A691C41B58086E8.quest_desc": [
+		"El poder de fuego, escarcha y arcano de tu equipo también sube los hechizos de Ars. Mira el libro: dice cuánto suma."
+		""
+		"Y las esencias de Ars, el cristal de hielo o la sangre ígnea valen como reactivo en el altar de runas."
+	]
+	"quest.0A691C41B58086E8.title": "Una sola magia"
+	"quest.0A83BC81C89649CE.quest_desc": [
+		"Lo que sueltan los autómatas vuelve por donde ha venido. De cerca gasta el blindaje mucho más rápido que un remache."
+	]
+	"quest.0A83BC81C89649CE.title": "Metralla de chatarra"
+	"quest.0AA3657AF27E9C77.quest_desc": [
+		"Cobre y zinc en un mezclador con un quemador de blaze debajo. Sí, toca bajar al Nether a por un blaze."
+	]
+	"quest.0AA3657AF27E9C77.title": "Latón"
+	"quest.0ABF462D9A58F857.quest_desc": [
+		"Lo vende un clérigo cuando llega a maestro. O está en las centrales muertas de los Antiguos, que también quisieron mirar."
+	]
+	"quest.0ABF462D9A58F857.title": "Bendición con trampa"
+	"quest.0ACB20107B76471D.quest_desc": [
+		"Sofás, mesas, cojines, estanterías, ventanas, tejados con su pendiente… El martillo cambia la forma de los muebles."
+		""
+		"La base la vais a ver todos los días. Que apetezca."
+	]
+	"quest.0ACB20107B76471D.title": "Que parezca una casa"
+	"quest.0AE3221092D44EBD.quest_desc": [
+		"Aquí se venía volando: aún queda el mástil. Con unos cuantos viajes así se paga media Era del Átomo."
+	]
+	"quest.0AE3221092D44EBD.title": "Carga delicada"
+	"quest.0AED15D470501D74.quest_desc": [
+		"Preparad torretas antes de encender. En esta prueba viene un centurión de los Antiguos: pega como un camión y no se le empuja."
+	]
+	"quest.0AED15D470501D74.title": "Encender la Era del Acero"
+	"quest.0AF582A26EE3F038.quest_desc": [
+		"Se empieza con dos torretas a la vez. Los planos de nivel 3 y 5 suman una cada uno, y Cuadrilla, en la tecla K, otra más."
+		""
+		"El último plano es el Bastión de vapor: diez runas de fuego y medio minuto de torre."
+	]
+	"quest.0AF582A26EE3F038.title": "Una cuadrilla de torretas"
+	"quest.0B19B3D0CB5A3B78.quest_desc": [
+		"Es el corazón de vuestra capital y marca la era de la facción. Fabricadlo y ponedlo dentro de un asentamiento vuestro, donde lo queráis defender. Clic derecho para ver qué pide."
+		""
+		"Cada era pide dos cosas. &6Donar&r: materiales de cada oficio (mina, fábrica, cocina, combate y magia) que se meten dentro. Y &6colocar alrededor&r: piezas que fabricáis y que lo van haciendo más grande."
+		""
+		"Clic derecho en el núcleo, o al lado, con una pieza en la mano y se pone sola en su sitio. Con una pieza en la mano, o agachados al lado, se ven las siluetas de lo que falta; en rojo, donde algo estorba. Dejadle un llano de 21 × 21 y el cielo libre: acabará siendo una torre de 44 de alto."
+		""
+		"Cuando esté completo lo encendéis &ovosotros&r, cuando queráis. Vendrán a apagarlo. Si perdéis, ni lo donado ni las piezas se pierden."
+		""
+		"Si le pegan se agrieta, y si cae se queda averiado. Clic derecho con cobre, hierro, latón o acero para arreglarlo; solo también se recupera, pero despacio."
+		""
+		"Si lo tira el ejército de otra facción empieza una cuenta atrás: reparadlo a tiempo o &cestalla&r, se lleva el centro de la ciudad y retrocedéis una era."
+	]
+	"quest.0B19B3D0CB5A3B78.title": "El Gran Proyecto"
+	"quest.0B1DE7D40E4F2D87.quest_desc": [
+		"Este ritual quita humo a cambio de muchísima Source. Con Source de quemar carbón ensucias más de lo que limpias. El druida lo hace gratis, despacio y sobre tierra viva."
+	]
+	"quest.0B1DE7D40E4F2D87.title": "Aire de pago"
+	"quest.0B2900C97374CF57.quest_desc": [
+		"El iceólogo hiela los hornos desde lejos. Se paran un rato, pero no pierden nada. Id a por él el primero."
+	]
+	"quest.0B2900C97374CF57.title": "Hornos helados"
+	"quest.0B33E859FDAD9DF3.quest_desc": [
+		"Desde el Acero, los más grandes vienen forrados de planchas. A golpes se tarda; de un cañonazo, no."
+	]
+	"quest.0B33E859FDAD9DF3.title": "Abrelatas"
+	"quest.0B3590EBE8332DCB.quest_desc": [
+		"En casa el clima no molesta; al viajar, sí. En la nieve, cuero y un fuego cerca. En el desierto, sombra. Si se os pone la pantalla rara, es eso."
+		""
+		"En el Nether tenéis unos &6dos minutos y medio&r antes de empezar a quemaros. Un odre lleno de agua, usado encima, alarga la visita. Y en la mesa de costura se forra la ropa para aguantar más."
+	]
+	"quest.0B3590EBE8332DCB.title": "Frío y calor"
+	"quest.0B3D8EE777BBFB9E.quest_desc": [
+		"Potencia en poco sitio. Se montan a mano: poned el bloque, mirad con las gafas qué pieza pide y metedla con clic derecho; el eje también. Cada cilindro quema lo que diga su receta. Arrancan con una señal de redstone y solo ensucian mientras giran. Una sirena pasada por una antorcha de redstone los para sola en cuanto el cielo se carga."
+	]
+	"quest.0B3D8EE777BBFB9E.title": "Motores"
+	"quest.0B3DA9DAAF86BFA8.quest_desc": [
+		"Las aldeas del mundo tienen nombre, guardia y memoria. Junto a la campana hay un estandarte y, a su lado, quien habla por todos."
+		""
+		"De verde musgo, la &2Vigilia&r. De negro y latón, la &6Compañía&r. De azul, los &3Salitre&r. Entre óxido y trapo rojo, la &cChatarra&r. Cada gente tiene sus manías."
+	]
+	"quest.0B3DA9DAAF86BFA8.title": "Hay alguien más"
+	"quest.0B5B0B7269D55861.quest_desc": [
+		"Ponedla en un río y ya tenéis fuerza. Mirad cualquier pieza con &oW&r (Ponder) para ver una animación de cómo funciona."
+	]
+	"quest.0B5B0B7269D55861.title": "La primera rueda"
+	"quest.0B6D19C7BFDD97B5.quest_desc": [
+		"&cAquí la gente muere.&r A partir de tres vecinos, cada noche vienen a por el pueblo tres tandas de monstruos, cada una por un lado. Cuanta más gente y más era, más son."
+		""
+		"Luz, muros y alguien de guardia. Un vigía en una torre vale por dos en el suelo."
+	]
+	"quest.0B6D19C7BFDD97B5.title": "Quien vigila"
+	"quest.0B81FDC8A8A2F342.quest_desc": [
+		"Un charco de dos por dos rodeado de flores, y un diamante dentro. Apartaos."
+		""
+		"Al otro lado hay un bosque entero con sus castillos, su orden y sus jefes, y casi todos cuentan como trofeo."
+	]
+	"quest.0B81FDC8A8A2F342.title": "Un bosque donde no amanece"
+	"quest.0B8746D7F7F63AD1.quest_desc": [
+		"Colgad el tablón en una pared del pueblo. Ahí se ve de un vistazo qué le falta a la gente, y casi todo se arregla desde el mismo papel."
+		""
+		"Pedidle cosas al pueblo: tanta madera, tanto hierro. Quien sepa hacerlo se pone a ello y para al llegar. Con «Mantener», además, lo repone."
+		""
+		"A una obra parada por falta de material se le encarga lo que falta con un clic."
+	]
+	"quest.0B8746D7F7F63AD1.title": "Lo que hace falta"
+	"quest.0B87912C12FCF9D4.quest_desc": [
+		"Los mapas de los barriles llevan a una ciudadela enterrada. Trampas, esferas y, al fondo, un centurión. Id juntos."
+	]
+	"quest.0B87912C12FCF9D4.title": "Bajo tierra seguían"
+	"quest.0B8DFD220F7EC9F7.quest_desc": [
+		"En el pantano de fuego del Crepúsculo, detrás del Minoseta. Solo le duele de verdad cuando abre la boca. Resistencia al fuego y a correr."
+		""
+		"Vale como trofeo mayor. Su sangre ígnea pone un &6quemador de blaze al rojo&r trece minutos seguidos, sin pasteles."
+	]
+	"quest.0B8DFD220F7EC9F7.title": "La Hidra"
+	"quest.0B8FDB3B53D40785.quest_desc": [
+		"El remate de la &7Piedra&r. Un charco de dos por dos rodeado de flores y un diamante dentro: ya estáis en el Bosque del Crepúsculo. La Naga da vueltas por su patio de setos y piedra."
+		""
+		"Vencerla abre la torre del Liche. Su trofeo se transforma en la &bVenganza de Angelista&r, un anillo para quien pelea rápido."
+	]
+	"quest.0B8FDB3B53D40785.title": "La Naga"
+	"quest.0B9F8DE2BBA9EBAA.quest_desc": [
+		"El traje va entero, las cuatro piezas, o como si no llevarais nada. Y el depósito, lleno de oxígeno: se gasta mientras estéis fuera."
+		""
+		"Para quedarse más rato, una habitación cerrada con un sellador de oxígeno. Los esqueletos no lo necesitan."
+	]
+	"quest.0B9F8DE2BBA9EBAA.title": "Aquí no arde nada"
+	"quest.0BD7355D9EE6FE41.quest_desc": [
+		"El escáner de superficie dice dónde hay. Destilado da gasolina, diésel, plástico y problemas."
+	]
+	"quest.0BD7355D9EE6FE41.title": "Petróleo"
+	"quest.0BF74D4C0202B11C.quest_desc": [
+		"Harina, tintes, grava… Y, más adelante, menas trituradas que rinden casi el doble."
+	]
+	"quest.0BF74D4C0202B11C.title": "Moler"
+	"quest.0C0353CDF980E26E.quest_desc": [
+		"Los Antiguos dejaron canteras lejos de todo, a más de novecientos bloques de donde empezasteis. En sus ruinas aún quedan mapas que llevan a ellas."
+	]
+	"quest.0C0353CDF980E26E.title": "La veta madre"
+	"quest.0C07C3FA3F7B0345.quest_desc": [
+		"Quien muere deja un candil donde cayó. Id a por él: en la Lumbre, con dos ascuas vivas o diez niveles, esa persona vuelve con lo que sabía."
+		""
+		"Las ascuas salen de los asedios. También podéis dejarlo estar y buscar a otra persona. A veces sale más barato, y no por eso cuesta menos."
+	]
+	"quest.0C07C3FA3F7B0345.title": "Un candil encendido"
+	"quest.0C0F7BE519792190.quest_desc": [
+		"Los topos de las cuevas a veces piden chatarra enana o engranajes, y pagan con cristales o gemas."
+	]
+	"quest.0C0F7BE519792190.title": "Chatarra por gemas"
+	"quest.0C13A2A6FFACA5E4.quest_desc": [
+		"Hubo Antiguos que se marcharon. Buscad un lomo oscuro medio enterrado con una antena y dos luces: es el Último refugio. Hay varios, y los cohetes estrellados suelen llevar un mapa."
+		""
+		"Al fondo está el núcleo de memoria que pide la última fase. Leed los dos cuadernos antes de llevároslo. Y no vayáis a solas: a quien lo guarda nadie le ha dicho que ya puede parar."
+	]
+	"quest.0C13A2A6FFACA5E4.title": "Una sucursal"
+	"quest.0C1747A49CB5B255.quest_desc": [
+		"El portal necesita doce ojos &odistintos&r, repartidos por medio mundo. En «Los doce ojos» está dónde buscar cada uno. Id cogiéndolos desde el principio, cuando os pillen de camino."
+	]
+	"quest.0C1747A49CB5B255.title": "Al End"
+	"quest.0C2D04F874DC826B.quest_desc": [
+		"Minas abandonadas y mazmorras: las de zombis, las de arañas, las de esqueletos… Si vais a picar, acabará saliendo."
+	]
+	"quest.0C2D04F874DC826B.title": "Perdido en la mina"
+	"quest.0C476CEB9E4D54F2.quest_desc": [
+		"Con la vara se manda. Clic derecho en un vecino para elegirlo y otro clic donde queráis que trabaje. Al aire, sale el menú de órdenes."
+		""
+		"Para darle casa a alguien, elegidle y tocad su cama. Si ya era de otra persona, se la cambian. Sin nadie elegido, la vara os dice qué le falta a esa habitación."
+		""
+		"Agachándoos y con clic derecho en un cofre, ese cofre pasa a ser almacén: de ahí sacan lo que gastan y ahí dejan lo que traen. En el suelo, marcáis dos esquinas y sale una zona."
+	]
+	"quest.0C476CEB9E4D54F2.title": "La vara de capataz"
+	"quest.0C53DF4E475E4E7B.quest_desc": [
+		"Los platos de Farmer's Delight llenan mucho más y dan efectos. El Gran Proyecto los pide: quien cultive y cocine es tan importante como quien mine."
+	]
+	"quest.0C53DF4E475E4E7B.title": "Cocinar de verdad"
+	"quest.0C5FBB22847450AD.quest_desc": [
+		"Ponedla bajo techo, con mesas, asientos, luz y un cofre con comida y bebida. Miradla: dice qué falta. Cuando está todo, alguien viene a atender."
+	]
+	"quest.0C5FBB22847450AD.title": "Se abre la barra"
+	"quest.0C77046D877944A6.quest_desc": [
+		"Arcano, fuego y hielo; con Elemental Wizards, también agua, tierra y viento. Pegan de lejos y a muchos. Aguantan poco."
+	]
+	"quest.0C77046D877944A6.title": "Magos"
+	"quest.0C7F3ADACC76F471.quest_desc": [
+		"El laboratorio gasta ensayos y, a cambio, descubre mejoras para vuestra facción: picar más rápido, más mineral, torretas que pegan más, un cielo que aguanta más humo…"
+		""
+		"Clic derecho para ver el árbol y elegir. Hay cola de hasta cinco, y lo que va a medias no se pierde. Nada de esto es obligatorio."
+	]
+	"quest.0C7F3ADACC76F471.title": "Bata blanca, manos negras"
+	"quest.0C8BB54155536FBF.quest_desc": [
+		"El portal del End ya no se abre con ojos de ender: pide doce ojos &odistintos&r. Hay dieciséis, así que podéis saltaros los cuatro que peor os caigan."
+		""
+		"No corre prisa hasta la Era del Átomo. Pero si pasáis al lado de un templo, entrad."
+	]
+	"quest.0C8BB54155536FBF.title": "Doce miradas"
+	"quest.0C9D98127D862808.quest_desc": [
+		"Ocho bultos a la espalda. Se puede. No se debe."
+	]
+	"quest.0C9D98127D862808.title": "Mula de carga"
+	"quest.0CA916BDC3D15B05.quest_desc": [
+		"Bajo tierra hay ruinas de los Antiguos llenas de autómatas. Su chatarra la pide el Gran Proyecto y, triturada, se recicla en latón."
+		""
+		"Id de dos en dos. Las arañas mecánicas no avisan."
+	]
+	"quest.0CA916BDC3D15B05.title": "Los que vinieron antes"
+	"quest.0CB34B83EA497480.quest_desc": [
+		"Dos palacios flotan sobre el océano: uno en agua cálida y otro en agua profunda o helada. Sin volar no se llega."
+	]
+	"quest.0CB34B83EA497480.title": "Con vistas al mar"
+	"quest.0CBB5D5B051F18FC.quest_desc": [
+		"Las torretas de Ars disparan montadas y beben de los tarros que lleve el tren. No rompen vías ni pueblos."
+		""
+		"Con un brasero y el ritual del aire limpio, el tren limpia por donde pasa."
+	]
+	"quest.0CBB5D5B051F18FC.title": "Tren hechizado"
+	"quest.0CDD466E0E03E533.quest_desc": [
+		"Hay chimeneas rotas por todas partes. Se ven desde lejos: son lo único que asoma por encima de los árboles."
+		""
+		"Dentro suele haber un barril con chatarra y, con suerte, algo escrito. A veces, un mapa."
+	]
+	"quest.0CDD466E0E03E533.title": "La bandera de un pueblo"
+	"quest.0CFDDD40B9445192.quest_desc": [
+		"Gira con Create y limpia el aire. El hollín que saca se prensa en ladrillos que arden como el carbón."
+	]
+	"quest.0CFDDD40B9445192.title": "Depuradores"
+	"quest.0D09BE5776AD68E8.quest_desc": [
+		"Fabrica el manual descargado y déjalo bajo una bobina de Tesla. No es de ninguna clase: sirve a magos y a Ingenieros."
+		""
+		"A las máquinas les sienta fatal. El Regente es una máquina."
+	]
+	"quest.0D09BE5776AD68E8.title": "Manual del rayo"
+	"quest.0D6945D33F2DCF5E.quest_desc": [
+		"Tongbi vive en un monasterio de montaña y no tiene ganas de pelea: os propone subir saltando por sus pilares."
+		""
+		"Superando la prueba o venciéndolo a él se consigue el &6cristal del Asceta&r, el del &eMaestro de la Fuerza&r y el &fMago de Aire&r."
+	]
+	"quest.0D6945D33F2DCF5E.title": "La prueba del Escultor"
+	"quest.0D7D203BE4BF6D5B.quest_desc": [
+		"La fase pide uno. Cada jefe grande deja un solo trofeo: el Wither, la Hidra, el Ur-Ghast, la Reina de las Nieves, los de L_Ender's Cataclysm, la Quimera… Si vale, lo pone en su ayuda, en dorado. Son cosa de todo el grupo: la vida de los jefes sube con cada jugador que haya."
+	]
+	"quest.0D7D203BE4BF6D5B.title": "Un trofeo mayor"
+	"quest.0D97B065B93BBCF8.quest_desc": [
+		"Para quien no quiere ni espada: guanteletes, gorra y malas pulgas. Los ganchos mandan al enemigo por los aires, y con aguante de sobra vais detrás."
+		""
+		"Un guantelete son tres lingotes y tres cueros. Dos personas con esto y una maga detrás limpian una oleada."
+	]
+	"quest.0D97B065B93BBCF8.title": "Pelea de taberna"
+	"quest.0DA503832331E3E5.quest_desc": [
+		"El Regente vuela, dispara un rayo que recorre el suelo y apaga todo lo que pilla. Cuando se escude, id a por sus centinelas."
+	]
+	"quest.0DA503832331E3E5.title": "Una fortaleza"
+	"quest.0DAF24E80840637C.quest_desc": [
+		"Este se fabrica: dos conductos, los cuatro corales de colores, tinta brillante y un ojo de ender. Es la excusa para ir a un arrecife."
+	]
+	"quest.0DAF24E80840637C.title": "De los de antes, a mano"
+	"quest.0DBF15D8E0E37E94.quest_desc": [
+		"Lanzad cualquiera de los dieciséis y seguidlo: lleva a una fortaleza bajo tierra. A veces se rompe al caer, así que tirad uno que tengáis repetido."
+		""
+		"Allí está el portal. Un ojo en cada marco, y abajo."
+	]
+	"quest.0DBF15D8E0E37E94.title": "Seguid al ojo"
+	"quest.0DE35D2736920492.quest_desc": [
+		"Una runa en blanco, oro, amatista y prensa, tres vueltas. Para la espada única hace falta además el trofeo de un jefe de los grandes."
+	]
+	"quest.0DE35D2736920492.title": "Tablillas en cadena"
+	"quest.0DFB1E9D8A65033F.quest_desc": [
+		"De noche los monstruos van a por las aldeas, y su guardia no siempre basta. Quedarse a defenderlas es la forma más rápida de hacer amigos."
+		""
+		"Si se quedan sin guardia lo dirán. Ayudad a cubrir las bajas y volverá antes."
+	]
+	"quest.0DFB1E9D8A65033F.title": "Pasar la noche fuera"
+	"quest.0DFB52B87E64C218.quest_desc": [
+		"Tecla K. Dos pestañas: clases y armas. En la de clases hay veintiún caminos y solo se sigue &luno&r; al principio de cada camino pone qué haces, con qué arma y con quién combina."
+		""
+		"Para cambiar de camino, un Orbe del olvido."
+	]
+	"quest.0DFB52B87E64C218.title": "Árbol de habilidades"
+	"quest.0E07CA3DD9981B95.quest_desc": [
+		"Quien atiende oye cosas y las cuenta por unas monedas o algo de género. A veces, con mapa."
+	]
+	"quest.0E07CA3DD9981B95.title": "Dicen que…"
+	"quest.0E11D92B97A1CB6F.quest_desc": [
+		"Quien habla por la aldea siempre tiene tres encargos: traer cosas, plantar, limpiar el aire, quitar bichos de en medio."
+		""
+		"Cumplid y os mirarán con otros ojos. Pegad a uno de los suyos y también se acordarán."
+	]
+	"quest.0E11D92B97A1CB6F.title": "Un favor"
+	"quest.0E21C6D97DAB6D51.quest_desc": [
+		"Cuando estéis todos. Encendedlo."
+		""
+		"Él apagó el mundo para que hubiera cielo, porque a su orden le faltaban dos palabras: &osin vigilar&r. Demostradle que se pueden tener las dos cosas."
+	]
+	"quest.0E21C6D97DAB6D51.title": "El Regente"
+	"quest.0E27203BE3A3EED3.quest_desc": [
+		"Un horno que lleva siglos encendido y que nadie ha venido a apagar. Preguntaos por qué."
+	]
+	"quest.0E27203BE3A3EED3.title": "La fundición"
+	"quest.0E376588AA560ED0.quest_desc": [
+		"En el techo, dos entradas de varillas (una para uranio y otra para grafito), una de agua y una salida para el eje. En el plano, tres de uranio en fila, un grafito encima del de en medio y otro debajo. Clic con el plano en el controlador, y a girar."
+		""
+		"Antes de encender, agua: que la bomba gire a 32 RPM o más, y esperad a que el depósito suba. Con menos no da abasto y se calienta solo."
+		""
+		"El reactor pequeño aguanta 256 de calor y ese plano da 224. Cada uranio suma 64, y 32 más por cada uranio que tenga pegado; cada grafito quita 32."
+		""
+		"Si el grafito o el agua se acaban antes que el uranio, explota de verdad y deja la zona radiactiva. Lejos de la granja y con la alarma puesta."
+	]
+	"quest.0E376588AA560ED0.title": "Sin volar la granja"
+	"quest.0E55FF43CD7F4144.quest_desc": [
+		"Una torre enorme con una brecha en el costado. Llegaron a tener el cielo limpio. Y entonces le dieron las llaves a la máquina."
+	]
+	"quest.0E55FF43CD7F4144.title": "La cuenta del humo"
+	"quest.0E5745FB301EAD70.quest_desc": [
+		"Nada de este mundo avanza con el tiempo. No hay luna de sangre ni día 100."
+		""
+		"Los asedios los traen los vecinos con los que os llevéis mal, y avisan antes. Si nadie os tiene ganas, nadie viene."
+		""
+		"El &7humo&r solo estropea lo que tiene cerca: ensucia el aire, enferma y saca mutantes alrededor. Con cultivos, árboles y filtros se mantiene a raya."
+	]
+	"quest.0E5745FB301EAD70.title": "Aquí no hay reloj"
+	"quest.0E71B2801D011F2A.quest_desc": [
+		"Cuatro bobinas bajo la segunda pasarela y ocho linternas de uranio, que forman la cabina y la luz del faro. Cada una lleva uranio dentro: tranquilos, va bien cerrada."
+	]
+	"quest.0E71B2801D011F2A.title": "La linterna"
+	"quest.0E754EDABE5953D7.quest_desc": [
+		"La gran ciudad enterrada. No sale en ningún mapa."
+	]
+	"quest.0E754EDABE5953D7.title": "El último turno"
+	"quest.0EA73BF3FD28184E.quest_desc": [
+		"Las gemas de fuente las pide el Gran Proyecto. Ars Nouveau y Create se entienden: con Ars Creo la magia mueve máquinas y las máquinas dan magia."
+	]
+	"quest.0EA73BF3FD28184E.title": "Magia enlatada"
+	"quest.0EB3F932E75B8583.quest_desc": [
+		"Cañones de verdad, fundidos por vosotros. En un asedio arrancan de un tiro el blindaje de los grandes y no rompen vuestra base."
+		""
+		"Cubrid el afuste: vendrán a atascarlo."
+	]
+	"quest.0EB3F932E75B8583.title": "Argumentos de calibre grande"
+	"quest.0EB7E01928897C7A.quest_desc": [
+		"No hay teletransportes: las distancias se ganan con trenes y dirigibles. Una línea al Nether o a la mina ahorra horas."
+	]
+	"quest.0EB7E01928897C7A.title": "El primer tren"
+	"quest.0EBDB5056E18F644.quest_desc": [
+		"Pupila de bruja y ojo de ender, a la mesa de trabajo. La pupila la sueltan las brujas, aunque les cuesta, y en sus cabañas suele haber alguna."
+	]
+	"quest.0EBDB5056E18F644.title": "Mal de ojo"
+	"quest.0ED5529031D537D1.quest_desc": [
+		"Dos de Cataclysm para calentar. &6El Heraldo&r está apagado en la fábrica antigua, en las cuevas profundas, y se enciende con una estrella del Nether. &6El Remanente Antiguo&r, bajo la pirámide maldita del desierto."
+		""
+		"Guardan el &bojo corrupto&r y el &bojo viejo&r."
+	]
+	"quest.0ED5529031D537D1.title": "Chatarra y arena"
+	"quest.0F0FA1A79CEC7DF7.quest_desc": [
+		"Ganad un asedio y la noche siguiente saldrá una luna buena: o hechizos más fuertes, o encantar más barato. Dejad limpio de verdad un sitio muy sucio y será la de la cosecha."
+		""
+		"Con mucho humo encima, la luna no se ve y no hace nada."
+	]
+	"quest.0F0FA1A79CEC7DF7.title": "Una luna ganada"
+	"quest.0F175C14C69D0515.quest_desc": [
+		"Donad lo que pide el Gran Proyecto, colocad su primera capa, encendedlo y aguantad. Os traerá arañas mecánicas y ahogados: poned antorchas, una muralla y comed bien antes."
+	]
+	"quest.0F175C14C69D0515.title": "Encender la Era del Vapor"
+	"quest.0F5F2E54F13E47DB.quest_desc": [
+		"Hay campamentos de aventureros en los llanos, el desierto y la nieve. El mapa que traéis al empezar lleva al más cercano. Quien esté allí cuenta rumores, cambia cosas y, por 32 esmeraldas, se viene con vosotros."
+		""
+		"No toda esa gente es de fiar. A quien asalta los caminos se le puede dar su merecido… y luego perdonarle: clic derecho cuando caiga, y se une."
+		""
+		"Cada persona lleva una sola compañía a la vez, y si cae la podéis levantar. El diario de los gremios se abre con Alt+J."
+	]
+	"quest.0F5F2E54F13E47DB.title": "Gente de paso"
+	"quest.0F61797CA6124E50.quest_desc": [
+		"Un ordenador con patas. Se programan en Lua y, con un pico, cavan túneles, talan o reponen los remaches de las torretas mientras estáis fuera."
+		""
+		"La última fase pide cuatro. Haced alguna más: a estas os va a dar pena soltarlas."
+	]
+	"quest.0F61797CA6124E50.title": "Cuatro tortugas"
+	"quest.0F67912A267C6EF8.quest_desc": [
+		"La prensa hace chapas. El mezclador, aleaciones. Con los dos y un poco de calor tendréis latón, y el latón lo abre todo."
+	]
+	"quest.0F67912A267C6EF8.title": "Prensa y mezclador"
+	"quest.0F6B532FFC53B519.quest_desc": [
+		"El Wither. Este trofeo ya lo queríais para el Gran Proyecto, así que va incluido."
+	]
+	"quest.0F6B532FFC53B519.title": "Tres cabezas, un ojo"
+	"quest.0F71C42E32DF2375.quest_desc": [
+		"Con esto empieza un pueblo. Ponedla donde queráis vivir: el terreno de alrededor pasa a ser vuestro y crece con la gente."
+		""
+		"Cada vecino necesita &lsu casa&r: una habitación cerrada con cama, puerta, luz y algún mueble, y una persona en cada una. La choza del menú de obras ya cumple."
+		""
+		"Un fuego encendido se ve de lejos. Con una casa libre, alguien vendrá hacia él… y lo cogerán por el camino. El chat os dirá dónde está."
+		""
+		"Clic derecho en la Lumbre para verlo todo: quién vive, qué hace, qué falta."
+	]
+	"quest.0F71C42E32DF2375.title": "Encender la Lumbre"
+	"quest.0F89059A23E1F7AF.quest_desc": [
+		"El eje le entra por abajo: cuanto más rápido gire, más dispara. Los remaches se le meten a mano, con un embudo o con una cinta."
+		""
+		"Una prensa saca el doble de remaches por lingote que haciéndolos a mano."
+	]
+	"quest.0F89059A23E1F7AF.title": "Torreta de vapor"
+	"quest.0F9BE90B5BA2D010.quest_desc": [
+		"Cada columna es una era: de izquierda a derecha, Piedra, Vapor, Acero, Átomo e IA. Es un consejo, no una puerta: podéis ir a por quien queráis cuando queráis."
+		""
+		"Los jefes crecen un poco con cada era, mucho menos que los monstruos corrientes. Dejarlos para luego no los pone imposibles."
+		""
+		"Cada uno guarda algo suyo: un &bojo del End&r, el &6cristal&r de una clase o un trofeo que se transforma. La primera vez que alguien vence a un jefe, su cristal o su ojo sale seguro; después, a veces. Pasad el ratón por encima de cristales y ojos y os dirán a quién buscar."
+	]
+	"quest.0F9BE90B5BA2D010.title": "De abajo arriba"
+	"quest.0FA9CCA62932FE67.quest_desc": [
+		"Quien va de operario da vueltas a una manivela o empuja una noria de paso: giro sin humo para las primeras máquinas. El &omolino de noria&r ya viene montado."
+		""
+		"Quien va de porteador lleva cosas entre cofres, tolvas, cintas y depósitos. La vara dice de dónde y adónde."
+	]
+	"quest.0FA9CCA62932FE67.title": "Manos para la fábrica"
+	"quest.0FABFC13B4EE768F.quest_desc": [
+		"Hidromiel, cera y lo que más odie el bicho, en un mezclador caliente. Úsalo con el arma en la otra mano: aguanta una salida entera y solo se gasta contra los suyos."
+	]
+	"quest.0FABFC13B4EE768F.title": "Un aceite para cada bicho"
+	"quest.0FB97AFD83AFBDB9.quest_desc": [
+		"Con toque de seda, los criaderos se recogen y se colocan en otro sitio. Y se mejoran a base de objetos: más rápidos, más bichos, sin jugador cerca…"
+	]
+	"quest.0FB97AFD83AFBDB9.title": "Mudanza de criaderos"
+	"quest.0FE7B434726A4807.quest_desc": [
+		"Aquí se eligen los libros de clase: ponéis un libro, lapislázuli y escogéis. No es para siempre: podéis llevar otro libro cuando queráis."
+		""
+		"Combinaciones que funcionan: uno que aguante, uno que cure y dos que peguen."
+	]
+	"quest.0FE7B434726A4807.title": "La Mesa de Vinculación de Hechizos"
+	"quest.0FF36E71C9D61979.quest_desc": [
+		"Cuerpo a cuerpo: a escondidas, con escudo o a gritos."
+	]
+	"quest.0FF36E71C9D61979.title": "Pícaros, guerreros y berserkers"
+}

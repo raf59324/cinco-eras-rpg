@@ -1,0 +1,11 @@
+{
+ "difficulty.type.adventure": "𜻡 Aventura %s",
+ "difficulty.type.apocalypse": "𜻣 Apocalipsis %s",
+ "difficulty.type.boss": "𜻣 Jefe %s",
+ "difficulty.type.boss_dungeon": "𜻣 Mazmorra de Jefe %s",
+ "difficulty.type.dungeon": "𜻢 Mazmorra %s",
+ "difficulty.type.heroic": "𜻣 Heroico %s",
+ "difficulty.type.mythic": "𜻣 Mítico %s",
+ "difficulty.type.settlement": "𜻤 Asentamiento",
+ "item.power.level": "§f𜻠§r Nivel de Poder: %s"
+}

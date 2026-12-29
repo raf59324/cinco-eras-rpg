@@ -1,0 +1,36 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "key": {
+  "S": [
+   {
+    "tag": "c:wood_sticks"
+   },
+   {
+    "item": "minecraft:stick"
+   }
+  ],
+  "D": [
+   {
+    "item": "minecraft:iron_ingot"
+   }
+  ],
+  "F": [
+   {
+    "item": "minecraft:flint_and_steel"
+   }
+  ],
+  "$": {
+   "item": "create:electron_tube"
+  }
+ },
+ "pattern": [
+  "  D",
+  " $ ",
+  "FSS"
+ ],
+ "result": {
+  "id": "artificers:flintlock"
+ },
+ "category": "equipment",
+ "show_notification": true
+}

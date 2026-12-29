@@ -1,0 +1,94 @@
+{
+	id: "0A5DFBD7987B668F"
+	filename: "hollin_taberna"
+	group: ""
+	order_index: 11
+	icon: { count: 1, id: "hollin_taberna:barra" }
+	default_quest_shape: "rsquare"
+	default_hide_dependency_lines: false
+	quest_links: [ ]
+	images: [ ]
+	quests: [
+		{
+			id: "0C5FBB22847450AD"
+			x: 0.00d
+			y: 0.00d
+			icon: { count: 1, id: "hollin_taberna:barra" }
+			tasks: [
+				{ id: "00C7FC27DAD5A657", type: "item", item: { count: 1, id: "hollin_taberna:barra" } }
+			]
+			rewards: [
+				{ id: "0D0B667B91CB64C6", type: "item", item: { count: 1, id: "minecraft:honey_bottle" }, count: 4 }
+				{ id: "0215925D87D6F0A0", type: "xp_levels", xp_levels: 2 }
+			]
+		}
+		{
+			id: "0105272182CBFC1C"
+			x: 2.00d
+			y: 0.00d
+			icon: { count: 1, id: "minecraft:barrel" }
+			dependencies: ["0C5FBB22847450AD"]
+			tasks: [
+				{ id: "03136F99D1F6F164", type: "checkmark" }
+			]
+			rewards: [
+				{ id: "0B1F5A0B43F73F50", type: "item", item: { count: 1, id: "minecraft:bread" }, count: 16 }
+				{ id: "0BA7068B622E9F83", type: "xp_levels", xp_levels: 2 }
+			]
+		}
+		{
+			id: "0E07CA3DD9981B95"
+			x: 4.00d
+			y: -1.00d
+			icon: { count: 1, id: "minecraft:map" }
+			dependencies: ["0105272182CBFC1C"]
+			tasks: [
+				{ id: "04570BA8B4979029", type: "checkmark" }
+			]
+			rewards: [
+				{ id: "0563AC53EA4DF696", type: "item", item: { count: 1, id: "minecraft:spyglass" } }
+				{ id: "010B3339BDFDD8EF", type: "xp_levels", xp_levels: 1 }
+			]
+		}
+		{
+			id: "0965500114CD79DD"
+			x: 2.00d
+			y: 2.00d
+			icon: { count: 1, id: "hollin_taberna:estofado_de_fundicion" }
+			dependencies: ["0C5FBB22847450AD"]
+			tasks: [
+				{ id: "05933C8A0DA089FB", type: "item", item: { count: 1, id: "hollin_taberna:estofado_de_fundicion" } }
+			]
+			rewards: [
+				{ id: "03EBA0D9F7129AB9", type: "item", item: { count: 1, id: "farmersdelight:onion" }, count: 8 }
+				{ id: "096FAAA0412C3305", type: "xp_levels", xp_levels: 2 }
+			]
+		}
+		{
+			id: "08AF57C5D9F74C80"
+			x: 4.00d
+			y: 1.00d
+			icon: { count: 1, id: "hollin_taberna:vitrina" }
+			dependencies: ["0105272182CBFC1C"]
+			tasks: [
+				{ id: "0F8D573D9BAC50E0", type: "item", item: { count: 1, id: "hollin_taberna:vitrina" } }
+			]
+			rewards: [
+				{ id: "03C7497E5DA32D04", type: "xp_levels", xp_levels: 3 }
+			]
+		}
+		{
+			id: "04850F8D85749A33"
+			x: 4.00d
+			y: 3.00d
+			icon: { count: 1, id: "minecraft:note_block" }
+			dependencies: ["0965500114CD79DD"]
+			tasks: [
+				{ id: "08F1D5916242003E", type: "checkmark" }
+			]
+			rewards: [
+				{ id: "0EB979A94BE08D10", type: "xp_levels", xp_levels: 2 }
+			]
+		}
+	]
+}

@@ -1,0 +1,14 @@
+# bloque: peligro
+name = "Mebahel's Creatures - Dwarven Automatons"
+filename = "mebahel-creatures-dwarven-2.0.1-neoforge-1.21.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/Cx9s7YeK/versions/3VZPTZR7/mebahel-creatures-dwarven-2.0.1-neoforge-1.21.1.jar"
+hash-format = "sha512"
+hash = "97f6163bcf6e2c194397e5c091d6459e795c81d38149a1923cc36f399ce40ec609824c91c446c226710216574b81e3e5bd0e87a1a79db26ecb57b4c02fdf2578"
+
+[update]
+[update.modrinth]
+mod-id = "Cx9s7YeK"
+version = "3VZPTZR7"

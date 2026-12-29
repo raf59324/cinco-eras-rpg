@@ -1,0 +1,31 @@
+{
+ "type": "minecraft:crafting_shapeless",
+ "category": "misc",
+ "result": {
+  "count": 1,
+  "id": "ars_nouveau:ritual_moonfall"
+ },
+ "ingredients": [
+  {
+   "item": "ars_nouveau:blue_archwood_log"
+  },
+  {
+   "item": "minecraft:clock"
+  },
+  {
+   "item": "ars_nouveau:water_essence"
+  },
+  {
+   "item": "hollin:ascua_viva"
+  },
+  {
+   "item": "hollin:ascua_viva"
+  },
+  {
+   "item": "hollin:ascua_viva"
+  },
+  {
+   "item": "hollin:ascua_viva"
+  }
+ ]
+}

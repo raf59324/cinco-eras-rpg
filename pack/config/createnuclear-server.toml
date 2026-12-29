@@ -1,0 +1,5 @@
+# Solo lo que cambiamos: el resto lo completa el mod. 5000 es su máximo (4 min 10 s por varilla).
+[rods]
+	uranium_rod_lifetime_ticks = 5000
+	graphite_rod_lifetime_ticks = 5000
+	"Thorium rod lifetime (in ticks)" = 5000

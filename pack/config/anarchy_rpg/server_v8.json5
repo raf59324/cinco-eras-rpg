@@ -1,0 +1,334 @@
+{
+	// Guild Hall: deprecated in 3.0 (its dimension, commands and hooks are disabled); returns in 3.1
+	"guild": false,
+	// Currency item: worth exactly 1 in Exchange and hiring
+	"currencyItem": "minecraft:emerald",
+	// Minibosses can spawn in the Nether
+	"hell": true,
+	// Spawn the miniboss inside its worldgen encounter structure. When false, the structures still generate but spawn empty.
+	"structureEncounterSpawns": true,
+	// Chance for Templars to spawn naturally
+	"templarSpawnChance": 1.0,
+	// Templar maxHealth 
+	"templarMaxHealth": 25.0,
+	// Templar Armor 
+	"templarArmor": 12.0,
+	// Templar Attack Damage 
+	"templarAttackDamage": 0.0,
+	// Templar Movement Speed 
+	"templarMovementSpeed": 1.399999976158142,
+	// Templar Healing Power 
+	"templarHealingPower": 4.0,
+	// Chance for Fire Mages to spawn naturally
+	"fireMageSpawnChance": 1.0,
+	// Fire Mages maxHealth 
+	"fireMageMaxHealth": 25.0,
+	// Fire Mages Armor 
+	"fireMageArmor": 4.0,
+	// Fire Mages Movement Speed 
+	"fireMageMovementSpeed": 1.2000000476837158,
+	// Fire Mages Fire Power 
+	"fireMageFirePower": 4.0,
+	// Chance for Juggernauts to spawn naturally
+	"juggernautSpawnChance": 1.0,
+	// Juggernauts maxHealth 
+	"juggernautMaxHealth": 25.0,
+	// Juggernauts Armor 
+	"juggernautArmor": 16.0,
+	// Juggernauts Defiance 
+	"juggernautDefiance": 2.0,
+	// Juggernauts Attack Damage 
+	"juggernautAttackDamage": 1.0,
+	// Juggernauts Movement Speed Modifier
+	"juggernautMovementSpeed": 1.0,
+	// Juggernauts Knockback Resistance 
+	"juggernautKnockbackResistance": 0.75,
+	// Chance for Rogues to spawn naturally
+	"rogueSpawnChance": 1.0,
+	// Rogues Max Health 
+	"rogueMaxHealth": 25.0,
+	// Rogues Armor 
+	"rogueArmor": 8.0,
+	// Rogues Attack Damage 
+	"rogueAttackDamage": 1.0,
+	// Rogues Movement Speed 
+	"rogueMovementSpeed": 1.399999976158142,
+	// Rogues Suppress 
+	"rogueSuppress": 40.0,
+	// Rogues Evasion 
+	"rogueEvasion": 40.0,
+	// Chance for Mercenaries to spawn naturally
+	"mercenarySpawnChance": 1.0,
+	// Mercenary Max Health 
+	"mercenaryMaxHealth": 25.0,
+	// Mercenaries Armor 
+	"mercenaryArmor": 10.0,
+	// Mercenaries Ranged Damage: added to each crossbow bolt they fire
+	"mercenaryRangedDamage": 0.0,
+	// Mercenaries Movement Speed Modifier
+	"mercenaryMovementSpeed": 1.399999976158142,
+	// Mercenary Defiance 
+	"mercenaryDefiance": 1.0,
+	// Adventurer Scale 
+	"scale": 1.0,
+	// Forsaken Magus maxHealth 
+	"magusMaxHealth": 400.0,
+	// Forsaken Magus Armor 
+	"magusArmor": 8.0,
+	// Forsaken Magus Movement Speed 
+	"magusMovementSpeed": 1.2000000476837158,
+	// Forsaken Magus KnockbackResistance 
+	"magusKnockbackResistance": 1.0,
+	// Forsaken Magus Fire Power 
+	"magusFirePower": 8.0,
+	// Forsaken Magus Frost Power 
+	"magusFrostPower": 8.0,
+	// Forsaken Magus Arcane Power 
+	"magusArcanePower": 8.0,
+	// Forsaken Magus Soul Power 
+	"magusSoulPower": 8.0,
+	// Forsaken Magus Lightning Power 
+	"magusLightningPower": 8.0,
+	// Alpha Lightning Power 
+	"alphaLightningPower": 8.0,
+	// Alpha Attack Damage 
+	"alphaAttackDamage": 8.0,
+	// Alpha Arcane Power 
+	"alphaArcanePower": 8.0,
+	// Alpha Fire Power 
+	"alphaFirePower": 8.0,
+	// Alpha Health Power 
+	"alphaHealth": 800.0,
+	// Alpha Armor 
+	"alphaArmor": 12.0,
+	// Beta Frost Power 
+	"betaFrostPower": 8.0,
+	// Beta Attack Damage 
+	"betaAttackDamage": 8.0,
+	// Beta Lightning Power 
+	"betaLightningPower": 8.0,
+	// Beta Health 
+	"betaHealth": 800.0,
+	// Beta Armor 
+	"betaArmor": 12.0,
+	// Uber Alpha Health
+	"alphaUberHealth": 1200.0,
+	// Uber Alpha Armor
+	"alphaUberArmor": 16.0,
+	// Uber Alpha Fire Power
+	"alphaUberFirePower": 12.0,
+	// Uber Alpha Arcane Power
+	"alphaUberArcanePower": 12.0,
+	// Uber Alpha Lightning Power
+	"alphaUberLightningPower": 12.0,
+	// Uber Alpha Attack Damage
+	"alphaUberAttackDamage": 12.0,
+	// Uber Beta Health
+	"betaUberHealth": 1200.0,
+	// Uber Beta Armor
+	"betaUberArmor": 16.0,
+	// Uber Beta Frost Power
+	"betaUberFrostPower": 12.0,
+	// Uber Beta Lightning Power
+	"betaUberLightningPower": 12.0,
+	// Uber Beta Attack Damage
+	"betaUberAttackDamage": 12.0,
+	// Deatomization Storm Base Radius
+	"stormBaseRadius": 5.0,
+	// Deatomization Storm Pulse Amplitude
+	"stormPulseAmplitude": 0.800000011920929,
+	// Distance from existing Minibosses within which new ones cannot spawn (Deprecated)
+	"areaCannotSpawn": 30.0,
+	// Chance for adventurers to be Petrified upon Spawn
+	"petrifyChance": 0.0,
+	// Minibosses target players on sight
+	"trueAnarchy": false,
+	// Minibosses target each other on sight (Takes precedence over Despotism)
+	"betrayal": false,
+	// Minibosses conduct patrols with each other (Incompatible with Betrayal)
+	"despotism": true,
+	// Minibosses friendly fire multiplier (No effect with Betrayal on)
+	"friendlyFire": 0.20000000298023224,
+	// Global Spawn Multiplier (Integer)
+	"mult": 1,
+	// Time in days from the beginning of the world until the first patrols can happen
+	"patrolGrace": 0,
+	// Patrol Cooldown (Ticks != 0)
+	"patrolCooldown": 12000,
+	// Patrol Cooldown Random Addition (Ticks != 0)
+	"patrolAdded": 1200,
+	// Debug NPC spawning requirements.
+	"debug": false,
+	// Make NPCs only spawn near players that have fulfilled advancement requirements
+	"enableAdvancementRequirement": false,
+	// List of Advancements and their required state for mobs to spawn near a player. Format: id,boolean
+	"advancements": {
+		"examplemod:exampleadvancement": false
+	},
+	// All advancements and states required to be fulfilled for a mob to spawn.
+	"allRequired": false,
+	// Distance to enforce advancement requirement.
+	"distance": 128.0,
+	// Standing: lowest value a player's standing with a guild can fall to
+	"standingMin": -100,
+	// Standing: highest value a player's standing with a guild can rise to
+	"standingMax": 100,
+	// Standing: below this, a guild's adventurers attack on sight and refuse to talk
+	"standingHostileBelow": -20,
+	// Standing: negative standing recovers toward 0 by this much per in-game day (24000 ticks of world time), online or not. 0 turns recovery off
+	"standingRecoveryPerDay": 2,
+	// Guilds can grow wary of you but never hostile: standing below the hostile threshold counts as wary, so nobody attacks on sight (anyone you attack still fights back). Off: bad standing makes adventurers hostile
+	"guildsNeverHostile": false,
+	// Standing: below this (and not hostile), a guild's adventurers are wary
+	"standingWaryBelow": -5,
+	// Standing: above this, a guild's adventurers are friendly
+	"standingFriendlyAbove": 20,
+	// Standing: above this, a guild's adventurers are devoted
+	"standingDevotedAbove": 50,
+	// Standing change for killing a guild's adventurer
+	"standingKillMember": -20,
+	// Standing change for provoking a guild's adventurer
+	"standingProvokeMember": -4,
+	// Standing change for sparing a defeated adventurer
+	"standingSpareMember": 8,
+	// Adventurers attack adventurers of a guild their own guild is at war with (ignored when betrayal is on)
+	"factionWarfare": true,
+	// Adventurers who are not camp or tower residents (natural spawns, wanderers, encounter bosses; not patrols) are Forsaken: no guild, hostile on sight, and at odds with every guild
+	"forsakenOutsideCamps": true,
+	// Exchange: each extra stack requested raises the price of everything requested by this fraction
+	"exchangeMarkupPerStack": 0.15,
+	// Exchange: price multiplier from the angriest adventurer still willing to talk (the most prices ever rise)
+	"exchangeAngryPriceMultiplier": 2.0,
+	// Exchange: price multiplier from a devoted adventurer (the most prices ever fall)
+	"exchangeDevotedPriceMultiplier": 0.75,
+	// Exchange: rolls of the adventurer's own drop pool (its loot table, including Spell Engine and RPG Series drops) into its stock
+	"exchangeStockDropRolls": 4,
+	// Exchange: chance that an adventurer's stock carries one boss key (item tag anarchy_rpg:boss_keys)
+	"exchangeBossKeyChance": 0.08,
+	// Exchange: chance that an adventurer's stock includes some generic dungeon loot
+	"exchangeDungeonLootChance": 0.3,
+	// Exchange: chest loot tables the dungeon loot is drawn from (one is picked at random). Empty restores the defaults
+	"exchangeDungeonLootTables": [
+		"minecraft:chests/simple_dungeon",
+		"minecraft:chests/abandoned_mineshaft",
+		"minecraft:chests/desert_pyramid",
+		"minecraft:chests/jungle_temple"
+	],
+	// Exchange: at most this many stacks of a dungeon loot roll make it into the stock
+	"exchangeDungeonLootMaxStacks": 3,
+	// Exchange: weapons drawn from the adventurer's weapon pool into its stock
+	"exchangeStockWeapons": 3,
+	// Exchange: rolls of the anarchy_rpg:exchange/supplies loot table into an adventurer's stock
+	"exchangeStockSupplyRolls": 3,
+	// Standing change for completing a trade
+	"standingTrade": 1,
+	// Hubs (camps and towers): how many adventurers live in each
+	"hubResidents": 8,
+	// Hubs: ticks between rotations (72000 = 3 Minecraft days)
+	"hubRotationTicks": 72000,
+	// Hubs: how many of the longest-staying residents leave at each rotation
+	"hubRetireCount": 4,
+	// Hubs: with a player within this many blocks, rotating residents walk out and replacements walk in from the edge; otherwise they simply go and come
+	"hubWatchRadius": 48.0,
+	// Hubs: chunks around each player checked for hub structures
+	"hubScanRadiusChunks": 8,
+	// Companions: ticks a companion stays down after a lethal blow before getting back up
+	"companionDownedTicks": 1200,
+	// Companions: fraction of max health a companion gets back up with
+	"companionReviveHealth": 0.5,
+	// Companions: ticks before an owner can raise their downed companion by right-clicking it again (it gets up with the health it has)
+	"companionRaiseCooldownTicks": 600,
+	// Companions: within this many blocks of base (same dimension) a companion walks home; farther, the trip is simulated
+	"companionWalkRange": 128.0,
+	// Companions: simulated travel speed, in blocks per tick (0.2 = 4 blocks a second)
+	"companionTravelBlocksPerTick": 0.2,
+	// Companions: a simulated trip between dimensions never takes longer than this many ticks (48000 = 2 days)
+	"companionCrossDimensionMaxTicks": 48000,
+	// Companions: price (in currency items) to hire an adventurer at neutral standing; standing raises or lowers it like Exchange prices
+	"companionHirePrice": 32.0,
+	// Standing change for hiring a guild's adventurer
+	"standingHire": 2,
+	// Companions: a companion that has been away from its online owner this long (unloaded, another dimension, or too far) makes its way home
+	"companionLostTimeoutTicks": 2400,
+	// Companions: farther than this from its online owner (same dimension) counts as away
+	"companionLostDistance": 256.0,
+	// Companions: health regained per second while out of combat near the owner's spawn point
+	"companionRestHealPerSecond": 1.0,
+	// Companions: how close to the owner's spawn point (same dimension) a companion must be to heal at rest
+	"companionRestRadius": 64.0,
+	// Companions: a rendezvous point must be within this many blocks of the owner's spawn point
+	"companionRendezvousRadius": 64.0,
+	// Companions: a following companion comes along when its owner teleports or changes dimension (waystones, /tp, portals, respawning)
+	"companionFollowTeleports": true,
+	// Companions: a following companion farther than this many blocks from its owner breaks off combat and comes back (0 = never)
+	"companionLeashDistance": 24.0,
+	// Companions: an owner moving more than this many blocks in a single tick counts as a teleport
+	"companionTeleportJumpDistance": 16.0,
+	// Companions: radius, in blocks, of the ring a Juggernaut patrols around its owner's spawn point
+	"companionPatrolRadius": 24.0,
+	// Companions: a patrolling Juggernaut that has not completed a round in this many ticks (not counting fights) is stuck, and is brought back to the spawn point
+	"companionPatrolCircuitTicks": 1800,
+	// Companions: a Rogue leading the way waits when its owner falls this many blocks behind
+	"companionGuideWaitDistance": 16.0,
+	// Companions: a leading Rogue kept waiting this many ticks heads home instead (catching up with it on the way resumes the lead)
+	"companionGuideWaitTimeoutTicks": 1200,
+	// Companions: a Rogue gives up leading after this many ticks (24000 = a day)
+	"companionGuideMaxTicks": 24000,
+	// Companions: how many of a recruited Mercenary's oldest stacks are swapped for fresh ones each day
+	"companionTraderCycleCount": 4,
+	// Camps: each player starts out (on first joining) with an explorer map to the nearest adventurers' camp
+	"startWithCampMap": true,
+	// Camps: ticks after joining before the camp map is given, so starter-kit mods that clear or replace the inventory on first join go first (100 = 5 s)
+	"campMapDelayTicks": 100,
+	// Camp services: base price, in currency, of a Juggernaut guarding its camp, and how long it guards (ticks)
+	"campGuardPrice": 24.0,
+	"campGuardTicks": 24000,
+	// Camp services: base price of a Templar lifting one random curse
+	"campLiftCursePrice": 16.0,
+	// Camp services: a Mercenary's gamble costs between these (before standing), up to this many times a day
+	"campGambleMinPrice": 4.0,
+	"campGambleMaxPrice": 40.0,
+	"campGambleDailyUses": 3,
+	// Camp services: base price of a Rogue selling exact directions to a place
+	"campDirectionsPrice": 20.0,
+	// Camp services: base price of a Fire Mage enchanting the held item at random, as an enchanting table's level-30 option
+	"campEnchantItemPrice": 48.0,
+	// Camp services: lapis lazuli a Fire Mage's enchanting takes, on top of the price
+	"campEnchantItemLapis": 3,
+	// Rumors: how many rumors an adventurer can hold at once
+	"rumorChargesMax": 3,
+	// Rumors: a wandering adventurer hears one new rumor per this many ticks of world time (24000 = a day; 0 = never)
+	"rumorRegenTicks": 24000,
+	// Rumors: a companion hears one new rumor per this many blocks travelled with its owner away from home (0 = never)
+	"rumorCompanionBlocksPerCharge": 1500.0,
+	// Rumors: a companion hears one new rumor per this many hostile kills, its own or its owner's nearby (0 = never)
+	"rumorCompanionKillsPerCharge": 12,
+	// Rumors: chance a rumor is true when the adventurer is neutral toward you (friendly and devoted are always true)
+	"rumorTruthChanceNeutral": 0.8,
+	// Rumors: chance a rumor is true when the adventurer is wary of you
+	"rumorTruthChanceWary": 0.4,
+	// Rumors: mods whose every structure can be rumored about (one kind per mod), for mods not listed in the #anarchy_rpg:rumorable/* tags. Empty restores the defaults
+	"rumorStructureNamespaces": [
+		"nova_structures",
+		"idas",
+		"structory"
+	],
+	// Rumors, directions and guides: how far to search for structures, in chunks along either axis. Capped at 62 (about 1000 blocks): searching farther generates structure data across the whole area and lags the server
+	"rumorStructureRadiusChunks": 62,
+	// Rumors: how many structure kinds to search per question (each search is costly)
+	"rumorStructureAttempts": 4,
+	// Rumors: how far away, in blocks, a boss can be rumored about. Capped at 1000
+	"rumorBossRadius": 1000.0,
+	// Rumors: other players can be the subject of rumors (only players who have talked to an adventurer)
+	"rumorPlayers": false,
+	// Field Guide: the journal's Bosses and Structures tabs, and players learning about bosses and structures
+	"fieldGuide": true,
+	// Field Guide: open every entry to every player, without rumors, sightings or kills
+	"fieldGuideRevealAll": false,
+	// Field Guide: how far away, in blocks, a boss in line of sight counts as sighted
+	"fieldGuideSightRadius": 32.0,
+	// Client: show a toast pointing new players to the Guild Journal until they first open it (read from each player's own config)
+	"journalHintToast": true,
+	// Client: show a toast whenever you learn more about a boss or structure in the Field Guide (read from each player's own config)
+	"fieldGuideToasts": true
+}

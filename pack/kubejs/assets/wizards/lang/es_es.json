@@ -1,0 +1,10 @@
+{
+ "spell.wizards.arcane_bolt.description": "Ráfaga: mantén pulsado y dispara un proyectil tras otro, de {damage} de daño arcano cada uno.",
+ "spell.wizards.arcane_blast.description": "Un estallido en abanico, a bocajarro: {damage} de daño arcano a todos los que tengas delante, y los echa atrás. Otorga Carga Arcana, hasta {effect_amplifier_cap} veces.",
+ "spell.wizards.arcane_explosion.description": "Casi al instante, una explosión a tu alrededor: {damage} de daño arcano a los que se te han echado encima.",
+ "spell.wizards.fireball.description": "Una bola pesada que cae en arco y revienta: hasta {damage} de daño de fuego en {impact_range} bloques, y prende a quien le da.",
+ "spell.wizards.fire_scorch.description": "Prende al objetivo al momento: {damage} de daño y arde 8 segundos. Para ir saltando de uno a otro.",
+ "spell.wizards.fire_blast.description": "Mantén pulsado para cargarla: cuanto más, más grande y más fuerte. Hasta {damage} de daño de fuego en {impact_range} bloques.",
+ "spell.wizards.frost_shard.description": "Una astilla rápida que atraviesa a {pierce} enemigos y rebota en las paredes: {damage} de daño de escarcha.",
+ "spell.wizards.frostbolt.description": "Una bola lenta que salta a otros {ricochet} enemigos cercanos: {damage} de daño de escarcha a cada uno, y los ralentiza."
+}

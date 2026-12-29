@@ -1,0 +1,153 @@
+{
+	id: "03B5E6EE865C8666"
+	filename: "hollin_acero"
+	group: ""
+	order_index: 3
+	icon: { count: 1, id: "tfmg:steel_ingot" }
+	default_quest_shape: "rsquare"
+	default_hide_dependency_lines: false
+	quest_links: [ ]
+	images: [ ]
+	quests: [
+		{
+			id: "038776C3CB084628"
+			x: 0.00d
+			y: 0.00d
+			icon: { count: 1, id: "tfmg:steel_ingot" }
+			tasks: [
+				{ id: "0B4BBB6F4E29650C", type: "item", item: { count: 1, id: "tfmg:steel_ingot" }, count: 32L }
+			]
+			rewards: [
+				{ id: "0ABB35D015C2C4C3", type: "item", item: { count: 1, id: "tfmg:steel_ingot" }, count: 8 }
+				{ id: "0ECBBE56ACB371B3", type: "xp_levels", xp_levels: 2 }
+			]
+		}
+		{
+			id: "0BD7355D9EE6FE41"
+			x: 2.00d
+			y: -2.00d
+			icon: { count: 1, id: "tfmg:pumpjack_base" }
+			dependencies: ["038776C3CB084628"]
+			tasks: [
+				{ id: "0E2D1461E2DF4548", type: "item", item: { count: 1, id: "tfmg:pumpjack_base" } }
+				{ id: "0875AD217B0E1E1A", type: "item", item: { count: 1, id: "tfmg:steel_distillation_controller" } }
+			]
+			rewards: [
+				{ id: "02DBA87A22BB1191", type: "item", item: { count: 1, id: "tfmg:steel_pipe" }, count: 16 }
+			]
+		}
+		{
+			id: "0B3D8EE777BBFB9E"
+			x: 4.00d
+			y: -2.00d
+			icon: { count: 1, id: "tfmg:regular_engine" }
+			dependencies: ["0BD7355D9EE6FE41"]
+			tasks: [
+				{ id: "0845B4265FB4E43C", type: "item", item: { count: 1, id: "tfmg:regular_engine" } }
+			]
+			rewards: [
+				{ id: "07AD6ECF4BD2CE75", type: "item", item: { count: 1, id: "tfmg:gasoline_bucket" } }
+			]
+		}
+		{
+			id: "010FFA71A6FCDCC6"
+			x: 4.00d
+			y: 0.00d
+			icon: { count: 1, id: "tfmg:circuit_board" }
+			dependencies: ["038776C3CB084628"]
+			tasks: [
+				{ id: "023B2D14BB0D57D5", type: "item", item: { count: 1, id: "tfmg:circuit_board" }, count: 4L }
+				{ id: "06E3FD6094F500D1", type: "item", item: { count: 1, id: "tfmg:steel_mechanism" }, count: 4L }
+			]
+			rewards: [
+				{ id: "0F0F8163D5FECE2B", type: "item", item: { count: 1, id: "tfmg:capacitor_item" }, count: 4 }
+				{ id: "0361C5B706143A0B", type: "item", item: { count: 1, id: "tfmg:transistor_item" }, count: 4 }
+			]
+		}
+		{
+			id: "090D753ED96CB388"
+			x: 2.00d
+			y: 2.00d
+			icon: { count: 1, id: "hollin_metales:cinerio_en_bruto" }
+			dependencies: ["038776C3CB084628"]
+			tasks: [
+				{ id: "08CB92024C1ED7E5", type: "item", item: { count: 1, id: "hollin_metales:lingote_de_cinerio" }, count: 4L }
+			]
+			rewards: [
+				{ id: "0045FA74AA5FB255", type: "item", item: { count: 1, id: "minecraft:blaze_rod" }, count: 8 }
+				{ id: "0E75AA94D3908F94", type: "xp_levels", xp_levels: 3 }
+			]
+		}
+		{
+			id: "0D7D203BE4BF6D5B"
+			x: 4.00d
+			y: 2.00d
+			icon: { count: 1, id: "minecraft:nether_star" }
+			dependencies: ["090D753ED96CB388"]
+			tasks: [
+				{ id: "0B550B7D0468FC29", type: "checkmark" }
+			]
+			rewards: [
+				{ id: "0E71C9731AF55E0A", type: "item", item: { count: 1, id: "minecraft:enchanted_golden_apple" } }
+				{ id: "011DBEEC636F5ECC", type: "xp_levels", xp_levels: 5 }
+			]
+		}
+		{
+			id: "08A32B266C329DBC"
+			x: 6.00d
+			y: 0.00d
+			icon: { count: 1, id: "hollin_arcano:nucleo_de_sobrepresion" }
+			dependencies: ["010FFA71A6FCDCC6"]
+			tasks: [
+				{ id: "00A9122E66EF2860", type: "item", item: { count: 1, id: "hollin_arcano:nucleo_de_sobrepresion" } }
+			]
+			rewards: [
+				{ id: "026B8C62C48B2395", type: "item", item: { count: 1, id: "hollin:ascua_viva" }, count: 8 }
+			]
+		}
+		{
+			id: "0775A0E6099E3F32"
+			x: 6.00d
+			y: 2.00d
+			icon: { count: 1, id: "hollin_metales:lingote_de_acero_vivo" }
+			dependencies: ["090D753ED96CB388", "08A32B266C329DBC"]
+			tasks: [
+				{ id: "010FBCC900774903", type: "item", item: { count: 1, id: "hollin_metales:lingote_de_acero_vivo" }, count: 2L }
+			]
+			rewards: [
+				{ id: "0F477B020DE09A9A", type: "xp_levels", xp_levels: 5 }
+			]
+		}
+		{
+			id: "03037E5DA01FD900"
+			x: 6.00d
+			y: -2.00d
+			icon: { count: 1, id: "hollin:aro" }
+			dependencies: ["0B3D8EE777BBFB9E"]
+			tasks: [
+				{ id: "0EF3E17A37E0E811", type: "item", item: { count: 1, id: "hollin:contrafuerte" }, count: 4L }
+				{ id: "0EBB730A8D44B0B5", type: "item", item: { count: 1, id: "hollin:aro" }, count: 8L }
+			]
+			rewards: [
+				{ id: "018537EA64CB4BCE", type: "item", item: { count: 1, id: "tfmg:steel_ingot" }, count: 8 }
+				{ id: "0117173A88181378", type: "xp_levels", xp_levels: 4 }
+			]
+		}
+		{
+			id: "02E527636A82B23B"
+			x: 8.00d
+			y: 0.00d
+			icon: { count: 1, id: "createnuclear:uranium_rod" }
+			dependencies: ["0B3D8EE777BBFB9E", "08A32B266C329DBC", "0D7D203BE4BF6D5B", "03037E5DA01FD900"]
+			tasks: [
+				{ id: "0513C4FFB4D60AE1", type: "advancement", advancement: "hollin:era/atomo", criterion: "" }
+			]
+			rewards: [
+				{ id: "0ACD1734D9E5BD60", type: "item", item: { count: 1, id: "tfmg:lead_ingot" }, count: 16 }
+				{ id: "04C7B6BA67BF1342", type: "xp_levels", xp_levels: 10 }
+			]
+			shape: "hexagon"
+			size: 1.5d
+		}
+	]
+}

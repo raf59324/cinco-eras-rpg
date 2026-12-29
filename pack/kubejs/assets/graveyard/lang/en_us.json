@@ -1,0 +1,5 @@
+{
+ "item.graveyard.vial_of_blood.lore": "Filled with illager blood. Not even they would call it innocent.",
+ "item.graveyard.vial_of_blood.hint": "Kill pillagers and other illagers with a bone dagger to fill it. Pour it out at the altar at night.",
+ "advancements.graveyard.vial_of_blood.description": "Collect blood from pillagers and other illagers with a bone dagger. Keep an empty glass bottle or a vial in your hotbar."
+}

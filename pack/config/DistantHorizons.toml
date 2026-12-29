@@ -1,0 +1,10 @@
+_version = 6
+
+# Las versiones las fija el pack: si uno se actualiza por su cuenta, deja de recibir el horizonte del servidor.
+[client.advanced.autoUpdater]
+	enableAutoUpdater = false
+
+# Cinco líneas en el chat, cada vez que se entra, para decir que está Chunky. Ya lo sabemos: el mundo se pregenera con él.
+[common.logging.warning]
+	showModCompatibilityWarningsOnStartup = false
+	showHighVanillaRenderDistanceWarning = false

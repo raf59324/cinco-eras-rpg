@@ -1,0 +1,23 @@
+{
+ "enhancedcelestials2defaultlunarevents.notification.blood_moon.rise": "Sale la «luna de sangre»… A lo lejos se oye a los no muertos…",
+ "enhancedcelestials2defaultlunarevents.notification.blood_moon.set": "Se pone la «luna de sangre»… Los no muertos empiezan a arder…",
+ "enhancedcelestials2defaultlunarevents.notification.blue_moon.rise": "Sale la «luna azul»… ¡Hoy tienes suerte!",
+ "enhancedcelestials2defaultlunarevents.notification.blue_moon.set": "Se pone la «luna azul»… Se acabó la suerte…",
+ "enhancedcelestials2defaultlunarevents.notification.harvest_moon.rise": "Sale la «luna de cosecha»… Tus cultivos dan más.",
+ "enhancedcelestials2defaultlunarevents.notification.harvest_moon.set": "Se pone la «luna de cosecha»…",
+ "enhancedcelestials2defaultlunarevents.notification.super_blood_moon.rise": "Sale la «superluna de sangre»… A lo lejos se oye a los no muertos…",
+ "enhancedcelestials2defaultlunarevents.notification.super_blood_moon.set": "Se pone la «superluna de sangre»… Los no muertos empiezan a arder…",
+ "enhancedcelestials2defaultlunarevents.notification.super_blue_moon.rise": "Sale la «superluna azul»… ¡Hoy tienes muchísima suerte!",
+ "enhancedcelestials2defaultlunarevents.notification.super_blue_moon.set": "Se pone la «superluna azul»… Se acabó tanta suerte…",
+ "enhancedcelestials2defaultlunarevents.notification.super_harvest_moon.rise": "Sale la «superluna de cosecha»… Tus cultivos dan una cosecha extraordinaria.",
+ "enhancedcelestials2defaultlunarevents.notification.super_harvest_moon.set": "Se pone la «superluna de cosecha»…",
+ "enhancedcelestials2defaultlunarevents.notification.super_moon.rise": "Sale la «superluna»… Empiezan a salir slimes por aquí cerca.",
+ "enhancedcelestials2defaultlunarevents.notification.super_moon.set": "Se pone la «superluna»…",
+ "lunar.event.enhancedcelestials2defaultlunarevents.blood_moon": "Luna de sangre",
+ "lunar.event.enhancedcelestials2defaultlunarevents.blue_moon": "Luna azul",
+ "lunar.event.enhancedcelestials2defaultlunarevents.harvest_moon": "Luna de cosecha",
+ "lunar.event.enhancedcelestials2defaultlunarevents.super_blood_moon": "Superluna de sangre",
+ "lunar.event.enhancedcelestials2defaultlunarevents.super_blue_moon": "Superluna azul",
+ "lunar.event.enhancedcelestials2defaultlunarevents.super_harvest_moon": "Superluna de cosecha",
+ "lunar.event.enhancedcelestials2defaultlunarevents.super_moon": "Superluna"
+}

@@ -1,0 +1,34 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "key": {
+  "I": [
+   {
+    "item": "minecraft:iron_ingot"
+   }
+  ],
+  "R": {
+   "item": "minecraft:redstone"
+  },
+  "S": [
+   {
+    "item": "minecraft:iron_ingot"
+   }
+  ],
+  "$": {
+   "item": "create:electron_tube"
+  },
+  "~": {
+   "item": "minecraft:string"
+  }
+ },
+ "pattern": [
+  "SRS",
+  "~$~",
+  " I "
+ ],
+ "result": {
+  "id": "artificers:repeating_crossbow"
+ },
+ "category": "equipment",
+ "show_notification": true
+}

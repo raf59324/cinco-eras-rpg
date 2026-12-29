@@ -1,0 +1,13 @@
+name = "ANARCHY RPG (RPG Series Plus)"
+filename = "anarchy_rpg-neoforge-3.0.2-1.21.1.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "234473a2113fddc93eb3fa6799fc9ac146e62f23"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9456275
+project-id = 1191517

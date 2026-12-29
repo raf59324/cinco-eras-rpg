@@ -1,0 +1,14 @@
+# bloque: clases y magia
+name = "More Relics (RPG Series Plus)"
+filename = "more_relics-neoforge-1.4.1+1.21.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/IZ3b4kEa/versions/vgxdOTIX/more_relics-neoforge-1.4.1%2B1.21.1.jar"
+hash-format = "sha512"
+hash = "daabb3478961f0f89e04653fe56739355f7095e2c336c40395aa5b57222d167d852ad849f247b2908307eafd926635c5aca99338ab2f79ebf8a2abaafd490be3"
+
+[update]
+[update.modrinth]
+mod-id = "IZ3b4kEa"
+version = "vgxdOTIX"

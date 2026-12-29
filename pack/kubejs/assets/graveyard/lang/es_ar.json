@@ -1,0 +1,5 @@
+{
+ "item.graveyard.vial_of_blood.lore": "Lleno de sangre de illager. Ellos no dirían que son inocentes.",
+ "item.graveyard.vial_of_blood.hint": "Mata saqueadores e illagers con una daga de hueso para llenarlo. Viértelo en el altar de noche.",
+ "advancements.graveyard.vial_of_blood.description": "Recoge sangre de saqueadores e illagers con una daga de hueso. Lleva una botella de cristal vacía o un vial en la barra rápida."
+}

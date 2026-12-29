@@ -1,0 +1,148 @@
+{
+	id: "02E51F84F216564D"
+	filename: "hollin_atomo"
+	group: ""
+	order_index: 4
+	icon: { count: 1, id: "createnuclear:reactor_core" }
+	default_quest_shape: "rsquare"
+	default_hide_dependency_lines: false
+	quest_links: [ ]
+	images: [ ]
+	quests: [
+		{
+			id: "05DB31E12E008C2A"
+			x: 0.00d
+			y: 0.00d
+			icon: { count: 1, id: "createnuclear:raw_uranium" }
+			tasks: [
+				{ id: "0AA3CC2EEE1CD3FE", type: "item", item: { count: 1, id: "createnuclear:raw_uranium" }, count: 16L }
+				{ id: "0FF36AFEC8F27B22", type: "item", item: { count: 1, id: "tfmg:lead_ingot" }, count: 16L }
+			]
+			rewards: [
+				{ id: "0CC7128241B864AB", type: "item", item: { count: 1, id: "createnuclear:default_anti_radiation_helmet" } }
+				{ id: "04B7DB3A406E0770", type: "item", item: { count: 1, id: "createnuclear:default_anti_radiation_chestplate" } }
+				{ id: "0AC1FDD4E61A1236", type: "item", item: { count: 1, id: "createnuclear:default_anti_radiation_leggings" } }
+				{ id: "069B24BD2EDE82DC", type: "item", item: { count: 1, id: "createnuclear:default_anti_radiation_boots" } }
+			]
+		}
+		{
+			id: "02C1570A74B30F18"
+			x: 2.00d
+			y: 0.00d
+			icon: { count: 1, id: "createnuclear:reactor_controller" }
+			dependencies: ["05DB31E12E008C2A"]
+			tasks: [
+				{ id: "0625953C98ACDE67", type: "item", item: { count: 1, id: "createnuclear:reactor_controller" } }
+				{ id: "08672661AEA28B01", type: "item", item: { count: 1, id: "createnuclear:reactor_core" } }
+				{ id: "01D7E373EBF34264", type: "item", item: { count: 1, id: "createnuclear:reactor_casing" }, count: 32L }
+			]
+			rewards: [
+				{ id: "0EFBD0D64D981E67", type: "item", item: { count: 1, id: "createnuclear:graphite_rod" }, count: 8 }
+				{ id: "05AB45A850A07CAA", type: "xp_levels", xp_levels: 5 }
+			]
+		}
+		{
+			id: "0E376588AA560ED0"
+			x: 4.00d
+			y: 0.50d
+			icon: { count: 1, id: "createnuclear:reactor_blueprint_item" }
+			dependencies: ["02C1570A74B30F18"]
+			tasks: [
+				{ id: "0CF3A359D0528171", type: "item", item: { count: 1, id: "createnuclear:reactor_blueprint_item" } }
+				{ id: "03DB7D48FA800BB5", type: "item", item: { count: 1, id: "createnuclear:uranium_rod" }, count: 8L }
+				{ id: "04012BCA7BCE882A", type: "item", item: { count: 1, id: "createnuclear:graphite_rod" }, count: 4L }
+			]
+			rewards: [
+				{ id: "0EB31FEE79A03CEF", type: "item", item: { count: 1, id: "createnuclear:reactor_alarm" } }
+				{ id: "01DB59F76A8869E9", type: "xp_levels", xp_levels: 8 }
+			]
+		}
+		{
+			id: "033D538ED20CBDCB"
+			x: 4.00d
+			y: -1.00d
+			icon: { count: 1, id: "computercraft:computer_advanced" }
+			dependencies: ["02C1570A74B30F18"]
+			tasks: [
+				{ id: "00DD9D3012EC600D", type: "item", item: { count: 1, id: "computercraft:computer_advanced" } }
+			]
+			rewards: [
+				{ id: "0807A301FC42B05B", type: "item", item: { count: 1, id: "computercraft:wired_modem" }, count: 4 }
+				{ id: "024F510E25CDF019", type: "item", item: { count: 1, id: "computercraft:monitor_advanced" }, count: 6 }
+			]
+		}
+		{
+			id: "0C1747A49CB5B255"
+			x: 2.00d
+			y: 2.00d
+			icon: { count: 1, id: "endrem:ancient_portal_frame" }
+			dependencies: ["05DB31E12E008C2A"]
+			tasks: [
+				{ id: "050D6DE10CF61251", type: "dimension", dimension: "minecraft:the_end" }
+			]
+			rewards: [
+				{ id: "092FC9DEBBE11439", type: "item", item: { count: 1, id: "minecraft:ender_pearl" }, count: 16 }
+				{ id: "019D6BFDE8F2F326", type: "xp_levels", xp_levels: 5 }
+			]
+		}
+		{
+			id: "01552BAFA7A86FEE"
+			x: 4.00d
+			y: 2.00d
+			icon: { count: 1, id: "hollin_metales:estelio_en_bruto" }
+			dependencies: ["0C1747A49CB5B255"]
+			tasks: [
+				{ id: "016FD9C9719F3827", type: "item", item: { count: 1, id: "hollin_metales:lingote_de_estelio" }, count: 4L }
+			]
+			rewards: [
+				{ id: "031FE5901E50E1F4", type: "item", item: { count: 1, id: "minecraft:chorus_fruit" }, count: 16 }
+				{ id: "0C072E8D21F8BD02", type: "xp_levels", xp_levels: 5 }
+			]
+		}
+		{
+			id: "04F3260558783204"
+			x: 6.00d
+			y: 1.00d
+			icon: { count: 1, id: "creatingspace:rocket_engine" }
+			dependencies: ["033D538ED20CBDCB", "01552BAFA7A86FEE"]
+			tasks: [
+				{ id: "098BF6280BCCDB67", type: "item", item: { count: 1, id: "creatingspace:rocket_controls" } }
+			]
+			rewards: [
+				{ id: "00AF2A4411581A76", type: "item", item: { count: 1, id: "creatingspace:copper_oxygen_backtank" } }
+				{ id: "0AA30AD5B413520B", type: "xp_levels", xp_levels: 5 }
+			]
+		}
+		{
+			id: "0E71B2801D011F2A"
+			x: 6.00d
+			y: -1.00d
+			icon: { count: 1, id: "hollin:vaina" }
+			dependencies: ["033D538ED20CBDCB"]
+			tasks: [
+				{ id: "0607D4228EEA26E4", type: "item", item: { count: 1, id: "hollin:bobina" }, count: 4L }
+				{ id: "0AD7AE22A63C02BC", type: "item", item: { count: 1, id: "hollin:vaina" }, count: 8L }
+			]
+			rewards: [
+				{ id: "081182292E00F075", type: "item", item: { count: 1, id: "createnuclear:lead_ingot" }, count: 16 }
+				{ id: "0C1388BC180A55C8", type: "xp_levels", xp_levels: 5 }
+			]
+		}
+		{
+			id: "0765A9F478C3E419"
+			x: 8.00d
+			y: 0.00d
+			icon: { count: 1, id: "computercraft:turtle_advanced" }
+			dependencies: ["033D538ED20CBDCB", "01552BAFA7A86FEE", "0E71B2801D011F2A"]
+			tasks: [
+				{ id: "05C7EA3E92D1EE9F", type: "advancement", advancement: "hollin:era/ia", criterion: "" }
+			]
+			rewards: [
+				{ id: "0A8F8334EBB76D31", type: "item", item: { count: 1, id: "hollin_metales:lingote_de_acero_vivo" }, count: 4 }
+				{ id: "0B59B2569EFFD0C4", type: "xp_levels", xp_levels: 15 }
+			]
+			shape: "hexagon"
+			size: 1.5d
+		}
+	]
+}

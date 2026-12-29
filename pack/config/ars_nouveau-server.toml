@@ -1,0 +1,4 @@
+# Solo lo que cambiamos; el resto lo rellena el propio mod.
+[warp_portals]
+	#HOLLÍN: sin portales de viaje. Para ir lejos, tren o nave.
+	enableWarpPortals = false

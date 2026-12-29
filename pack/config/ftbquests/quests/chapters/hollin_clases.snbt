@@ -1,0 +1,274 @@
+{
+	id: "038566A0D8484C17"
+	filename: "hollin_clases"
+	group: ""
+	order_index: 8
+	icon: { count: 1, id: "spell_engine:spell_binding" }
+	default_quest_shape: "rsquare"
+	default_hide_dependency_lines: false
+	quest_links: [ ]
+	images: [ ]
+	quests: [
+		{
+			id: "0FE7B434726A4807"
+			x: 0.00d
+			y: 0.00d
+			icon: { count: 1, id: "spell_engine:spell_binding" }
+			tasks: [
+				{ id: "00E35B1C2F1A5B58", type: "item", item: { count: 1, id: "spell_engine:spell_binding" } }
+			]
+			rewards: [
+				{ id: "0F0FC482CD28A192", type: "item", item: { count: 1, id: "runes:small_rune_pouch" } }
+				{ id: "0D3FB08CD5B40F2A", type: "item", item: { count: 1, id: "minecraft:lapis_lazuli" }, count: 16 }
+			]
+		}
+		{
+			id: "0C77046D877944A6"
+			x: 2.00d
+			y: -4.00d
+			icon: { count: 1, id: "wizards:staff_wizard" }
+			dependencies: ["0FE7B434726A4807"]
+			tasks: [
+				{ id: "0AC3F945AC4DF499", type: "checkmark" }
+			]
+			rewards: [
+				{ id: "0AB74614A2D5BCD1", type: "item", item: { count: 1, id: "runes:arcane_stone" }, count: 32 }
+			]
+		}
+		{
+			id: "00152D6F6DCC346B"
+			x: 2.00d
+			y: -2.50d
+			icon: { count: 1, id: "paladins:iron_great_hammer" }
+			dependencies: ["0FE7B434726A4807"]
+			tasks: [
+				{ id: "0339AF66D45913F3", type: "checkmark" }
+			]
+			rewards: [
+				{ id: "06D74747CAF3DAC0", type: "item", item: { count: 1, id: "runes:healing_stone" }, count: 32 }
+			]
+		}
+		{
+			id: "0FF36E71C9D61979"
+			x: 2.00d
+			y: -1.00d
+			icon: { count: 1, id: "rogues:iron_dagger" }
+			dependencies: ["0FE7B434726A4807"]
+			tasks: [
+				{ id: "0E1FB0E717E6E624", type: "checkmark" }
+			]
+			rewards: [
+				{ id: "038FBBBB5F0C2090", type: "item", item: { count: 1, id: "minecraft:iron_ingot" }, count: 8 }
+			]
+		}
+		{
+			id: "0D97B065B93BBCF8"
+			x: 4.00d
+			y: 0.00d
+			icon: { count: 1, id: "tavern_brawl:iron_gauntlet" }
+			dependencies: ["0FE7B434726A4807"]
+			tasks: [
+				{ id: "0275CF3D39C58111", type: "checkmark" }
+			]
+			rewards: [
+				{ id: "040BEA246096B08A", type: "item", item: { count: 1, id: "minecraft:leather" }, count: 8 }
+				{ id: "0C3F94AC13E9DC5A", type: "item", item: { count: 1, id: "minecraft:rabbit_hide" }, count: 8 }
+			]
+		}
+		{
+			id: "0211A950F075DA95"
+			x: 6.00d
+			y: 0.00d
+			icon: { count: 1, id: "artificers:flintlock" }
+			dependencies: ["0FE7B434726A4807"]
+			tasks: [
+				{ id: "0A9316F14739CC06", type: "item", item: { count: 1, id: "artificers:flintlock" } }
+			]
+			rewards: [
+				{ id: "020385C9063BC202", type: "item", item: { count: 1, id: "runes:fire_stone" }, count: 32 }
+			]
+		}
+		{
+			id: "07D7F3ED78A2F03D"
+			x: 2.00d
+			y: 0.50d
+			icon: { count: 1, id: "archers:composite_longbow" }
+			dependencies: ["0FE7B434726A4807"]
+			tasks: [
+				{ id: "0BC3395273913940", type: "checkmark" }
+			]
+			rewards: [
+				{ id: "07893C44EE47B9DB", type: "item", item: { count: 1, id: "minecraft:arrow" }, count: 64 }
+			]
+		}
+		{
+			id: "02E7FA974767C8EE"
+			x: 2.00d
+			y: 2.00d
+			icon: { count: 1, id: "bards_rpg:diamond_lute" }
+			dependencies: ["0FE7B434726A4807"]
+			tasks: [
+				{ id: "048587B57B68051F", type: "checkmark" }
+			]
+			rewards: [
+				{ id: "0897C452A1BBF492", type: "xp_levels", xp_levels: 2 }
+			]
+		}
+		{
+			id: "004B38386660CF65"
+			x: 4.00d
+			y: 1.25d
+			icon: { count: 1, id: "hollin_arcano:llave_de_hierro" }
+			dependencies: ["0FE7B434726A4807"]
+			tasks: [
+				{ id: "0DBB7A5F4D3EB5DF", type: "item", item: { count: 1, id: "hollin_arcano:llave_de_hierro" } }
+			]
+			rewards: [
+				{ id: "0A91754E342C3882", type: "item", item: { count: 1, id: "minecraft:iron_nugget" }, count: 32 }
+				{ id: "0B09F648B60AF964", type: "xp_levels", xp_levels: 2 }
+			]
+			shape: "hexagon"
+			size: 1.5d
+		}
+		{
+			id: "0153A2F3D962A3A3"
+			x: 6.00d
+			y: 1.25d
+			icon: { count: 1, id: "hollin_arcano:chaleco_de_mono" }
+			dependencies: ["004B38386660CF65"]
+			tasks: [
+				{ id: "00C59F68C12D5DE6", type: "item", item: { count: 1, id: "hollin_arcano:gafas_de_mono" } }
+				{ id: "0E73D41F5F16C7BC", type: "item", item: { count: 1, id: "hollin_arcano:chaleco_de_mono" } }
+				{ id: "095DCEB50D5D9B9A", type: "item", item: { count: 1, id: "hollin_arcano:pantalon_de_mono" } }
+				{ id: "0BC1617D40F0E171", type: "item", item: { count: 1, id: "hollin_arcano:botas_de_mono" } }
+			]
+			rewards: [
+				{ id: "0553ADEFEB7DE789", type: "item", item: { count: 1, id: "create:brass_ingot" }, count: 8 }
+			]
+		}
+		{
+			id: "0AF582A26EE3F038"
+			x: 6.00d
+			y: 2.75d
+			icon: { count: 1, id: "hollin_arcano:gafas_de_mono" }
+			dependencies: ["004B38386660CF65"]
+			tasks: [
+				{ id: "0B0FC99F3746BEB8", type: "checkmark" }
+			]
+			rewards: [
+				{ id: "0CCF10F2765AD9B4", type: "item", item: { count: 1, id: "runes:fire_stone" }, count: 16 }
+				{ id: "03878D2C3D32607D", type: "xp_levels", xp_levels: 3 }
+			]
+		}
+		{
+			id: "0707531B2333E6A9"
+			x: 4.00d
+			y: -1.50d
+			icon: { count: 1, id: "hollin_arcano:runa_en_blanco" }
+			dependencies: ["0FE7B434726A4807"]
+			tasks: [
+				{ id: "026DF1C7BD75E254", type: "item", item: { count: 1, id: "hollin_arcano:runa_en_blanco" }, count: 16L }
+			]
+			rewards: [
+				{ id: "0C790F781E6D937F", type: "item", item: { count: 1, id: "hollin:ascua_viva" }, count: 4 }
+				{ id: "0C35CC31CAC3C82B", type: "xp_levels", xp_levels: 3 }
+			]
+		}
+		{
+			id: "0DFB52B87E64C218"
+			x: 4.00d
+			y: -3.50d
+			icon: { count: 1, id: "minecraft:experience_bottle" }
+			dependencies: ["0FE7B434726A4807"]
+			tasks: [
+				{ id: "01EB0CC408660FB1", type: "checkmark" }
+			]
+			rewards: [
+				{ id: "0B6FB15D4A26E3F7", type: "item", item: { count: 1, id: "minecraft:experience_bottle" }, count: 8 }
+			]
+		}
+		{
+			id: "029B40B37896EECA"
+			x: 4.00d
+			y: -5.50d
+			icon: { count: 1, id: "spell_engine:spell_book" }
+			dependencies: ["0DFB52B87E64C218"]
+			tasks: [
+				{ id: "00431B7AD232FEB6", type: "checkmark" }
+			]
+			rewards: [
+				{ id: "0025E49CD6743E12", type: "item", item: { count: 1, id: "runes:soul_stone" }, count: 16 }
+				{ id: "067342A29EAFC15C", type: "xp_levels", xp_levels: 5 }
+			]
+		}
+		{
+			id: "029FF0244D137B76"
+			x: 6.00d
+			y: -6.50d
+			icon: { count: 1, id: "minecraft:nether_star" }
+			dependencies: ["029B40B37896EECA"]
+			tasks: [
+				{ id: "037D0807C4ECFBD3", type: "checkmark" }
+			]
+			rewards: [
+				{ id: "07DF40B68C29AE13", type: "item", item: { count: 1, id: "minecraft:golden_apple" }, count: 4 }
+				{ id: "0241459365EE01AE", type: "xp_levels", xp_levels: 5 }
+			]
+		}
+		{
+			id: "02E3BA7E83BBD430"
+			x: 6.00d
+			y: -3.50d
+			icon: { count: 1, id: "minecraft:lightning_rod" }
+			dependencies: ["0DFB52B87E64C218"]
+			tasks: [
+				{ id: "0EC789EEE63519F5", type: "checkmark" }
+			]
+			rewards: [
+				{ id: "0673556F223585BC", type: "item", item: { count: 1, id: "minecraft:experience_bottle" }, count: 8 }
+			]
+		}
+		{
+			id: "001B95BD1AAF6DB6"
+			x: 8.00d
+			y: -4.25d
+			icon: { count: 1, id: "minecraft:blue_ice" }
+			dependencies: ["02E3BA7E83BBD430"]
+			tasks: [
+				{ id: "05972773CE16EDA3", type: "advancement", advancement: "hollin_lazos:reaccion/quebrado", criterion: "" }
+			]
+			rewards: [
+				{ id: "08C7B8D4A4CFD67A", type: "item", item: { count: 1, id: "minecraft:blue_ice" }, count: 8 }
+				{ id: "0CC16EDB87B51DD0", type: "xp_levels", xp_levels: 2 }
+			]
+		}
+		{
+			id: "09D942561D89959D"
+			x: 8.00d
+			y: -2.75d
+			icon: { count: 1, id: "create:steam_engine" }
+			dependencies: ["02E3BA7E83BBD430"]
+			tasks: [
+				{ id: "0115358EF2171803", type: "advancement", advancement: "hollin_lazos:reaccion/escaldado", criterion: "" }
+			]
+			rewards: [
+				{ id: "0D2F546180CFBDFF", type: "item", item: { count: 1, id: "create:brass_ingot" }, count: 4 }
+				{ id: "08EF6F99354E4CD7", type: "xp_levels", xp_levels: 2 }
+			]
+		}
+		{
+			id: "016722AE7C29DE6D"
+			x: 6.00d
+			y: -5.00d
+			icon: { count: 1, id: "create:cogwheel" }
+			dependencies: ["0DFB52B87E64C218"]
+			tasks: [
+				{ id: "08D1692A5837EAC5", type: "advancement", advancement: "hollin_lazos:oficio/vapor", criterion: "" }
+			]
+			rewards: [
+				{ id: "0EE395560CE49031", type: "item", item: { count: 1, id: "create:andesite_alloy" }, count: 16 }
+				{ id: "060F889D7EF9D14A", type: "xp_levels", xp_levels: 2 }
+			]
+		}
+	]
+}

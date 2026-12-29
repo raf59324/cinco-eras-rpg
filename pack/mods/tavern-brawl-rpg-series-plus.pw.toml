@@ -1,0 +1,13 @@
+name = "Tavern Brawl (RPG Series Plus)"
+filename = "tavern_brawl-neoforge-0.1.3+1.21.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/PHJJhJPd/versions/qI1CWBEo/tavern_brawl-neoforge-0.1.3%2B1.21.1.jar"
+hash-format = "sha512"
+hash = "32e0033a13f2ae9347b3a195f6b8e25976ab76bca5923a63b18ee55ba6f6603878978842494454b34d640e11ab13f7d52d7ffcb58269e10686fc5cdbb9a2147e"
+
+[update]
+[update.modrinth]
+mod-id = "PHJJhJPd"
+version = "qI1CWBEo"

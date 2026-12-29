@@ -1,0 +1,20 @@
+{
+ "ars_creo.display_link": "Ars Creo: enlace de visualización",
+ "ars_creo.display_source.for_source_status": "para el estado de la fuente",
+ "ars_creo.display_source.source_count": "Fuente: %s",
+ "ars_creo.display_source.source_jar": "Cantidad de fuente",
+ "ars_creo.display_source.turret": "Hechizo",
+ "ars_creo.display_source.turret.for_turret_status": "para el estado de la torreta",
+ "ars_creo.display_source.turret.no_spell": "Sin hechizo.",
+ "ars_creo.display_source.turret.not_enough_space": "No hay sitio ",
+ "ars_creo.display_source.turret.spell": "%s",
+ "ars_creo.display_source.turret.spell_name": "Hechizo: %s",
+ "ars_creo.display_source.turret_target": "Torreta de hechizos",
+ "ars_creo.fluid_tank": "Ars Creo: tanque de fluidos",
+ "ars_creo.page.behaviors": "Ars Creo da un comportamiento especial a los bloques de Ars Nouveau dentro de los artefactos de Create. Torreta básica: lanza un hechizo al usarla. Torreta temporizada: lanza un hechizo cada cierto tiempo. Torreta encantada: lanza un hechizo en cada bloque nuevo que visita. Tarro de fuente: alimenta a las torretas del artefacto.",
+ "ars_creo.page1.ars_creo.display_link": "El enlace de visualización se puede poner en un tarro de fuente, para enseñar cuánta queda, o en una torreta de hechizos, para enseñar su hechizo en un panel.",
+ "ars_creo.page1.ars_creo.fluid_tank": "Las pociones se pueden guardar en un tanque de Create y moverlas con tuberías.",
+ "ars_creo.page1.starbuncle_wheel": "Da fuerza de rotación a Create. Con un bloque de oro delante, gira más deprisa.",
+ "block.ars_creo.starbuncle_wheel": "Rueda de starbuncle",
+ "itemGroup.ars_creo.general": "Ars Creo"
+}

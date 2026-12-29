@@ -1,0 +1,16 @@
+{
+ "values": [
+  {
+   "id": "#minecraft:has_structure/igloo",
+   "required": false
+  },
+  {
+   "id": "#minecraft:has_structure/village_snowy",
+   "required": false
+  },
+  {
+   "id": "#c:is_snowy",
+   "required": false
+  }
+ ]
+}

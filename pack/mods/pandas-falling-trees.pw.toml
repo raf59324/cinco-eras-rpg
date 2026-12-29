@@ -1,0 +1,13 @@
+name = "Panda's Falling Trees"
+filename = "fallingtrees-neoforge-1.0.1+1.21.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/i2kUe4lq/versions/ieq87IfW/fallingtrees-neoforge-1.0.1%2B1.21.1.jar"
+hash-format = "sha512"
+hash = "ffa0c275d7bfc6a6adc7990a370a450fc2619aaff6cd60d61d12dba7410abd1fd6096899b25056bebd6a63f6bea905713f332413e4d779b0978bea12df646fb1"
+
+[update]
+[update.modrinth]
+mod-id = "i2kUe4lq"
+version = "ieq87IfW"

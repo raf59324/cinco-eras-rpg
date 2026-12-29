@@ -1,0 +1,18 @@
+{
+ "loader": "neoforge:separate_transforms",
+ "gui_light": "front",
+ "textures": {
+  "particle": "smog:item/respirator"
+ },
+ "base": {
+  "parent": "minecraft:item/generated",
+  "textures": {
+   "layer0": "smog:item/respirator"
+  }
+ },
+ "perspectives": {
+  "head": {
+   "parent": "hollin:item/respirador_puesto"
+  }
+ }
+}

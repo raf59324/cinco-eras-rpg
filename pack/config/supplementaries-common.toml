@@ -1,0 +1,3 @@
+#El mapa «de aventurero» que venden los cartógrafos busca una estructura al azar en el hilo del servidor y lo congela casi un minuto (29/12). Fuera.
+[tweaks.map_tweaks.random_adventurer_maps]
+	enabled = false

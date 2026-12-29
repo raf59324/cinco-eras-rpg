@@ -1,0 +1,9 @@
+{
+  "id": "guardian_eye",
+  "rarity": "rare",
+  "loot_to_inject_id": "hollin_ruinas:ojos/guardian_eye",
+  "loot_tables_id": [
+    "minecraft:entities/elder_guardian",
+    "betteroceanmonuments:chests/upper_side_chamber"
+  ]
+}

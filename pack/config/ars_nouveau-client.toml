@@ -1,0 +1,3 @@
+# Hollín: sin el aviso de luces dinámicas al entrar (preserve: el juego completa el resto y se respeta lo que cambie cada uno)
+[overlays]
+	informLights = false

@@ -1,0 +1,17 @@
+{
+  "id": "old_eye",
+  "rarity": "common",
+  "loot_to_inject_id": "hollin_ruinas:ojos/old_eye",
+  "loot_tables_id": [
+    "minecraft:chests/desert_pyramid",
+    "betterdeserttemples:chests/tomb",
+    "betterdeserttemples:chests/tomb_pharaoh",
+    "betterdeserttemples:chests/pharaoh_hidden",
+    "betterdeserttemples:chests/library",
+    "betterdeserttemples:chests/statue",
+    "nova_structures:chests/desert_ruins/desert_ruin_main_temple",
+    "nova_structures:chests/desert_ruins/desert_ruin_lesser_treasure",
+    "cataclysm:chests/desert_treasure",
+    "dungeons_arise:chests/shiraz_palace/shiraz_palace_treasure"
+  ]
+}

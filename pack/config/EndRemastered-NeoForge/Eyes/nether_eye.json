@@ -1,0 +1,16 @@
+{
+  "id": "nether_eye",
+  "rarity": "rare",
+  "loot_to_inject_id": "hollin_ruinas:ojos/nether_eye",
+  "loot_tables_id": [
+    "minecraft:chests/nether_bridge",
+    "minecraft:chests/nether_fortress/fort_inside",
+    "betterfortresses:chests/keep",
+    "betterfortresses:chests/obsidian",
+    "betterfortresses:chests/worship",
+    "betterfortresses:chests/beacon",
+    "betterfortresses:chests/puzzle",
+    "nova_structures:chests/nether_keep/vault_keep",
+    "nova_structures:chests/nether_skeleton_tower/skeleton_tower_chest"
+  ]
+}

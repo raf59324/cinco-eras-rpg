@@ -1,0 +1,14 @@
+{
+ "ftbteams.disbanded_no_lives": "¡Tu grupo se ha deshecho: ni vidas ni jugadores!",
+ "ftbteams.kicked_no_lives": "%s ha salido del grupo: ha muerto y no quedaban vidas.",
+ "ftbteams.lost_a_life": "¡Tu grupo ha perdido una vida! Quedan %s / %s.",
+ "ftbteams.message.added_stage": "Etapa del equipo añadida: %s",
+ "ftbteams.message.limited_lives": "¡A tu grupo le quedan %s / %s vidas!",
+ "ftbteams.message.limited_lives.warn": "¡Si mueres, sales del grupo!",
+ "ftbteams.message.no_team_stages": "Este equipo no tiene etapas",
+ "ftbteams.message.removed_stage": "Etapa del equipo quitada: %s",
+ "ftbteams.message.team_stages_header": "%s etapa(s) de este equipo:",
+ "ftbteams.out_of_lives": "¡A tu grupo no le quedan vidas! ¡No puedes invitar a nadie!",
+ "ftbteams.party_full": "¡Tu grupo está lleno! Máximo: %s miembro(s)",
+ "ftbteams.team_already_exists": "¡El equipo %s ya existe!"
+}

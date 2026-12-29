@@ -1,0 +1,14 @@
+# bloque: clases y magia
+name = "Elemental Wizards (RPG Series Plus)"
+filename = "elemental_wizards_rpg-neoforge-3.2.4+1.21.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/PeZ4h4i0/versions/WwaiQrYy/elemental_wizards_rpg-neoforge-3.2.4%2B1.21.1.jar"
+hash-format = "sha512"
+hash = "73affbe6783ff51d89ab2189fa39e45df7cfd89e5079ad67e0f39b71ca4ef16924e7bffd86a67430815c55f8ee6103bc3f7e623ce1980d798d6674e8d3079d9d"
+
+[update]
+[update.modrinth]
+mod-id = "PeZ4h4i0"
+version = "WwaiQrYy"

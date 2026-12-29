@@ -1,0 +1,178 @@
+{
+	id: "0D11CCE90E730947"
+	filename: "hollin_rutas"
+	group: ""
+	order_index: 13
+	icon: { count: 1, id: "create:track_station" }
+	default_quest_shape: "rsquare"
+	default_hide_dependency_lines: false
+	quest_links: [ ]
+	images: [ ]
+	quests: [
+		{
+			id: "0C0353CDF980E26E"
+			x: 0.00d
+			y: 0.00d
+			icon: { count: 1, id: "hollin_rutas:veta_de_cobre" }
+			tasks: [
+				{ id: "0EF7F06845A39326", type: "advancement", advancement: "hollin_rutas:cantera", criterion: "" }
+			]
+			rewards: [
+				{ id: "0C9921CBC456B90F", type: "item", item: { count: 1, id: "minecraft:golden_carrot" }, count: 8 }
+				{ id: "03890D0138954100", type: "xp_levels", xp_levels: 3 }
+			]
+		}
+		{
+			id: "093FAADC76B16AB4"
+			x: 2.00d
+			y: 0.00d
+			icon: { count: 1, id: "hollin_rutas:bulto_de_cobre" }
+			dependencies: ["0C0353CDF980E26E"]
+			tasks: [
+				{ id: "0483D2C817963F6E", type: "item", item: { count: 1, id: "hollin_rutas:bulto_de_cobre" } }
+			]
+			rewards: [
+				{ id: "062F6208E84CBC08", type: "item", item: { count: 1, id: "create:mechanical_drill" }, count: 2 }
+				{ id: "0DBBB60240089BDA", type: "xp_levels", xp_levels: 2 }
+			]
+		}
+		{
+			id: "0C9D98127D862808"
+			x: 2.00d
+			y: -1.50d
+			icon: { count: 1, id: "minecraft:saddle" }
+			dependencies: ["093FAADC76B16AB4"]
+			tasks: [
+				{ id: "0897C5D810E97222", type: "advancement", advancement: "hollin_rutas:cargado", criterion: "" }
+			]
+			rewards: [
+				{ id: "0BE1CDB1EFE1905E", type: "item", item: { count: 1, id: "minecraft:cooked_beef" }, count: 16 }
+			]
+		}
+		{
+			id: "0A3D42D1F7CC0F9F"
+			x: 4.00d
+			y: 0.00d
+			icon: { count: 1, id: "hollin_rutas:bulto_de_hierro" }
+			dependencies: ["093FAADC76B16AB4"]
+			tasks: [
+				{ id: "08EB4F7088AEACD5", type: "item", item: { count: 1, id: "hollin_rutas:bulto_de_hierro" }, count: 8L }
+				{ id: "0469B060C07EFF70", type: "item", item: { count: 1, id: "hollin_rutas:bulto_de_carbon" }, count: 4L }
+			]
+			rewards: [
+				{ id: "0B4790473F2F64CD", type: "item", item: { count: 1, id: "create:track" }, count: 64 }
+				{ id: "0F9BC572CE127E71", type: "xp_levels", xp_levels: 4 }
+			]
+		}
+		{
+			id: "0AE3221092D44EBD"
+			x: 6.00d
+			y: 0.00d
+			icon: { count: 1, id: "hollin_rutas:bulto_de_uranio" }
+			dependencies: ["0A3D42D1F7CC0F9F"]
+			tasks: [
+				{ id: "0C8709D381AB7BB8", type: "item", item: { count: 1, id: "hollin_rutas:bulto_de_plomo" }, count: 4L }
+				{ id: "01212D03B83C5968", type: "item", item: { count: 1, id: "hollin_rutas:bulto_de_uranio" }, count: 4L }
+			]
+			rewards: [
+				{ id: "02ADAB267CB2084E", type: "item", item: { count: 1, id: "aeronautics:propeller_bearing" } }
+				{ id: "0CBD6B622B6389B7", type: "xp_levels", xp_levels: 5 }
+			]
+		}
+		{
+			id: "08ABB928D6773F02"
+			x: 0.00d
+			y: 2.00d
+			icon: { count: 1, id: "hollin_facciones:apeadero" }
+			tasks: [
+				{ id: "05E76133BB857D16", type: "item", item: { count: 1, id: "hollin_facciones:apeadero" } }
+			]
+			rewards: [
+				{ id: "0F2FA2FD362F37BD", type: "item", item: { count: 1, id: "create:track" }, count: 32 }
+				{ id: "030735A8E5A988B0", type: "xp_levels", xp_levels: 2 }
+			]
+		}
+		{
+			id: "099F87290B9AF810"
+			x: 2.00d
+			y: 2.00d
+			icon: { count: 1, id: "hollin_facciones:cajon_compania" }
+			dependencies: ["08ABB928D6773F02"]
+			tasks: [
+				{ id: "0F279312CF162B02", type: "checkmark" }
+			]
+			rewards: [
+				{ id: "084120EF14B3825F", type: "item", item: { count: 1, id: "minecraft:emerald" }, count: 16 }
+				{ id: "0C518F12E4339136", type: "xp_levels", xp_levels: 4 }
+			]
+		}
+		{
+			id: "03F1C6A97DA349B9"
+			x: 4.00d
+			y: 2.00d
+			icon: { count: 1, id: "numismatics:crown" }
+			dependencies: ["099F87290B9AF810"]
+			tasks: [
+				{ id: "09A91F21F24F8D38", type: "item", item: { count: 1, id: "numismatics:crown" }, count: 8L }
+			]
+			rewards: [
+				{ id: "03D39F874A9AFA0C", type: "item", item: { count: 1, id: "create:portable_storage_interface" }, count: 2 }
+				{ id: "03EF425974118269", type: "xp_levels", xp_levels: 5 }
+			]
+		}
+		{
+			id: "09A53FA2DB09A5B8"
+			x: 0.00d
+			y: 6.50d
+			icon: { count: 1, id: "minecraft:filled_map" }
+			tasks: [
+				{ id: "018F7E0682502493", type: "advancement", advancement: "hollin_lazos:cielo/rumbo", criterion: "" }
+			]
+			rewards: [
+				{ id: "0B993DE48186DAF4", type: "item", item: { count: 1, id: "minecraft:compass" } }
+				{ id: "02CD0C6F7722743D", type: "xp_levels", xp_levels: 2 }
+			]
+		}
+		{
+			id: "0CB34B83EA497480"
+			x: 2.00d
+			y: 6.50d
+			icon: { count: 1, id: "minecraft:sea_lantern" }
+			dependencies: ["09A53FA2DB09A5B8"]
+			tasks: [
+				{ id: "02A3DB65E760E601", type: "advancement", advancement: "hollin_lazos:cielo/palacio", criterion: "" }
+			]
+			rewards: [
+				{ id: "0D5B3F14DD22544D", type: "item", item: { count: 1, id: "minecraft:diamond" }, count: 2 }
+				{ id: "0FDDD7932BB0E5BC", type: "xp_levels", xp_levels: 5 }
+			]
+		}
+		{
+			id: "08E745BC450F116C"
+			x: 4.00d
+			y: 6.50d
+			icon: { count: 1, id: "exposure:camera" }
+			tasks: [
+				{ id: "0FDD33D41D63764E", type: "item", item: { count: 1, id: "exposure:camera" } }
+				{ id: "07E989B8A0B6D4C9", type: "checkmark" }
+			]
+			rewards: [
+				{ id: "04B18F134BF87909", type: "item", item: { count: 1, id: "minecraft:golden_carrot" }, count: 4 }
+				{ id: "0DB3511B2730DE03", type: "xp_levels", xp_levels: 4 }
+			]
+		}
+		{
+			id: "0C0F7BE519792190"
+			x: 6.00d
+			y: 6.50d
+			icon: { count: 1, id: "mebahelcreaturesdwarven:dwemer_metal_gear" }
+			tasks: [
+				{ id: "07BFBB3A65BBC661", type: "item", item: { count: 1, id: "mebahelcreaturesdwarven:dwemer_metal_scrap" }, count: 5L }
+			]
+			rewards: [
+				{ id: "009B967C6B809639", type: "item", item: { count: 1, id: "create:cogwheel" }, count: 8 }
+				{ id: "04B5A471346F3254", type: "xp_levels", xp_levels: 2 }
+			]
+		}
+	]
+}

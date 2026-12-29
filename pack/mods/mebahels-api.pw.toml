@@ -1,0 +1,14 @@
+# bloque: librería
+name = "Mebahel's API"
+filename = "mebahels-api-1.2.6-neoforge-1.21.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/7PmL8Hql/versions/LAyxqpOj/mebahels-api-1.2.6-neoforge-1.21.1.jar"
+hash-format = "sha512"
+hash = "4437ed9a74815d371a877261c0e177621257ecb40758f1ea5d23d275508ccddf9f8157e7f3ff3a81cce133cb63a83520833e43ec0750cdbe708403f4d23066e2"
+
+[update]
+[update.modrinth]
+mod-id = "7PmL8Hql"
+version = "LAyxqpOj"

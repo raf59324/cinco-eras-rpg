@@ -1,0 +1,3 @@
+# Tavern Brawl declara que necesita Accessories, pero no lo usa (ninguna clase suya lo nombra): las ranuras van con Curios.
+[dependencyOverrides]
+	tavern_brawl = ["-accessories"]

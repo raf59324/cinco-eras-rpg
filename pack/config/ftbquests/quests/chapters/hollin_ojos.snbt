@@ -1,0 +1,246 @@
+{
+	id: "051F7093A15B0D1A"
+	filename: "hollin_ojos"
+	group: ""
+	order_index: 16
+	icon: { count: 1, id: "endrem:old_eye" }
+	default_quest_shape: "rsquare"
+	default_hide_dependency_lines: false
+	quest_links: [ ]
+	images: [ ]
+	quests: [
+		{
+			id: "0C8BB54155536FBF"
+			x: -2.00d
+			y: 0.00d
+			icon: { count: 1, id: "minecraft:ender_eye" }
+			tasks: [
+				{ id: "05A9AB2C8524DD2E", type: "checkmark" }
+			]
+			rewards: [
+				{ id: "0DB3BEE4AB570E06", type: "item", item: { count: 1, id: "minecraft:spyglass" } }
+			]
+		}
+		{
+			id: "0A3996D1D52185AD"
+			x: 0.00d
+			y: -2.25d
+			icon: { count: 1, id: "endrem:old_eye" }
+			tasks: [
+				{ id: "083517F604CE5909", type: "item", item: { count: 1, id: "endrem:old_eye" } }
+			]
+			rewards: [
+				{ id: "036DD67B9A2EEB43", type: "item", item: { count: 1, id: "minecraft:ender_pearl" }, count: 2 }
+				{ id: "09F79DCB309C3343", type: "xp_levels", xp_levels: 2 }
+			]
+		}
+		{
+			id: "09E755E3839733F0"
+			x: 1.50d
+			y: -2.25d
+			icon: { count: 1, id: "endrem:rogue_eye" }
+			tasks: [
+				{ id: "0EC1FB48CC827CF8", type: "item", item: { count: 1, id: "endrem:rogue_eye" } }
+			]
+			rewards: [
+				{ id: "091D3AB1CD398E9F", type: "item", item: { count: 1, id: "minecraft:ender_pearl" }, count: 2 }
+				{ id: "0559FA1A0C345622", type: "xp_levels", xp_levels: 2 }
+			]
+		}
+		{
+			id: "0C2D04F874DC826B"
+			x: 3.00d
+			y: -2.25d
+			icon: { count: 1, id: "endrem:lost_eye" }
+			tasks: [
+				{ id: "0C6D35ED825D1615", type: "item", item: { count: 1, id: "endrem:lost_eye" } }
+			]
+			rewards: [
+				{ id: "07DB19630C52EE2D", type: "item", item: { count: 1, id: "minecraft:ender_pearl" }, count: 2 }
+				{ id: "065DA46756D8C000", type: "xp_levels", xp_levels: 2 }
+			]
+		}
+		{
+			id: "067B9D56AEDE0B45"
+			x: 4.50d
+			y: -2.25d
+			icon: { count: 1, id: "endrem:black_eye" }
+			tasks: [
+				{ id: "020BCC7A1A23D0A1", type: "item", item: { count: 1, id: "endrem:black_eye" } }
+			]
+			rewards: [
+				{ id: "0D011FCB451DE84A", type: "item", item: { count: 1, id: "minecraft:ender_pearl" }, count: 2 }
+				{ id: "04AB11627D6B6EE8", type: "xp_levels", xp_levels: 2 }
+			]
+		}
+		{
+			id: "09412980466744BC"
+			x: 0.00d
+			y: -0.75d
+			icon: { count: 1, id: "endrem:corrupted_eye" }
+			tasks: [
+				{ id: "00B1D7B0CC8DA51B", type: "item", item: { count: 1, id: "endrem:corrupted_eye" } }
+			]
+			rewards: [
+				{ id: "08411C781029A9DF", type: "item", item: { count: 1, id: "minecraft:ender_pearl" }, count: 2 }
+				{ id: "037FF8D8949E7669", type: "xp_levels", xp_levels: 2 }
+			]
+		}
+		{
+			id: "07F78FA017D1D1E6"
+			x: 1.50d
+			y: -0.75d
+			icon: { count: 1, id: "endrem:cold_eye" }
+			tasks: [
+				{ id: "05D75CAD9D61F2FE", type: "item", item: { count: 1, id: "endrem:cold_eye" } }
+			]
+			rewards: [
+				{ id: "0BD99C1A14139223", type: "item", item: { count: 1, id: "minecraft:ender_pearl" }, count: 2 }
+				{ id: "03ABDD9D3750362F", type: "xp_levels", xp_levels: 2 }
+			]
+		}
+		{
+			id: "0101DA1821FCA994"
+			x: 3.00d
+			y: -0.75d
+			icon: { count: 1, id: "endrem:magical_eye" }
+			tasks: [
+				{ id: "0283147E13F7ACBE", type: "item", item: { count: 1, id: "endrem:magical_eye" } }
+			]
+			rewards: [
+				{ id: "095564E74A054711", type: "item", item: { count: 1, id: "minecraft:ender_pearl" }, count: 2 }
+				{ id: "078F87C5BB169E17", type: "xp_levels", xp_levels: 2 }
+			]
+		}
+		{
+			id: "0EBDB5056E18F644"
+			x: 4.50d
+			y: -0.75d
+			icon: { count: 1, id: "endrem:witch_eye" }
+			tasks: [
+				{ id: "023DE342A762254D", type: "item", item: { count: 1, id: "endrem:witch_eye" } }
+			]
+			rewards: [
+				{ id: "075D024823A3D107", type: "item", item: { count: 1, id: "minecraft:ender_pearl" }, count: 2 }
+				{ id: "0A8591860025430E", type: "xp_levels", xp_levels: 2 }
+			]
+		}
+		{
+			id: "04F7058C8E6CBD24"
+			x: 0.00d
+			y: 0.75d
+			icon: { count: 1, id: "endrem:nether_eye" }
+			tasks: [
+				{ id: "04213A66A7741A4C", type: "item", item: { count: 1, id: "endrem:nether_eye" } }
+			]
+			rewards: [
+				{ id: "0E833684919C48D9", type: "item", item: { count: 1, id: "minecraft:ender_pearl" }, count: 2 }
+				{ id: "0009C37EB8E8C542", type: "xp_levels", xp_levels: 2 }
+			]
+		}
+		{
+			id: "0351F0A00B118F78"
+			x: 1.50d
+			y: 0.75d
+			icon: { count: 1, id: "endrem:cursed_eye" }
+			tasks: [
+				{ id: "0CC3107377F23586", type: "item", item: { count: 1, id: "endrem:cursed_eye" } }
+			]
+			rewards: [
+				{ id: "0DF10957C8069F12", type: "item", item: { count: 1, id: "minecraft:ender_pearl" }, count: 2 }
+				{ id: "098511AADE448120", type: "xp_levels", xp_levels: 2 }
+			]
+		}
+		{
+			id: "03C99FAF677CB0C7"
+			x: 3.00d
+			y: 0.75d
+			icon: { count: 1, id: "endrem:guardian_eye" }
+			tasks: [
+				{ id: "06D3E2ED772B203E", type: "item", item: { count: 1, id: "endrem:guardian_eye" } }
+			]
+			rewards: [
+				{ id: "071F1283ADB74956", type: "item", item: { count: 1, id: "minecraft:ender_pearl" }, count: 2 }
+				{ id: "01AD52705A564E76", type: "xp_levels", xp_levels: 2 }
+			]
+		}
+		{
+			id: "0A35343B5158B01E"
+			x: 4.50d
+			y: 0.75d
+			icon: { count: 1, id: "endrem:undead_eye" }
+			tasks: [
+				{ id: "0B4B3140D2AC0688", type: "item", item: { count: 1, id: "endrem:undead_eye" } }
+			]
+			rewards: [
+				{ id: "01B765036779F159", type: "item", item: { count: 1, id: "minecraft:ender_pearl" }, count: 2 }
+				{ id: "07A51D90E04E40F9", type: "xp_levels", xp_levels: 2 }
+			]
+		}
+		{
+			id: "0DAF24E80840637C"
+			x: 0.00d
+			y: 2.25d
+			icon: { count: 1, id: "endrem:exotic_eye" }
+			tasks: [
+				{ id: "09279A57751E3317", type: "item", item: { count: 1, id: "endrem:exotic_eye" } }
+			]
+			rewards: [
+				{ id: "0AABEC98DE9A1B61", type: "item", item: { count: 1, id: "minecraft:ender_pearl" }, count: 2 }
+				{ id: "073D04B2B1D26469", type: "xp_levels", xp_levels: 2 }
+			]
+		}
+		{
+			id: "0ABF462D9A58F857"
+			x: 1.50d
+			y: 2.25d
+			icon: { count: 1, id: "endrem:evil_eye" }
+			tasks: [
+				{ id: "07416B1C0D8F76FB", type: "item", item: { count: 1, id: "endrem:evil_eye" } }
+			]
+			rewards: [
+				{ id: "067BDDCBEE36E4F4", type: "item", item: { count: 1, id: "minecraft:ender_pearl" }, count: 2 }
+				{ id: "0A71A84EEEEC35F7", type: "xp_levels", xp_levels: 2 }
+			]
+		}
+		{
+			id: "05875F58E53D090E"
+			x: 3.00d
+			y: 2.25d
+			icon: { count: 1, id: "endrem:cryptic_eye" }
+			tasks: [
+				{ id: "08818E6B0E3FB538", type: "item", item: { count: 1, id: "endrem:cryptic_eye" } }
+			]
+			rewards: [
+				{ id: "05C93BF3C3BCABD5", type: "item", item: { count: 1, id: "minecraft:ender_pearl" }, count: 2 }
+				{ id: "0E9FD9FA65FEEC8F", type: "xp_levels", xp_levels: 2 }
+			]
+		}
+		{
+			id: "0F6B532FFC53B519"
+			x: 4.50d
+			y: 2.25d
+			icon: { count: 1, id: "endrem:wither_eye" }
+			tasks: [
+				{ id: "08E35A88E245AD25", type: "item", item: { count: 1, id: "endrem:wither_eye" } }
+			]
+			rewards: [
+				{ id: "050568BB89491C59", type: "item", item: { count: 1, id: "minecraft:ender_pearl" }, count: 2 }
+				{ id: "093BEB926CA72C49", type: "xp_levels", xp_levels: 2 }
+			]
+		}
+		{
+			id: "0DBF15D8E0E37E94"
+			x: 6.50d
+			y: 0.00d
+			icon: { count: 1, id: "endrem:ancient_portal_frame" }
+			tasks: [
+				{ id: "017DE6BFE1F28F4F", type: "advancement", advancement: "minecraft:story/follow_ender_eye", criterion: "" }
+			]
+			rewards: [
+				{ id: "03171DE12F456A1F", type: "item", item: { count: 1, id: "minecraft:golden_carrot" }, count: 16 }
+				{ id: "0B5B7054FC896C22", type: "xp_levels", xp_levels: 5 }
+			]
+		}
+	]
+}

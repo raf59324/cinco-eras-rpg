@@ -1,0 +1,14 @@
+{
+ "gui.xaero_arrow_colour": "Color de puntero",
+ "gui.xaero_arrow_scale": "Escala de puntero",
+ "gui.xaero_block_transparency": "Bloquear la transparencia",
+ "gui.xaero_cave_zoom": "Zoom-in en cuevas",
+ "gui.xaero_entity_radar": "Radar de Entidad",
+ "gui.xaero_height_limit": "Alt. máx. de entidades",
+ "gui.xaero_initial": "inicial",
+ "gui.xaero_safe_mode_box": "Utilice el equivalente basado en Java (CPU) del mod en lugar de OpenGL (GPU). Modo seguro es un plan B, en caso de que el mod falla normalmente. No todas las funciones funcionan en modo seguro.",
+ "gui.xaero_smooth_dots": "Suavizar",
+ "gui.xaero_use_world_map": "Zonas del mapamundi",
+ "gui.xaero_waypoints_key": "Pto. de ruta",
+ "gui.xaero_world_map": "Mapamundi"
+}

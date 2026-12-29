@@ -1,0 +1,275 @@
+{
+	id: "0DAFB9037C123481"
+	filename: "hollin_pueblo"
+	group: ""
+	order_index: 10
+	icon: { count: 1, id: "hollin_gente:lumbre" }
+	default_quest_shape: "rsquare"
+	default_hide_dependency_lines: false
+	quest_links: [ ]
+	images: [ ]
+	quests: [
+		{
+			id: "0F71C42E32DF2375"
+			x: 0.00d
+			y: 0.00d
+			icon: { count: 1, id: "hollin_gente:lumbre" }
+			tasks: [
+				{ id: "0D1104A88DCDC32B", type: "item", item: { count: 1, id: "hollin_gente:lumbre" } }
+			]
+			rewards: [
+				{ id: "00D3F8C92B8C3737", type: "item", item: { count: 1, id: "minecraft:white_bed" }, count: 2 }
+				{ id: "0549936C977EF63B", type: "xp_levels", xp_levels: 2 }
+			]
+		}
+		{
+			id: "0C476CEB9E4D54F2"
+			x: 1.75d
+			y: -1.00d
+			icon: { count: 1, id: "hollin_gente:vara_de_capataz" }
+			dependencies: ["0F71C42E32DF2375"]
+			tasks: [
+				{ id: "060B9882E657082D", type: "item", item: { count: 1, id: "hollin_gente:vara_de_capataz" } }
+			]
+			rewards: [
+				{ id: "0E9391B3BB651B32", type: "item", item: { count: 1, id: "minecraft:chest" }, count: 4 }
+			]
+		}
+		{
+			id: "03B3E2E4AFBABAD7"
+			x: 1.75d
+			y: 1.00d
+			icon: { count: 1, id: "minecraft:bread" }
+			dependencies: ["0F71C42E32DF2375"]
+			tasks: [
+				{ id: "0C51626F7E3C18AF", type: "advancement", advancement: "hollin_gente:vecino", criterion: "" }
+			]
+			rewards: [
+				{ id: "0F8D338868717BF8", type: "item", item: { count: 1, id: "minecraft:bread" }, count: 32 }
+				{ id: "0323BA4DB8985807", type: "xp_levels", xp_levels: 3 }
+			]
+		}
+		{
+			id: "0893B77EF0074556"
+			x: 3.50d
+			y: 0.00d
+			icon: { count: 1, id: "minecraft:iron_pickaxe" }
+			dependencies: ["0C476CEB9E4D54F2", "03B3E2E4AFBABAD7"]
+			tasks: [
+				{ id: "02B9B0AEF454E566", type: "checkmark" }
+			]
+			rewards: [
+				{ id: "01738535FAD5A3D2", type: "item", item: { count: 1, id: "minecraft:iron_ingot" }, count: 8 }
+				{ id: "0DF90DB4F4C6773A", type: "xp_levels", xp_levels: 3 }
+			]
+		}
+		{
+			id: "0B8746D7F7F63AD1"
+			x: 3.50d
+			y: -2.00d
+			icon: { count: 1, id: "hollin_gente:tablon" }
+			dependencies: ["0C476CEB9E4D54F2"]
+			tasks: [
+				{ id: "025B0D82AF13C009", type: "item", item: { count: 1, id: "hollin_gente:tablon" } }
+			]
+			rewards: [
+				{ id: "0A6FE2463921BDEA", type: "item", item: { count: 1, id: "minecraft:paper" }, count: 16 }
+				{ id: "0AD97FF6D5D4F271", type: "xp_levels", xp_levels: 3 }
+			]
+		}
+		{
+			id: "01E7B0591B802F9E"
+			x: 5.25d
+			y: -3.00d
+			icon: { count: 1, id: "hollin_gente:pda" }
+			dependencies: ["0B8746D7F7F63AD1"]
+			tasks: [
+				{ id: "04038C5EAD5F2918", type: "item", item: { count: 1, id: "hollin_gente:pda" } }
+			]
+			rewards: [
+				{ id: "0A63E04D7E32B781", type: "item", item: { count: 1, id: "create:electron_tube" }, count: 4 }
+				{ id: "0B31AB0042245AB1", type: "xp_levels", xp_levels: 5 }
+			]
+		}
+		{
+			id: "04356FC292E11E18"
+			x: 5.25d
+			y: -1.00d
+			icon: { count: 1, id: "hollin_gente:paleta" }
+			dependencies: ["0893B77EF0074556"]
+			tasks: [
+				{ id: "0269936736D58449", type: "checkmark" }
+			]
+			rewards: [
+				{ id: "0DF34E4295549A78", type: "item", item: { count: 1, id: "minecraft:stone_bricks" }, count: 64 }
+				{ id: "0A6F5154053CD7B7", type: "item", item: { count: 1, id: "minecraft:lantern" }, count: 8 }
+			]
+		}
+		{
+			id: "0FA9CCA62932FE67"
+			x: 5.25d
+			y: 1.00d
+			icon: { count: 1, id: "hollin_gente:noria_de_paso" }
+			dependencies: ["0893B77EF0074556"]
+			tasks: [
+				{ id: "0ED30F12F8E76C98", type: "item", item: { count: 1, id: "hollin_gente:noria_de_paso" } }
+			]
+			rewards: [
+				{ id: "0D99364D1913412B", type: "item", item: { count: 1, id: "create:shaft" }, count: 16 }
+				{ id: "0B7985AF7B3D2D95", type: "item", item: { count: 1, id: "create:andesite_funnel" }, count: 2 }
+			]
+		}
+		{
+			id: "00A7B47436389DA1"
+			x: 7.00d
+			y: 1.00d
+			icon: { count: 1, id: "create:mechanical_press" }
+			dependencies: ["0FA9CCA62932FE67"]
+			tasks: [
+				{ id: "030F2DBE6EEFC987", type: "item", item: { count: 1, id: "create:mechanical_press" } }
+			]
+			rewards: [
+				{ id: "07C5517B35CC84D1", type: "item", item: { count: 1, id: "minecraft:iron_ingot" }, count: 16 }
+				{ id: "0C559534FD497919", type: "xp_levels", xp_levels: 3 }
+			]
+		}
+		{
+			id: "0B6D19C7BFDD97B5"
+			x: 7.00d
+			y: -1.00d
+			icon: { count: 1, id: "minecraft:iron_sword" }
+			dependencies: ["04356FC292E11E18"]
+			tasks: [
+				{ id: "08097D3EA2EE3AB2", type: "checkmark" }
+			]
+			rewards: [
+				{ id: "0A87F1996F352769", type: "item", item: { count: 1, id: "minecraft:arrow" }, count: 64 }
+				{ id: "0CB1CBB62961E9AB", type: "item", item: { count: 1, id: "minecraft:shield" } }
+			]
+		}
+		{
+			id: "0C07C3FA3F7B0345"
+			x: 8.75d
+			y: -1.00d
+			icon: { count: 1, id: "hollin_gente:candil" }
+			dependencies: ["0B6D19C7BFDD97B5"]
+			tasks: [
+				{ id: "0691EEF90978BAC3", type: "checkmark" }
+			]
+			rewards: [
+				{ id: "070B3865F3987796", type: "item", item: { count: 1, id: "hollin:ascua_viva" }, count: 2 }
+			]
+		}
+		{
+			id: "0941883E1B25521F"
+			x: 3.50d
+			y: 2.50d
+			icon: { count: 1, id: "minecraft:iron_bars" }
+			dependencies: ["03B3E2E4AFBABAD7"]
+			tasks: [
+				{ id: "0E8BE54042326013", type: "advancement", advancement: "hollin_gente:rescate", criterion: "" }
+			]
+			rewards: [
+				{ id: "0B534C1386B18591", type: "item", item: { count: 1, id: "minecraft:golden_apple" }, count: 2 }
+				{ id: "085716603DA7AD18", type: "xp_levels", xp_levels: 5 }
+			]
+		}
+		{
+			id: "09958609121BF1FD"
+			x: 5.25d
+			y: 2.50d
+			icon: { count: 1, id: "minecraft:spyglass" }
+			dependencies: ["0941883E1B25521F"]
+			tasks: [
+				{ id: "0FF5350D94E05DFE", type: "checkmark" }
+			]
+			rewards: [
+				{ id: "0A7976E0BB3B8178", type: "xp_levels", xp_levels: 5 }
+			]
+		}
+		{
+			id: "0F5F2E54F13E47DB"
+			x: 1.75d
+			y: 2.50d
+			icon: { count: 1, id: "minecraft:campfire" }
+			dependencies: ["0F71C42E32DF2375"]
+			tasks: [
+				{ id: "00378928A7C63447", type: "checkmark" }
+			]
+			rewards: [
+				{ id: "0A873B23651B8E36", type: "item", item: { count: 1, id: "minecraft:emerald" }, count: 16 }
+				{ id: "08DD1C0BC174C38F", type: "xp_levels", xp_levels: 3 }
+			]
+		}
+		{
+			id: "023347D2A5CDA088"
+			x: 3.50d
+			y: 4.00d
+			icon: { count: 1, id: "minecraft:red_bed" }
+			dependencies: ["0F5F2E54F13E47DB", "03B3E2E4AFBABAD7"]
+			tasks: [
+				{ id: "0125E4166BBB7809", type: "advancement", advancement: "hollin_gente:aventurero", criterion: "" }
+			]
+			rewards: [
+				{ id: "04E1A8F13AFB7FEF", type: "item", item: { count: 1, id: "minecraft:golden_apple" }, count: 2 }
+				{ id: "0DF98943C1716FCC", type: "xp_levels", xp_levels: 5 }
+			]
+		}
+		{
+			id: "03E3A8B9974321C7"
+			x: 7.00d
+			y: 1.00d
+			icon: { count: 1, id: "minecraft:oak_door" }
+			dependencies: ["0893B77EF0074556"]
+			tasks: [
+				{ id: "083B36E2F95F0CEC", type: "advancement", advancement: "hollin_gente:aldea", criterion: "" }
+			]
+			rewards: [
+				{ id: "0F6B6A497B82899C", type: "item", item: { count: 1, id: "minecraft:white_bed" }, count: 3 }
+				{ id: "0AA9F826B0BA8703", type: "xp_levels", xp_levels: 5 }
+			]
+		}
+		{
+			id: "02EFC6FBC689FCA5"
+			x: 8.75d
+			y: 1.00d
+			icon: { count: 1, id: "minecraft:bricks" }
+			dependencies: ["03E3A8B9974321C7"]
+			tasks: [
+				{ id: "0DF59EE1314A4C73", type: "advancement", advancement: "hollin_gente:villa", criterion: "" }
+			]
+			rewards: [
+				{ id: "06978C789A1CBED0", type: "item", item: { count: 1, id: "minecraft:emerald" }, count: 8 }
+				{ id: "04214BBB1096C794", type: "xp_levels", xp_levels: 8 }
+			]
+		}
+		{
+			id: "099D068F50DFE01E"
+			x: 10.50d
+			y: 1.00d
+			icon: { count: 1, id: "minecraft:iron_block" }
+			dependencies: ["02EFC6FBC689FCA5"]
+			tasks: [
+				{ id: "06A3FC84C572F853", type: "advancement", advancement: "hollin_gente:ciudad", criterion: "" }
+			]
+			rewards: [
+				{ id: "02B128B2CD099AEA", type: "item", item: { count: 1, id: "minecraft:diamond" }, count: 4 }
+				{ id: "06B79B4711E2B114", type: "xp_levels", xp_levels: 10 }
+			]
+		}
+		{
+			id: "036BF6D07A4CBAEC"
+			x: 12.25d
+			y: 1.00d
+			icon: { count: 1, id: "minecraft:gold_block" }
+			dependencies: ["099D068F50DFE01E"]
+			tasks: [
+				{ id: "0A7BB9E7C935F8C9", type: "advancement", advancement: "hollin_gente:imperio", criterion: "" }
+			]
+			rewards: [
+				{ id: "0FF71A47E94D9E43", type: "item", item: { count: 1, id: "minecraft:netherite_ingot" } }
+				{ id: "087FD35395C62CC2", type: "xp_levels", xp_levels: 15 }
+			]
+		}
+	]
+}

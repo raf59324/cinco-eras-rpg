@@ -1,0 +1,181 @@
+{
+	id: "0EC98E6D980B7603"
+	filename: "hollin_vapor"
+	group: ""
+	order_index: 2
+	icon: { count: 1, id: "create:steam_engine" }
+	default_quest_shape: "rsquare"
+	default_hide_dependency_lines: false
+	quest_links: [ ]
+	images: [ ]
+	quests: [
+		{
+			id: "0AA3657AF27E9C77"
+			x: 0.00d
+			y: 0.00d
+			icon: { count: 1, id: "create:brass_ingot" }
+			tasks: [
+				{ id: "02AB33AABFBF131F", type: "item", item: { count: 1, id: "create:brass_ingot" }, count: 32L }
+			]
+			rewards: [
+				{ id: "08E95BC8CF3A49B0", type: "item", item: { count: 1, id: "create:brass_casing" }, count: 4 }
+				{ id: "0803E8ECDC90FAA3", type: "xp_levels", xp_levels: 2 }
+			]
+		}
+		{
+			id: "028F77994DD24640"
+			x: 2.00d
+			y: 0.00d
+			icon: { count: 1, id: "create:precision_mechanism" }
+			dependencies: ["0AA3657AF27E9C77"]
+			tasks: [
+				{ id: "07C7CE457C2D125C", type: "item", item: { count: 1, id: "create:precision_mechanism" }, count: 4L }
+			]
+			rewards: [
+				{ id: "02A17CB6B2DB2747", type: "item", item: { count: 1, id: "create:electron_tube" }, count: 8 }
+			]
+		}
+		{
+			id: "08B751E09FA395D9"
+			x: 2.00d
+			y: -2.00d
+			icon: { count: 1, id: "create:steam_engine" }
+			dependencies: ["0AA3657AF27E9C77"]
+			tasks: [
+				{ id: "05CF301AF3FF91FC", type: "item", item: { count: 1, id: "create:steam_engine" } }
+				{ id: "02E97E3DC3ED1747", type: "item", item: { count: 1, id: "create:fluid_tank" }, count: 4L }
+			]
+			rewards: [
+				{ id: "0461F1BC74E01DC0", type: "item", item: { count: 1, id: "create:fluid_pipe" }, count: 16 }
+			]
+		}
+		{
+			id: "0EB7E01928897C7A"
+			x: 4.00d
+			y: -1.00d
+			icon: { count: 1, id: "create:track_station" }
+			dependencies: ["028F77994DD24640"]
+			tasks: [
+				{ id: "09A3EAD62A785250", type: "item", item: { count: 1, id: "create:track_station" } }
+				{ id: "08E5DCF753D7105D", type: "item", item: { count: 1, id: "create:track" }, count: 64L }
+			]
+			rewards: [
+				{ id: "0A319980B47DEEFC", type: "item", item: { count: 1, id: "create:track" }, count: 64 }
+				{ id: "0A3B8093FB2B9748", type: "item", item: { count: 1, id: "create:controls" } }
+			]
+		}
+		{
+			id: "07B376F452C2F8CD"
+			x: 4.00d
+			y: 1.00d
+			icon: { count: 1, id: "aeronautics:propeller_bearing" }
+			dependencies: ["028F77994DD24640"]
+			tasks: [
+				{ id: "07F13D53290FD309", type: "checkmark" }
+			]
+			rewards: [
+				{ id: "0BE90785B9E8B672", type: "item", item: { count: 1, id: "minecraft:phantom_membrane" }, count: 4 }
+			]
+		}
+		{
+			id: "0EA73BF3FD28184E"
+			x: 2.00d
+			y: 2.00d
+			icon: { count: 1, id: "ars_nouveau:source_jar" }
+			dependencies: ["0AA3657AF27E9C77"]
+			tasks: [
+				{ id: "04635046C5411523", type: "item", item: { count: 1, id: "ars_nouveau:source_gem" }, count: 8L }
+				{ id: "0FC1B2450906EA50", type: "item", item: { count: 1, id: "ars_nouveau:source_jar" } }
+			]
+			rewards: [
+				{ id: "0181A2189EF6F865", type: "item", item: { count: 1, id: "ars_nouveau:source_gem" }, count: 8 }
+			]
+		}
+		{
+			id: "043903B5871DE8D3"
+			x: 4.00d
+			y: 3.00d
+			icon: { count: 1, id: "mowziesmobs:wrought_helmet" }
+			dependencies: ["0EA73BF3FD28184E"]
+			tasks: [
+				{ id: "0543F123E4136D15", type: "checkmark" }
+			]
+			rewards: [
+				{ id: "04E1E8A17F45F9E8", type: "item", item: { count: 1, id: "minecraft:golden_apple" }, count: 2 }
+				{ id: "0D335F05A33AC3B2", type: "xp_levels", xp_levels: 3 }
+			]
+		}
+		{
+			id: "0647925B289EF106"
+			x: 6.00d
+			y: 1.50d
+			icon: { count: 1, id: "hollin:ascua_viva" }
+			dependencies: ["043903B5871DE8D3"]
+			tasks: [
+				{ id: "0303AF4255DC8167", type: "item", item: { count: 1, id: "hollin:ascua_viva" }, count: 4L }
+			]
+			rewards: [
+				{ id: "0ACD4A59C40BE080", type: "item", item: { count: 1, id: "hollin_asedio:remache_de_laton" }, count: 32 }
+			]
+		}
+		{
+			id: "05A96A9C317D6AFF"
+			x: 6.00d
+			y: -2.00d
+			icon: { count: 1, id: "hollin:columna" }
+			dependencies: ["08B751E09FA395D9"]
+			tasks: [
+				{ id: "0AE940886D11D6FA", type: "item", item: { count: 1, id: "hollin:columna" }, count: 8L }
+				{ id: "07B345A2ACB0BF9E", type: "item", item: { count: 1, id: "hollin:caldera" }, count: 4L }
+			]
+			rewards: [
+				{ id: "05E34B0EF01322D1", type: "item", item: { count: 1, id: "create:brass_ingot" }, count: 8 }
+				{ id: "0FADF4B96AF5694A", type: "xp_levels", xp_levels: 3 }
+			]
+		}
+		{
+			id: "0AED15D470501D74"
+			x: 8.00d
+			y: 0.00d
+			icon: { count: 1, id: "tfmg:steel_ingot" }
+			dependencies: ["0EB7E01928897C7A", "07B376F452C2F8CD", "0647925B289EF106", "08B751E09FA395D9", "05A96A9C317D6AFF"]
+			tasks: [
+				{ id: "0ADF301E756E75AD", type: "advancement", advancement: "hollin:era/acero", criterion: "" }
+			]
+			rewards: [
+				{ id: "05DBEBB9FF737CD7", type: "item", item: { count: 1, id: "tfmg:steel_ingot" }, count: 16 }
+				{ id: "0099CE48CFC938A2", type: "xp_levels", xp_levels: 7 }
+			]
+			shape: "hexagon"
+			size: 1.5d
+		}
+		{
+			id: "0251AF5B264E07F4"
+			x: 6.00d
+			y: 3.00d
+			icon: { count: 1, id: "graveyard:vial_of_blood" }
+			dependencies: ["043903B5871DE8D3"]
+			tasks: [
+				{ id: "05791E75A81B42D2", type: "item", item: { count: 1, id: "graveyard:vial_of_blood" } }
+			]
+			rewards: [
+				{ id: "0C97FDD41A457620", type: "item", item: { count: 1, id: "minecraft:golden_apple" } }
+				{ id: "02190957C410FAFB", type: "xp_levels", xp_levels: 3 }
+			]
+		}
+		{
+			id: "04F94816C0977348"
+			x: 4.00d
+			y: 4.00d
+			icon: { count: 1, id: "artificers:alchemy_pouch" }
+			dependencies: ["0EA73BF3FD28184E"]
+			tasks: [
+				{ id: "04BDFB04584996EF", type: "item", item: { count: 1, id: "artificers:alchemy_pouch" } }
+				{ id: "0BA97306619DD2AC", type: "item", item: { count: 1, id: "hollin_arcano:runa_en_blanco" }, count: 16L }
+			]
+			rewards: [
+				{ id: "06E765B95F4852F9", type: "item", item: { count: 1, id: "hollin_arcano:runa_en_blanco" }, count: 16 }
+			]
+		}
+	]
+}

@@ -1,0 +1,14 @@
+# bloque: clases y magia
+name = "Additional Jewelry (RPG Series Plus)"
+filename = "additional_rpg_jewelry-neoforge-2.4.1+1.21.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/rULzJh3O/versions/T5glNC54/additional_rpg_jewelry-neoforge-2.4.1%2B1.21.1.jar"
+hash-format = "sha512"
+hash = "2ea61e33b34798e5202e0f8de60afcb0976526a5b9f5df4959cef5f813effa440a69a0d8b2d84eaf56ee5a2a0eb21b38a33704107ca4a9d99ff87bd74b108c3f"
+
+[update]
+[update.modrinth]
+mod-id = "rULzJh3O"
+version = "T5glNC54"

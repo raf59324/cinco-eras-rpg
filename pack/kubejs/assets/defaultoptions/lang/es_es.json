@@ -1,0 +1,6 @@
+{
+ "defaultoptions.configuration.defaultDifficulty": "Dificultad Predeterminada",
+ "defaultoptions.configuration.defaultDifficulty.tooltip": "La dificultad predeterminada seleccionada para los mundos recién creados.",
+ "defaultoptions.configuration.lockDifficulty": "Bloquear Dificultad",
+ "defaultoptions.configuration.lockDifficulty.tooltip": "Establecer en true si la dificultad de los nuevos mundos debe estar bloqueada en la dificultad predeterminada específica. ¡Esto no se puede desbloquear por los jugadores sin herramientas externas! Probablemente no sea una buena idea. No lo recomiendo. ¿Por qué estoy agregando esta opción?"
+}

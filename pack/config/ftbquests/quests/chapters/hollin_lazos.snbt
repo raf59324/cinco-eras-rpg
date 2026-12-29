@@ -1,0 +1,162 @@
+{
+	id: "0CD1509B77082EB5"
+	filename: "hollin_lazos"
+	group: ""
+	order_index: 9
+	icon: { count: 1, id: "hollin_lazos:manual_descargado" }
+	default_quest_shape: "rsquare"
+	default_hide_dependency_lines: false
+	quest_links: [ ]
+	images: [ ]
+	quests: [
+		{
+			id: "0A691C41B58086E8"
+			x: 0.00d
+			y: 0.00d
+			icon: { count: 1, id: "ars_nouveau:novice_spell_book" }
+			tasks: [
+				{ id: "021BFC1CD3F5C3A4", type: "item", item: { count: 1, id: "ars_nouveau:novice_spell_book" } }
+			]
+			rewards: [
+				{ id: "03ED23D50D0522ED", type: "item", item: { count: 1, id: "ars_nouveau:source_gem" }, count: 8 }
+				{ id: "038B68939E513175", type: "xp_levels", xp_levels: 2 }
+			]
+		}
+		{
+			id: "0D09BE5776AD68E8"
+			x: 2.00d
+			y: -1.00d
+			icon: { count: 1, id: "hollin_lazos:manual_descargado" }
+			dependencies: ["0A691C41B58086E8"]
+			tasks: [
+				{ id: "0067ACE88ED97115", type: "advancement", advancement: "hollin_lazos:magia/rayo", criterion: "" }
+			]
+			rewards: [
+				{ id: "08796F128262C53F", type: "item", item: { count: 1, id: "runes:lightning_stone" }, count: 32 }
+				{ id: "0C71B162DA017650", type: "xp_levels", xp_levels: 3 }
+			]
+		}
+		{
+			id: "03350F7BD2F6998B"
+			x: 2.00d
+			y: 1.00d
+			icon: { count: 1, id: "create:blaze_burner" }
+			dependencies: ["0A691C41B58086E8"]
+			tasks: [
+				{ id: "04AB0DDAD9CE50C2", type: "advancement", advancement: "hollin_lazos:magia/apuro", criterion: "" }
+			]
+			rewards: [
+				{ id: "0BBF3C07DFE2976F", type: "item", item: { count: 1, id: "create:blaze_cake" }, count: 4 }
+				{ id: "05EDB6664EBDE991", type: "xp_levels", xp_levels: 2 }
+			]
+		}
+		{
+			id: "0B1DE7D40E4F2D87"
+			x: 4.00d
+			y: 0.00d
+			icon: { count: 1, id: "hollin_lazos:ritual_aire_limpio" }
+			dependencies: ["0A691C41B58086E8"]
+			tasks: [
+				{ id: "00B9F28235DBA603", type: "item", item: { count: 1, id: "hollin_lazos:ritual_aire_limpio" } }
+			]
+			rewards: [
+				{ id: "0469855FD82D3905", type: "item", item: { count: 1, id: "ars_nouveau:source_gem" }, count: 16 }
+				{ id: "0B51B8D51188F5CD", type: "xp_levels", xp_levels: 2 }
+			]
+		}
+		{
+			id: "0CBB5D5B051F18FC"
+			x: 6.00d
+			y: 0.00d
+			icon: { count: 1, id: "ars_nouveau:basic_spell_turret" }
+			dependencies: ["0B1DE7D40E4F2D87"]
+			tasks: [
+				{ id: "0FA11CD799E817B3", type: "advancement", advancement: "hollin_lazos:magia/tren", criterion: "" }
+			]
+			rewards: [
+				{ id: "06AF79FF72691E92", type: "item", item: { count: 1, id: "ars_nouveau:source_jar" }, count: 2 }
+				{ id: "0109B0B88228D496", type: "xp_levels", xp_levels: 3 }
+			]
+		}
+		{
+			id: "0FABFC13B4EE768F"
+			x: 0.00d
+			y: 3.00d
+			icon: { count: 1, id: "hollin_lazos:aceite_muertos" }
+			tasks: [
+				{ id: "0E99AA519DA71363", type: "item", item: { count: 1, id: "hollin_lazos:aceite_muertos" } }
+				{ id: "0AC38D167DFCC3CD", type: "item", item: { count: 1, id: "hollin_lazos:aceite_bestias" } }
+			]
+			rewards: [
+				{ id: "08B19EC79F6FACF1", type: "item", item: { count: 1, id: "minecraft:honeycomb" }, count: 8 }
+				{ id: "09FDF7943F94D2E5", type: "xp_levels", xp_levels: 3 }
+			]
+		}
+		{
+			id: "083F7E3E964CCD4C"
+			x: 2.00d
+			y: 3.00d
+			icon: { count: 1, id: "hollin_lazos:bomba_de_plata" }
+			dependencies: ["0FABFC13B4EE768F"]
+			tasks: [
+				{ id: "04012AC4D4029DB6", type: "item", item: { count: 1, id: "hollin_lazos:bomba_de_plata" }, count: 8L }
+				{ id: "0F09BF5B0A5928F8", type: "item", item: { count: 1, id: "hollin_lazos:bomba_de_escarcha" }, count: 8L }
+			]
+			rewards: [
+				{ id: "06C3A910E8F76B07", type: "item", item: { count: 1, id: "minecraft:gunpowder" }, count: 16 }
+			]
+		}
+		{
+			id: "06C9274AEDDB020C"
+			x: 0.00d
+			y: 5.00d
+			icon: { count: 1, id: "hollin_lazos:pergamino_en_blanco" }
+			tasks: [
+				{ id: "074710D6AEFF4BB8", type: "item", item: { count: 1, id: "hollin_lazos:pergamino_en_blanco" }, count: 4L }
+				{ id: "0B31E427B2653168", type: "item", item: { count: 1, id: "create_enchantment_industry:printer" } }
+			]
+			rewards: [
+				{ id: "00E9F733D06ECC97", type: "item", item: { count: 1, id: "minecraft:lapis_lazuli" }, count: 16 }
+				{ id: "09ADBADE99681C27", type: "xp_levels", xp_levels: 3 }
+			]
+		}
+		{
+			id: "0DE35D2736920492"
+			x: 2.00d
+			y: 5.00d
+			icon: { count: 1, id: "simplyswords:runic_tablet" }
+			tasks: [
+				{ id: "02796C7874AE731A", type: "item", item: { count: 1, id: "simplyswords:runic_tablet" }, count: 4L }
+			]
+			rewards: [
+				{ id: "0361BA9BEF2B167A", type: "item", item: { count: 1, id: "minecraft:amethyst_shard" }, count: 16 }
+			]
+		}
+		{
+			id: "024D48B2A7813B1B"
+			x: 4.00d
+			y: 5.00d
+			icon: { count: 1, id: "armory_rpgs:conqueror_upgrade_crystal" }
+			dependencies: ["0DE35D2736920492"]
+			tasks: [
+				{ id: "02BB8A06CA5A4715", type: "checkmark" }
+			]
+			rewards: [
+				{ id: "0C51FC4DF9531A6A", type: "xp_levels", xp_levels: 5 }
+			]
+		}
+		{
+			id: "06395643B549C409"
+			x: 4.00d
+			y: 3.00d
+			icon: { count: 1, id: "hollin_metales:varilla_de_estelio" }
+			tasks: [
+				{ id: "0F41AEBE9BE3D17D", type: "item", item: { count: 1, id: "hollin_metales:varilla_de_estelio" }, count: 3L }
+				{ id: "045FB55289B13A62", type: "item", item: { count: 1, id: "hollin_metales:cubo_de_escarcha_liquida" } }
+			]
+			rewards: [
+				{ id: "0A2D6EFC5164C0AB", type: "xp_levels", xp_levels: 10 }
+			]
+		}
+	]
+}

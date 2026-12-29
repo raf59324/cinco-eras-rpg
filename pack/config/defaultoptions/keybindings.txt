@@ -1,0 +1,68 @@
+# Teclas de Hollin. Formato: key_<nombre>:<tecla>:<ALT|CONTROL|SHIFT>. Las lineas que no encajan se ignoran.
+# Solo se aplican la primera vez que alguien abre el juego; lo que cada uno cambie, se respeta.
+
+# Misiones, mapa y progreso
+key_key.ftbquests.quests:key.keyboard.j:
+key_key.anarchy_rpg.journal:key.keyboard.j:ALT
+key_gui.xaero_open_map:key.keyboard.m:
+key_gui.xaero_new_waypoint:key.keyboard.p:
+key_gui.xaero_waypoints_key:key.keyboard.u:
+key_gui.xaero_enlarge_map:key.keyboard.m:ALT
+key_gui.xaero_minimap_settings:key.keyboard.unknown:
+key_gui.xaero_open_settings:key.keyboard.unknown:
+key_key.puffish_skills.open:key.keyboard.k:
+key_key.socialInteractions:key.keyboard.unknown:
+key_key.corpse.death_history:key.keyboard.u:ALT
+
+# Equipo y mochila
+key_key.sophisticatedbackpacks.open_backpack:key.keyboard.b:
+key_key.sophisticatedbackpacks.inventory_interaction:key.keyboard.c:ALT
+key_key.curios.open.desc:key.keyboard.g:
+key_supplementaries.keybind.quiver:key.keyboard.h:
+
+# Magia (Ars Nouveau)
+key_key.ars_nouveau.selection_hud:key.keyboard.v:
+key_key.ars_nouveau.open_book:key.keyboard.c:
+key_key.ars_nouveau.previous_slot:key.keyboard.z:
+key_key.ars_nouveau.next_slot:key.keyboard.x:
+key_key.ars_nouveau.head_curio_hotkey:key.keyboard.g:ALT
+
+# Voz: Bloq Mayus para hablar si se elige pulsar; el menu, en la tecla a la izquierda del 1
+key_key.voice_chat:key.keyboard.grave.accent:
+key_key.push_to_talk:key.keyboard.caps.lock:
+key_key.mute_microphone:key.keyboard.n:
+key_key.voice_chat_group:key.keyboard.n:ALT
+key_key.disable_voice_chat:key.keyboard.unknown:
+key_key.hide_icons:key.keyboard.unknown:
+
+# Habilidades de armaduras y reliquias
+key_key.cataclysm.ability:key.keyboard.y:
+key_key.cataclysm.helmet_ability:key.keyboard.h:ALT
+key_key.cataclysm.chestplate_ability:key.keyboard.y:ALT
+key_key.cataclysm.boots_ability:key.keyboard.v:ALT
+key_key.deeperdarker.boost:key.keyboard.r:ALT
+key_key.deeperdarker.transmit:key.keyboard.t:ALT
+key_key.twilightforest.zoom:key.keyboard.keypad.7:
+key_key.twilightforest.swap_hotbar:key.keyboard.b:ALT
+key_key.twilightforest.item_display_map_cycle:key.keyboard.keypad.6:
+
+# Graficos
+key_iris.keybind.toggleShaders:key.keyboard.f8:
+key_iris.keybind.shaderPackSelection:key.keyboard.o:
+key_iris.keybind.reload:key.keyboard.unknown:
+
+# Abejas constructoras (Create: Bees) y trenes: fuera de las teclas de uso diario
+key_key.cbbees.open_schematic_browser:key.keyboard.insert:
+key_key.cbbees.start_action:key.keyboard.enter:
+key_key.cbbees.program_action:key.keyboard.home:
+key_key.cbbees.drone_view:key.keyboard.end:
+key_key.cbbees.undo:key.keyboard.z:CONTROL
+key_key.cbbees.redo:key.keyboard.y:CONTROL
+key_key.createrailwaysnavigator.route_overlay_options:key.keyboard.right.alt:
+
+# Nadie las necesita jugando
+key_key.dungeonconfig.open:key.keyboard.unknown:
+key_key.kubejs.kubedex:key.keyboard.unknown:
+key_key.simplytooltips.capture_gif:key.keyboard.unknown:
+key_placebo.toggleWings:key.keyboard.unknown:
+key_placebo.toggleTrails:key.keyboard.unknown:

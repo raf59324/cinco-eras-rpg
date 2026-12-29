@@ -1,0 +1,6 @@
+{
+ "gui.comforts.config.enableHammockRecipes.description": "Si está activado, estarán disponibles las recetas por defecto de hamacas.",
+ "gui.comforts.config.enableHammockRecipes.name": "Habilitar recetas de hamacas",
+ "gui.comforts.config.enableSleepingBagRecipes.description": "Si está activado, estarán disponibles las recetas por defecto de bolsas de dormir.",
+ "gui.comforts.config.enableSleepingBagRecipes.name": "Habilitar recetas de bolsas de dormir"
+}

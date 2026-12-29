@@ -1,0 +1,14 @@
+# bloque: industria
+name = "Create: Buzzy Bees"
+filename = "cbbees-1.7.2.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/eYbO4GyQ/versions/81rakjgy/cbbees-1.7.2.jar"
+hash-format = "sha512"
+hash = "2e5fced8f8fc7637fce154795c4afbbc50b23576a1d57796f378d34d06f5f44c51d559dfa3b82c69ae212f08d8cd9728370e7d2424392e0bf2e1dd68552b586d"
+
+[update]
+[update.modrinth]
+mod-id = "eYbO4GyQ"
+version = "81rakjgy"

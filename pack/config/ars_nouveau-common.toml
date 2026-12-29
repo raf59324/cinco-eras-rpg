@@ -1,0 +1,4 @@
+# Solo lo que cambiamos; el resto lo rellena el propio mod.
+[general]
+	#Spawn a book in the players inventory on login
+	spawnBook = false

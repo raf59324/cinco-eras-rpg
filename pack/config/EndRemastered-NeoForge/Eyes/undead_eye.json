@@ -1,0 +1,9 @@
+{
+  "id": "undead_eye",
+  "rarity": "epic",
+  "loot_to_inject_id": "hollin_ruinas:ojos/undead_eye",
+  "loot_tables_id": [
+    "graveyard:chests/great_crypt_loot",
+    "nova_structures:chests/creeping_crypt/vault_creeping"
+  ]
+}

@@ -1,0 +1,125 @@
+{
+	id: "090B5BC6A67ADEA1"
+	filename: "hollin_antiguos"
+	group: ""
+	order_index: 6
+	icon: { count: 1, id: "minecraft:bricks" }
+	default_quest_shape: "rsquare"
+	default_hide_dependency_lines: false
+	quest_links: [ ]
+	images: [ ]
+	quests: [
+		{
+			id: "0CDD466E0E03E533"
+			x: 0.00d
+			y: 0.00d
+			icon: { count: 1, id: "minecraft:bricks" }
+			tasks: [
+				{ id: "045D3211E13AD617", type: "advancement", advancement: "hollin_ruinas:chimenea", criterion: "" }
+			]
+			rewards: [
+				{ id: "02375AB7C6B5EF80", type: "item", item: { count: 1, id: "create:andesite_alloy" }, count: 8 }
+				{ id: "0039771B1B5CBFF5", type: "xp_levels", xp_levels: 1 }
+			]
+		}
+		{
+			id: "02A7054C8D880EC4"
+			x: 2.00d
+			y: 0.00d
+			icon: { count: 1, id: "create:cogwheel" }
+			dependencies: ["0CDD466E0E03E533"]
+			tasks: [
+				{ id: "095BEB2BE364B047", type: "advancement", advancement: "hollin_ruinas:taller", criterion: "" }
+			]
+			rewards: [
+				{ id: "0CA73962CDEF6B86", type: "item", item: { count: 1, id: "create:brass_ingot" }, count: 4 }
+				{ id: "0BCDDDB0B7966F91", type: "xp_levels", xp_levels: 2 }
+			]
+		}
+		{
+			id: "06A702B26B9D69CB"
+			x: 2.00d
+			y: 1.75d
+			icon: { count: 1, id: "create:large_cogwheel" }
+			dependencies: ["0CDD466E0E03E533"]
+			tasks: [
+				{ id: "0E8145093C589300", type: "advancement", advancement: "hollin_ruinas:nido", criterion: "" }
+			]
+			rewards: [
+				{ id: "063B618A83E1BE0D", type: "item", item: { count: 1, id: "create:brass_ingot" }, count: 8 }
+				{ id: "0957438476D987F5", type: "item", item: { count: 1, id: "create:precision_mechanism" } }
+				{ id: "06CF55205914CD81", type: "xp_levels", xp_levels: 3 }
+			]
+		}
+		{
+			id: "0E27203BE3A3EED3"
+			x: 4.00d
+			y: 1.75d
+			icon: { count: 1, id: "minecraft:blast_furnace" }
+			dependencies: ["06A702B26B9D69CB"]
+			tasks: [
+				{ id: "05B9025919167CE1", type: "advancement", advancement: "hollin_ruinas:fundicion", criterion: "" }
+			]
+			rewards: [
+				{ id: "06734038FF4C9D9C", type: "item", item: { count: 1, id: "tfmg:steel_ingot" }, count: 4 }
+				{ id: "0D7D1E2CFEBCC0FF", type: "xp_levels", xp_levels: 4 }
+			]
+		}
+		{
+			id: "08E5362C18CA95D5"
+			x: 2.00d
+			y: -1.50d
+			icon: { count: 1, id: "mebahelcreaturesdwarven:dwemer_metal_scrap" }
+			dependencies: ["0CDD466E0E03E533"]
+			tasks: [
+				{ id: "0933A61D058D1FFD", type: "advancement", advancement: "hollin_ruinas:torre", criterion: "" }
+			]
+			rewards: [
+				{ id: "0AC1AEF64764F67F", type: "item", item: { count: 1, id: "minecraft:spyglass" } }
+				{ id: "0E6D2FD1EE508F6A", type: "xp_levels", xp_levels: 2 }
+			]
+		}
+		{
+			id: "0B87912C12FCF9D4"
+			x: 4.00d
+			y: -0.75d
+			icon: { count: 1, id: "mebahelcreaturesdwarven:dwemer_metal_ingot" }
+			dependencies: ["02A7054C8D880EC4"]
+			tasks: [
+				{ id: "00F547A1FCF44763", type: "advancement", advancement: "hollin_ruinas:ciudadela", criterion: "" }
+			]
+			rewards: [
+				{ id: "0E2F397279AAFDDD", type: "item", item: { count: 1, id: "mebahelcreaturesdwarven:dwemer_metal_ingot" }, count: 4 }
+				{ id: "02E701F336B66CF8", type: "xp_levels", xp_levels: 4 }
+			]
+		}
+		{
+			id: "0E55FF43CD7F4144"
+			x: 4.00d
+			y: 0.75d
+			icon: { count: 1, id: "createnuclear:raw_uranium" }
+			dependencies: ["02A7054C8D880EC4"]
+			tasks: [
+				{ id: "08F9D0536D3C43BF", type: "advancement", advancement: "hollin_ruinas:central", criterion: "" }
+			]
+			rewards: [
+				{ id: "0C957AB9E2367E3C", type: "item", item: { count: 1, id: "createnuclear:lead_ingot" }, count: 8 }
+				{ id: "060701208067B3E3", type: "xp_levels", xp_levels: 4 }
+			]
+		}
+		{
+			id: "0E754EDABE5953D7"
+			x: 6.00d
+			y: 0.00d
+			icon: { count: 1, id: "mebahelcreaturesdwarven:dwemer_metal_block" }
+			dependencies: ["0B87912C12FCF9D4", "0E55FF43CD7F4144"]
+			tasks: [
+				{ id: "06BFA71C89CD7407", type: "advancement", advancement: "hollin_ruinas:ciudad", criterion: "" }
+			]
+			rewards: [
+				{ id: "0E3F803C7AA2EDCA", type: "item", item: { count: 1, id: "minecraft:enchanted_golden_apple" } }
+				{ id: "03CDF4368B9DA986", type: "xp_levels", xp_levels: 8 }
+			]
+		}
+	]
+}

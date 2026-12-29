@@ -1,0 +1,14 @@
+# bloque: vida y construcción
+name = "Supplementaries"
+filename = "supplementaries-1.21.1-4.1.9-neoforge.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/fFEIiSDQ/versions/kvlMrZR2/supplementaries-1.21.1-4.1.9-neoforge.jar"
+hash-format = "sha512"
+hash = "27e3c0b09c0bad36839a7c8be73cf3836caf8c2fd9ec8a937cdce091cf6d39352efe88f7f10c8096471ad69698720649f978fe29ad9d37cf5d3759e0e98717a5"
+
+[update]
+[update.modrinth]
+mod-id = "fFEIiSDQ"
+version = "kvlMrZR2"

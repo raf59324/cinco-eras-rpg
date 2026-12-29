@@ -1,0 +1,7 @@
+{
+ "access": "MAGIC",
+ "spell_ids": [
+  "rpg_series:thrust",
+  "mrpg_lib:lightning_strike_melee"
+ ]
+}

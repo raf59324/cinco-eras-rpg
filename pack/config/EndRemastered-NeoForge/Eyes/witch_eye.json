@@ -1,0 +1,10 @@
+{
+  "id": "witch_eye",
+  "rarity": "common",
+  "loot_to_inject_id": "hollin_ruinas:ojos/witch_eye",
+  "loot_tables_id": [
+    "betterwitchhuts:chests/hut_0",
+    "promenade:chests/witch_hut",
+    "nova_structures:chests/witch_villa/library"
+  ]
+}

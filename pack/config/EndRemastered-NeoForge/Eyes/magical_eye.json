@@ -1,0 +1,15 @@
+{
+  "id": "magical_eye",
+  "rarity": "rare",
+  "loot_to_inject_id": "hollin_ruinas:ojos/magical_eye",
+  "loot_tables_id": [
+    "minecraft:entities/evoker",
+    "minecraft:chests/illager_mansion/secret_room",
+    "minecraft:chests/illager_mansion/library_chest",
+    "minecraft:chests/illager_mansion/evoker_chest",
+    "illagerinvasion:chests/sorcerer_hut",
+    "illagerinvasion:chests/illusioner_tower_entrance",
+    "friendsandfoes:chests/illusioner_shack",
+    "nova_structures:chests/witch_villa/lab"
+  ]
+}

@@ -1,0 +1,14 @@
+# bloque: librería
+name = "Mebahel's Elder Scrolls Core"
+filename = "mebahel-elder-scrolls-core-1.4.7-neoforge-1.21.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/HZwC68Ys/versions/8W7ugxVv/mebahel-elder-scrolls-core-1.4.7-neoforge-1.21.1.jar"
+hash-format = "sha512"
+hash = "1de6a94d881c63272691ae0089f14f6d1aed7dd26eecfba173fbbba2f1ce299ec9e7f53839f7e3bf684c3fbc536d49d77109614198d02e149fecb9df76c360cb"
+
+[update]
+[update.modrinth]
+mod-id = "HZwC68Ys"
+version = "8W7ugxVv"

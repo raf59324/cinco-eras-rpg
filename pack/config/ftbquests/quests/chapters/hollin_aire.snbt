@@ -1,0 +1,272 @@
+{
+	id: "055D881583B3702E"
+	filename: "hollin_aire"
+	group: ""
+	order_index: 7
+	icon: { count: 1, id: "hollin_asedio:sirena" }
+	default_quest_shape: "rsquare"
+	default_hide_dependency_lines: false
+	quest_links: [ ]
+	images: [ ]
+	quests: [
+		{
+			id: "06C500BFD051A1A4"
+			x: 0.00d
+			y: 0.00d
+			icon: { count: 1, id: "smog:aerometer" }
+			tasks: [
+				{ id: "0B837D2A11FF00C5", type: "item", item: { count: 1, id: "smog:aerometer" } }
+			]
+			rewards: [
+				{ id: "0DA1E0F277FD6891", type: "item", item: { count: 1, id: "smog:filter_medium" }, count: 4 }
+			]
+		}
+		{
+			id: "0753DA1BA5BE6CB6"
+			x: 2.00d
+			y: -2.00d
+			icon: { count: 1, id: "minecraft:oak_sapling" }
+			dependencies: ["06C500BFD051A1A4"]
+			tasks: [
+				{ id: "08E37E237FD151CC", type: "item", item: { count: 1, id: "minecraft:oak_sapling" }, count: 16L }
+			]
+			rewards: [
+				{ id: "0D75182A2E3D63A4", type: "item", item: { count: 1, id: "minecraft:bone_meal" }, count: 32 }
+			]
+		}
+		{
+			id: "0775A238EEF7083F"
+			x: 2.00d
+			y: -0.50d
+			icon: { count: 1, id: "smog:flue" }
+			dependencies: ["06C500BFD051A1A4"]
+			tasks: [
+				{ id: "06BD3D7F84804155", type: "item", item: { count: 1, id: "smog:flue" }, count: 8L }
+			]
+			rewards: [
+				{ id: "0F7393335BB71ABB", type: "item", item: { count: 1, id: "smog:flue" }, count: 8 }
+			]
+		}
+		{
+			id: "0CFDDD40B9445192"
+			x: 4.00d
+			y: -0.50d
+			icon: { count: 1, id: "smog:air_scrubber" }
+			dependencies: ["0775A238EEF7083F"]
+			tasks: [
+				{ id: "07D3FB5BABF5B68F", type: "item", item: { count: 1, id: "smog:air_scrubber" } }
+				{ id: "08E130828B4F3A26", type: "item", item: { count: 1, id: "smog:filter_cartridge" }, count: 4L }
+			]
+			rewards: [
+				{ id: "0E77C5ADC719A3F4", type: "item", item: { count: 1, id: "smog:brass_filter_cartridge" }, count: 2 }
+			]
+		}
+		{
+			id: "08D7DC63037495BF"
+			x: 2.00d
+			y: 1.00d
+			icon: { count: 1, id: "hollin_asedio:sirena" }
+			dependencies: ["06C500BFD051A1A4"]
+			tasks: [
+				{ id: "0CE1F22E64A411B4", type: "item", item: { count: 1, id: "hollin_asedio:sirena" } }
+			]
+			rewards: [
+				{ id: "04DB1E811B108896", type: "item", item: { count: 1, id: "minecraft:redstone" }, count: 16 }
+			]
+		}
+		{
+			id: "0F89059A23E1F7AF"
+			x: 4.00d
+			y: 1.00d
+			icon: { count: 1, id: "hollin_asedio:torreta_de_vapor" }
+			dependencies: ["08D7DC63037495BF"]
+			tasks: [
+				{ id: "0865C44447F0E8B1", type: "item", item: { count: 1, id: "hollin_asedio:torreta_de_vapor" } }
+				{ id: "04DFE1747F486943", type: "item", item: { count: 1, id: "hollin_asedio:remache_de_hierro" }, count: 32L }
+			]
+			rewards: [
+				{ id: "05074B9F1C6A0336", type: "item", item: { count: 1, id: "hollin_asedio:remache_de_hierro" }, count: 64 }
+			]
+		}
+		{
+			id: "070FE19EA5E63672"
+			x: 0.00d
+			y: 1.50d
+			icon: { count: 1, id: "minecraft:soul_torch" }
+			dependencies: ["06C500BFD051A1A4"]
+			tasks: [
+				{ id: "0E25B1F4AA2A3A23", type: "checkmark" }
+			]
+			rewards: [
+				{ id: "0443DD675789D1FA", type: "item", item: { count: 1, id: "minecraft:lantern" }, count: 8 }
+			]
+		}
+		{
+			id: "05BD4B3A601C0268"
+			x: 6.00d
+			y: 0.50d
+			icon: { count: 1, id: "hollin:ascua_viva" }
+			dependencies: ["0F89059A23E1F7AF", "0CFDDD40B9445192"]
+			tasks: [
+				{ id: "0F73338229411E25", type: "item", item: { count: 1, id: "hollin:ascua_viva" }, count: 16L }
+			]
+			rewards: [
+				{ id: "0531653122F75C15", type: "item", item: { count: 1, id: "minecraft:golden_carrot" }, count: 16 }
+				{ id: "009702B09CC02A3C", type: "xp_levels", xp_levels: 5 }
+			]
+		}
+		{
+			id: "04E7462B3340C2AF"
+			x: 4.00d
+			y: -2.00d
+			icon: { count: 1, id: "hollin:sensor_de_aire" }
+			dependencies: ["0775A238EEF7083F"]
+			tasks: [
+				{ id: "0E6F2CC54AD51FA4", type: "item", item: { count: 1, id: "hollin:sensor_de_aire" } }
+			]
+			rewards: [
+				{ id: "0D7D6469810679B1", type: "item", item: { count: 1, id: "minecraft:redstone" }, count: 16 }
+				{ id: "00C75F2636A3787F", type: "xp_levels", xp_levels: 2 }
+			]
+		}
+		{
+			id: "0191C3756E247761"
+			x: 6.00d
+			y: -2.00d
+			icon: { count: 1, id: "create:clutch" }
+			dependencies: ["04E7462B3340C2AF"]
+			tasks: [
+				{ id: "0C130132C0A1CC71", type: "item", item: { count: 1, id: "hollin:sensor_de_aire" } }
+				{ id: "08B7CC4C64E56F24", type: "item", item: { count: 1, id: "create:clutch" } }
+			]
+			rewards: [
+				{ id: "026D185F04030165", type: "item", item: { count: 1, id: "create:redstone_link" }, count: 2 }
+				{ id: "05658E7FC949B610", type: "xp_levels", xp_levels: 3 }
+			]
+		}
+		{
+			id: "079DD6644280CAFE"
+			x: 6.00d
+			y: -0.75d
+			icon: { count: 1, id: "create:display_link" }
+			dependencies: ["04E7462B3340C2AF"]
+			tasks: [
+				{ id: "003F90692CFC9FA0", type: "item", item: { count: 1, id: "create:display_link" } }
+				{ id: "0CCF8C7F5D0580BA", type: "item", item: { count: 1, id: "create:display_board" } }
+			]
+			rewards: [
+				{ id: "011B0F52BDF07A2E", type: "item", item: { count: 1, id: "create:display_board" }, count: 8 }
+				{ id: "08875A4108B5FEEE", type: "xp_levels", xp_levels: 3 }
+			]
+		}
+		{
+			id: "0EB3F932E75B8583"
+			x: 2.00d
+			y: 2.50d
+			icon: { count: 1, id: "createbigcannons:cannon_mount" }
+			dependencies: ["08D7DC63037495BF"]
+			tasks: [
+				{ id: "0AFFCDE7B78CC119", type: "item", item: { count: 1, id: "createbigcannons:cannon_mount" } }
+			]
+			rewards: [
+				{ id: "012D2E393E626BED", type: "item", item: { count: 1, id: "minecraft:gunpowder" }, count: 32 }
+			]
+		}
+		{
+			id: "0B33E859FDAD9DF3"
+			x: 4.00d
+			y: 2.50d
+			icon: { count: 1, id: "createbigcannons:solid_shot" }
+			dependencies: ["0EB3F932E75B8583"]
+			tasks: [
+				{ id: "0593FD81C86C129E", type: "advancement", advancement: "hollin_asedio:canonazo", criterion: "" }
+			]
+			rewards: [
+				{ id: "0595B6D7BDFA3E77", type: "item", item: { count: 1, id: "createbigcannons:packed_gunpowder" }, count: 8 }
+				{ id: "007570E24064DB72", type: "xp_levels", xp_levels: 5 }
+			]
+		}
+		{
+			id: "0A83BC81C89649CE"
+			x: 4.00d
+			y: 3.75d
+			icon: { count: 1, id: "createbigcannons:bag_of_grapeshot" }
+			dependencies: ["0EB3F932E75B8583"]
+			tasks: [
+				{ id: "0E0F588425627DB3", type: "item", item: { count: 1, id: "createbigcannons:bag_of_grapeshot" } }
+			]
+			rewards: [
+				{ id: "02D16E892240F7D7", type: "item", item: { count: 1, id: "minecraft:gunpowder" }, count: 16 }
+			]
+		}
+		{
+			id: "07F79AF619C5C44A"
+			x: 8.00d
+			y: 0.50d
+			icon: { count: 1, id: "minecraft:enchanting_table" }
+			dependencies: ["05BD4B3A601C0268"]
+			tasks: [
+				{ id: "0D93F32502922955", type: "checkmark" }
+			]
+			rewards: [
+				{ id: "0063465369DC379D", type: "item", item: { count: 1, id: "minecraft:lapis_lazuli" }, count: 16 }
+				{ id: "01A9CFA7050727CE", type: "xp_levels", xp_levels: 3 }
+			]
+		}
+		{
+			id: "0F0FA1A79CEC7DF7"
+			x: 8.00d
+			y: 1.50d
+			icon: { count: 1, id: "minecraft:clock" }
+			dependencies: ["05BD4B3A601C0268"]
+			tasks: [
+				{ id: "07837CA6389FFC27", type: "checkmark" }
+			]
+			rewards: [
+				{ id: "03EDEA512DFA57B5", type: "item", item: { count: 1, id: "minecraft:golden_carrot" }, count: 8 }
+				{ id: "06E947E55A4E44DA", type: "xp_levels", xp_levels: 5 }
+			]
+		}
+		{
+			id: "06BD527508ADFC02"
+			x: 8.00d
+			y: 2.50d
+			icon: { count: 1, id: "minecraft:bell" }
+			dependencies: ["05BD4B3A601C0268"]
+			tasks: [
+				{ id: "0DE371C1E3ADF6EB", type: "checkmark" }
+			]
+			rewards: [
+				{ id: "08379340C40C65CD", type: "item", item: { count: 1, id: "hollin_asedio:remache_de_hierro" }, count: 64 }
+			]
+		}
+		{
+			id: "0B2900C97374CF57"
+			x: 10.00d
+			y: 1.00d
+			icon: { count: 1, id: "minecraft:blue_ice" }
+			dependencies: ["05BD4B3A601C0268"]
+			tasks: [
+				{ id: "01A50CA74D99B2F6", type: "kill", entity: "friendsandfoes:iceologer", value: 1L }
+			]
+			rewards: [
+				{ id: "056144676A29E0DD", type: "item", item: { count: 1, id: "minecraft:coal_block" }, count: 4 }
+				{ id: "0DEFCBC509E9C3F0", type: "xp_levels", xp_levels: 3 }
+			]
+		}
+		{
+			id: "053F1DBD3C4878C2"
+			x: 10.00d
+			y: 2.00d
+			icon: { count: 1, id: "minecraft:netherite_axe" }
+			dependencies: ["0B2900C97374CF57"]
+			tasks: [
+				{ id: "0F6755E31E64B374", type: "checkmark" }
+			]
+			rewards: [
+				{ id: "02057C41C4F7C479", type: "item", item: { count: 1, id: "hollin:ascua_viva" }, count: 8 }
+				{ id: "024BAC3A0F93C5E1", type: "xp_levels", xp_levels: 8 }
+			]
+		}
+	]
+}

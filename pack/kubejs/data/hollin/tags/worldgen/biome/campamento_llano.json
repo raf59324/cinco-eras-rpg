@@ -1,0 +1,28 @@
+{
+ "values": [
+  {
+   "id": "#minecraft:has_structure/village_plains",
+   "required": false
+  },
+  {
+   "id": "#minecraft:has_structure/village_savanna",
+   "required": false
+  },
+  {
+   "id": "#minecraft:has_structure/village_taiga",
+   "required": false
+  },
+  {
+   "id": "#minecraft:is_forest",
+   "required": false
+  },
+  {
+   "id": "#minecraft:is_savanna",
+   "required": false
+  },
+  {
+   "id": "#c:is_plains",
+   "required": false
+  }
+ ]
+}

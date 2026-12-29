@@ -1,0 +1,224 @@
+{
+	id: "02EBDE53288D34F2"
+	filename: "hollin_jefes"
+	group: ""
+	order_index: 15
+	icon: { count: 1, id: "twilightforest:naga_trophy" }
+	default_quest_shape: "rsquare"
+	default_hide_dependency_lines: false
+	quest_links: [ ]
+	images: [ ]
+	quests: [
+		{
+			id: "0F9BE90B5BA2D010"
+			x: 0.00d
+			y: 0.00d
+			icon: { count: 1, id: "minecraft:ladder" }
+			tasks: [
+				{ id: "037FBE69E0A08FB6", type: "checkmark" }
+			]
+			rewards: [
+				{ id: "0E49DE3FD6ED1DC3", type: "item", item: { count: 1, id: "minecraft:golden_apple" }, count: 2 }
+			]
+		}
+		{
+			id: "0A37C154B808BF85"
+			x: 2.00d
+			y: -1.50d
+			icon: { count: 1, id: "mowziesmobs:wrought_helmet" }
+			tasks: [
+				{ id: "0845D6ECA95DF1E3", type: "kill", entity: "mowziesmobs:ferrous_wroughtnaut", value: 1L }
+			]
+			rewards: [
+				{ id: "0245396ED6AB43F5", type: "item", item: { count: 1, id: "minecraft:iron_ingot" }, count: 16 }
+				{ id: "0B4D1902E3B7E6F7", type: "xp_levels", xp_levels: 2 }
+			]
+		}
+		{
+			id: "0B8FDB3B53D40785"
+			x: 2.00d
+			y: 1.50d
+			icon: { count: 1, id: "twilightforest:naga_trophy" }
+			tasks: [
+				{ id: "0F91E7179046B8CD", type: "kill", entity: "twilightforest:naga", value: 1L }
+			]
+			rewards: [
+				{ id: "0953884F0D5356AE", type: "item", item: { count: 1, id: "minecraft:golden_carrot" }, count: 16 }
+				{ id: "06536F6935C99605", type: "xp_levels", xp_levels: 3 }
+			]
+		}
+		{
+			id: "00EDAA31CB5A1124"
+			x: 4.00d
+			y: -3.00d
+			icon: { count: 1, id: "twilightforest:lich_trophy" }
+			tasks: [
+				{ id: "06154AB1B7F9BC9A", type: "kill", entity: "twilightforest:lich", value: 1L }
+			]
+			rewards: [
+				{ id: "08574B9551F1B74C", type: "item", item: { count: 1, id: "minecraft:book" }, count: 8 }
+				{ id: "015D31AC1F46A62C", type: "xp_levels", xp_levels: 3 }
+			]
+		}
+		{
+			id: "07995104F54D7379"
+			x: 4.00d
+			y: -1.00d
+			icon: { count: 1, id: "mowziesmobs:sol_visage" }
+			tasks: [
+				{ id: "046175009D81DE12", type: "kill", entity: "mowziesmobs:umvuthi", value: 1L }
+			]
+			rewards: [
+				{ id: "0B2796E2BE530DC1", type: "item", item: { count: 1, id: "minecraft:gold_ingot" }, count: 8 }
+				{ id: "092F004627DCA410", type: "xp_levels", xp_levels: 3 }
+			]
+		}
+		{
+			id: "0D6945D33F2DCF5E"
+			x: 4.00d
+			y: 1.00d
+			icon: { count: 1, id: "mowziesmobs:sculptor_staff" }
+			tasks: [
+				{ id: "0E194D4201A08E52", type: "item", item: { count: 1, id: "mrpg_lib:ascetic_upgrade_crystal" } }
+			]
+			rewards: [
+				{ id: "077570215B975B59", type: "item", item: { count: 1, id: "minecraft:clay_ball" }, count: 32 }
+				{ id: "0FF51C8D3FC9218A", type: "xp_levels", xp_levels: 3 }
+			]
+		}
+		{
+			id: "0329F4EF11DF4BC5"
+			x: 4.00d
+			y: 3.00d
+			icon: { count: 1, id: "mowziesmobs:ice_crystal" }
+			tasks: [
+				{ id: "02B370826EBDBE4B", type: "kill", entity: "mowziesmobs:frostmaw", value: 1L }
+			]
+			rewards: [
+				{ id: "003BB6E87E1617B0", type: "item", item: { count: 1, id: "minecraft:cooked_beef" }, count: 16 }
+				{ id: "09091B8021F680FC", type: "xp_levels", xp_levels: 4 }
+			]
+		}
+		{
+			id: "08330EBBD7C7EDA3"
+			x: 6.00d
+			y: -2.00d
+			icon: { count: 1, id: "illagerinvasion:primal_essence" }
+			tasks: [
+				{ id: "0F3D43ACFB03DD22", type: "kill", entity: "illagerinvasion:invoker", value: 1L }
+			]
+			rewards: [
+				{ id: "0365629F3AA1B15C", type: "item", item: { count: 1, id: "minecraft:emerald" }, count: 16 }
+				{ id: "0119C65FFA945096", type: "xp_levels", xp_levels: 4 }
+			]
+		}
+		{
+			id: "0B8DFD220F7EC9F7"
+			x: 6.00d
+			y: 0.00d
+			icon: { count: 1, id: "twilightforest:hydra_trophy" }
+			tasks: [
+				{ id: "02EB8C95C510EF0C", type: "kill", entity: "twilightforest:hydra", value: 1L }
+			]
+			rewards: [
+				{ id: "02E3E0FA037B9605", type: "item", item: { count: 1, id: "minecraft:golden_apple" }, count: 4 }
+				{ id: "0E399F0B70C82DF8", type: "xp_levels", xp_levels: 5 }
+			]
+		}
+		{
+			id: "0081E9288A9A3A3C"
+			x: 6.00d
+			y: 2.00d
+			icon: { count: 1, id: "cataclysm:monstrous_horn" }
+			tasks: [
+				{ id: "0AE9EBF8315D13D7", type: "kill", entity: "cataclysm:netherite_monstrosity", value: 1L }
+			]
+			rewards: [
+				{ id: "006F324B0DFC499A", type: "item", item: { count: 1, id: "minecraft:blaze_rod" }, count: 16 }
+				{ id: "098179D619777C8F", type: "xp_levels", xp_levels: 5 }
+			]
+		}
+		{
+			id: "01FF55EAE828E59C"
+			x: 8.00d
+			y: -2.00d
+			icon: { count: 1, id: "twilightforest:snow_queen_trophy" }
+			tasks: [
+				{ id: "0D61349AAD12A070", type: "kill", entity: "twilightforest:snow_queen", value: 1L }
+			]
+			rewards: [
+				{ id: "0BD1958B4B7F2AB5", type: "item", item: { count: 1, id: "minecraft:spectral_arrow" }, count: 32 }
+				{ id: "01F39EE182909954", type: "xp_levels", xp_levels: 5 }
+			]
+		}
+		{
+			id: "0ED5529031D537D1"
+			x: 8.00d
+			y: 0.00d
+			icon: { count: 1, id: "cataclysm:mech_eye" }
+			tasks: [
+				{ id: "0B8F9B99524353A6", type: "kill", entity: "cataclysm:the_harbinger", value: 1L }
+				{ id: "05EB0461E6EB923E", type: "kill", entity: "cataclysm:ancient_remnant", value: 1L }
+			]
+			rewards: [
+				{ id: "0645C53E5625870F", type: "item", item: { count: 1, id: "minecraft:netherite_scrap" }, count: 2 }
+				{ id: "0189AA7CAF4D5084", type: "xp_levels", xp_levels: 6 }
+			]
+		}
+		{
+			id: "03C1D6229522C4E8"
+			x: 8.00d
+			y: 2.00d
+			icon: { count: 1, id: "cataclysm:essence_of_the_storm" }
+			tasks: [
+				{ id: "049B60B08C2EF7A2", type: "kill", entity: "cataclysm:scylla", value: 1L }
+			]
+			rewards: [
+				{ id: "0F23A21EC2FEE57E", type: "item", item: { count: 1, id: "minecraft:trident" } }
+				{ id: "03DF85E6DD2A5ABD", type: "xp_levels", xp_levels: 6 }
+			]
+		}
+		{
+			id: "060B4E6B24DD732D"
+			x: 10.00d
+			y: -2.00d
+			icon: { count: 1, id: "endrem:nether_eye" }
+			tasks: [
+				{ id: "0167BE59FAACCDED", type: "kill", entity: "cataclysm:ignis", value: 1L }
+				{ id: "01B36F7D7B473C88", type: "kill", entity: "cataclysm:maledictus", value: 1L }
+				{ id: "0B35081EAD042EBF", type: "kill", entity: "cataclysm:the_leviathan", value: 1L }
+			]
+			rewards: [
+				{ id: "0D87CA89390D17F4", type: "item", item: { count: 1, id: "minecraft:enchanted_golden_apple" } }
+				{ id: "06FB0AB0B738FBF3", type: "xp_levels", xp_levels: 8 }
+			]
+		}
+		{
+			id: "0495E36022C991DE"
+			x: 10.00d
+			y: 0.00d
+			icon: { count: 1, id: "graveyard:white_bone_staff" }
+			tasks: [
+				{ id: "0943E8A59FD74674", type: "kill", entity: "graveyard:lich", value: 1L }
+			]
+			rewards: [
+				{ id: "06897A303FA84036", type: "item", item: { count: 1, id: "minecraft:enchanted_golden_apple" } }
+				{ id: "0D678C2004AD64D6", type: "xp_levels", xp_levels: 8 }
+			]
+		}
+		{
+			id: "0493B119518D2136"
+			x: 10.00d
+			y: 2.00d
+			icon: { count: 1, id: "hollin_asedio:nucleo_del_regente" }
+			tasks: [
+				{ id: "0C796665B04E14AA", type: "kill", entity: "hollin_asedio:regente", value: 1L }
+			]
+			rewards: [
+				{ id: "0C69D7604C8D690B", type: "xp_levels", xp_levels: 10 }
+			]
+			shape: "hexagon"
+			size: 1.5d
+		}
+	]
+}

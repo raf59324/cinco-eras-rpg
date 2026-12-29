@@ -1,0 +1,11 @@
+{
+ "advancements.mutantmonsters.burn_zombie_burn.description": "Usa un mechero para quemar a un zombi mutante cuando esté en el suelo",
+ "advancements.mutantmonsters.burn_zombie_burn.title": "Arde, zombi, arde",
+ "advancements.mutantmonsters.root.description": "Criaturas y bestias mutantes a las que enfrentarte. ¿Triunfarás o caerás?",
+ "effect.mutantmonsters.chemical_x": "Sustancia X",
+ "entity.mutantmonsters.endersoul_clone": "Clon de alma del End",
+ "item.minecraft.lingering_potion.effect.chemical_x": "Poción persistente de sustancia X",
+ "item.minecraft.potion.effect.chemical_x": "Poción de sustancia X",
+ "item.minecraft.splash_potion.effect.chemical_x": "Poción arrojadiza de sustancia X",
+ "item.minecraft.tipped_arrow.effect.chemical_x": "Flecha de sustancia X"
+}

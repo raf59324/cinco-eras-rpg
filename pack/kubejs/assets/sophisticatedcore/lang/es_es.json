@@ -1,0 +1,17 @@
+{
+ "gui.sophisticatedcore.status.ender_linker.already_linked": "Este almacén ya está enlazado",
+ "gui.sophisticatedcore.status.ender_linker.endpoint_has_contents": "El almacén tiene cosas dentro",
+ "gui.sophisticatedcore.status.ender_linker.incompatible_endpoint": "Este almacén no vale para este grupo",
+ "gui.sophisticatedcore.status.ender_linker.unsupported_endpoint": "Este almacén no se puede enlazar",
+ "item.sophisticatedcore.ender_linker": "Enlazador del End",
+ "item.sophisticatedcore.ender_linker.tooltip.blank": "Clic derecho en un almacén compatible, o fabrícalo con uno",
+ "item.sophisticatedcore.ender_linker.tooltip.bound": "Clic derecho o fabrícalo con un almacén sin enlazar para añadirlo",
+ "item.sophisticatedcore.ender_linker.tooltip.linker_pending": "Se enlaza al fabricarlo",
+ "item.sophisticatedcore.ender_linker.tooltip.linker_target": "Enlazado con: %s",
+ "item.sophisticatedcore.storage.tooltip.fluid_xp": "%s niveles de experiencia %s",
+ "item.sophisticatedcore.storage.tooltip.fluid_xp_with_capacity": "%s / %s niveles de experiencia %s",
+ "item.sophisticatedcore.storage.tooltip.linked_storage_endpoint": "Almacén del grupo: %s",
+ "item.sophisticatedcore.storage.tooltip.linked_storage_group": "Grupo enlazado: %s",
+ "tooltip.sophisticatedcore.linked_storage.primary": "Principal",
+ "tooltip.sophisticatedcore.linked_storage.secondary": "Enlazado"
+}

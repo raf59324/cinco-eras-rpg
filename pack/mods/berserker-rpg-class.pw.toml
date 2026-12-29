@@ -1,0 +1,14 @@
+# bloque: clases y magia
+name = "Berserker (RPG Series Plus)"
+filename = "berserker_rpg-neoforge-3.2.2+1.21.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/8hqOZzxM/versions/75jkTWpR/berserker_rpg-neoforge-3.2.2%2B1.21.1.jar"
+hash-format = "sha512"
+hash = "3aedf41da9d299f562e99afed7dfb6b235ef9b30d012e5d4a7778e6b1105380fe9a6f2a41672c3968bff24ea5457e6912cf002a1eeecd1215ddee33ce45ea64f"
+
+[update]
+[update.modrinth]
+mod-id = "8hqOZzxM"
+version = "75jkTWpR"

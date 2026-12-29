@@ -1,0 +1,188 @@
+{
+	id: "048F64790B89A11A"
+	filename: "hollin_piedra"
+	group: ""
+	order_index: 1
+	icon: { count: 1, id: "minecraft:stone_pickaxe" }
+	default_quest_shape: "rsquare"
+	default_hide_dependency_lines: false
+	quest_links: [ ]
+	images: [ ]
+	quests: [
+		{
+			id: "0179ACB82179865B"
+			x: 0.00d
+			y: 0.00d
+			icon: { count: 1, id: "minecraft:white_bed" }
+			tasks: [
+				{ id: "0025BF9D218A0D6E", type: "item", item: { count: 1, id: "minecraft:furnace" } }
+				{ id: "06B9005173EA9A6C", type: "item", item: { count: 1, id: "minecraft:crafting_table" } }
+			]
+			rewards: [
+				{ id: "098722904B18759E", type: "item", item: { count: 1, id: "minecraft:iron_ingot" }, count: 4 }
+				{ id: "00697A5891D37EB8", type: "xp_levels", xp_levels: 1 }
+			]
+		}
+		{
+			id: "0C53DF4E475E4E7B"
+			x: 2.00d
+			y: -2.00d
+			icon: { count: 1, id: "farmersdelight:cooking_pot" }
+			dependencies: ["0179ACB82179865B"]
+			tasks: [
+				{ id: "09EF81DB269A04F9", type: "item", item: { count: 1, id: "farmersdelight:cooking_pot" } }
+				{ id: "04CD6A04449BF9A0", type: "item", item: { count: 1, id: "farmersdelight:skillet" } }
+			]
+			rewards: [
+				{ id: "027DA17CEAE9E130", type: "item", item: { count: 1, id: "farmersdelight:onion" }, count: 8 }
+				{ id: "043FF5E476F0DD5D", type: "item", item: { count: 1, id: "farmersdelight:tomato_seeds" }, count: 8 }
+				{ id: "0EB98FF7A8137B7B", type: "item", item: { count: 1, id: "farmersdelight:rice" }, count: 8 }
+			]
+		}
+		{
+			id: "0B3590EBE8332DCB"
+			x: 2.00d
+			y: -3.50d
+			icon: { count: 1, id: "minecraft:leather_chestplate" }
+			dependencies: ["0C53DF4E475E4E7B"]
+			tasks: [
+				{ id: "04AFBF2AC484CC18", type: "checkmark" }
+			]
+			rewards: [
+				{ id: "0EAFEC0CC247C3B3", type: "item", item: { count: 1, id: "minecraft:leather" }, count: 8 }
+				{ id: "0D7FE631E83FA2C1", type: "item", item: { count: 1, id: "cold_sweat:waterskin" }, count: 2 }
+			]
+		}
+		{
+			id: "00D1E82EAE05F74C"
+			x: 2.00d
+			y: 0.00d
+			icon: { count: 1, id: "create:andesite_alloy" }
+			dependencies: ["0179ACB82179865B"]
+			tasks: [
+				{ id: "064BE4276C530AB5", type: "item", item: { count: 1, id: "create:andesite_alloy" }, count: 16L }
+			]
+			rewards: [
+				{ id: "0E815BBC03FEBF9E", type: "item", item: { count: 1, id: "create:shaft" }, count: 8 }
+				{ id: "01618E3913F0EAD4", type: "item", item: { count: 1, id: "create:cogwheel" }, count: 8 }
+			]
+		}
+		{
+			id: "0B5B0B7269D55861"
+			x: 4.00d
+			y: 0.00d
+			icon: { count: 1, id: "create:water_wheel" }
+			dependencies: ["00D1E82EAE05F74C"]
+			tasks: [
+				{ id: "009B610F1699DE2D", type: "item", item: { count: 1, id: "create:water_wheel" } }
+			]
+			rewards: [
+				{ id: "02C7CB283A192C52", type: "item", item: { count: 1, id: "create:andesite_alloy" }, count: 8 }
+				{ id: "07351962591318F7", type: "xp_levels", xp_levels: 2 }
+			]
+		}
+		{
+			id: "0F67912A267C6EF8"
+			x: 6.00d
+			y: -1.00d
+			icon: { count: 1, id: "create:mechanical_press" }
+			dependencies: ["0B5B0B7269D55861"]
+			tasks: [
+				{ id: "0E0F34CE176297F0", type: "item", item: { count: 1, id: "create:mechanical_press" } }
+				{ id: "018DF6C748B027E9", type: "item", item: { count: 1, id: "create:mechanical_mixer" } }
+				{ id: "0BB9BAE7B002698F", type: "item", item: { count: 1, id: "create:basin" } }
+			]
+			rewards: [
+				{ id: "0339E6ECA7AB5488", type: "item", item: { count: 1, id: "create:belt_connector" }, count: 4 }
+				{ id: "00A30E794FDC22B4", type: "item", item: { count: 1, id: "create:depot" }, count: 2 }
+			]
+		}
+		{
+			id: "0BF74D4C0202B11C"
+			x: 6.00d
+			y: 1.00d
+			icon: { count: 1, id: "create:millstone" }
+			dependencies: ["0B5B0B7269D55861"]
+			tasks: [
+				{ id: "0C59263618C9878D", type: "item", item: { count: 1, id: "create:millstone" } }
+			]
+			rewards: [
+				{ id: "030F54EDE05A1578", type: "item", item: { count: 1, id: "minecraft:wheat" }, count: 16 }
+			]
+		}
+		{
+			id: "0227E10CC14B9ADC"
+			x: 2.00d
+			y: 2.00d
+			icon: { count: 1, id: "minecraft:copper_ingot" }
+			dependencies: ["0179ACB82179865B"]
+			tasks: [
+				{ id: "03EB6C6F718D587E", type: "item", item: { count: 1, id: "minecraft:copper_ingot" }, count: 32L }
+				{ id: "0E2B6408B6BE6320", type: "item", item: { count: 1, id: "create:zinc_ingot" }, count: 16L }
+			]
+			rewards: [
+				{ id: "03A531C0F7323030", type: "item", item: { count: 1, id: "minecraft:copper_ingot" }, count: 16 }
+			]
+		}
+		{
+			id: "0CA916BDC3D15B05"
+			x: 4.00d
+			y: 2.50d
+			icon: { count: 1, id: "mebahelcreaturesdwarven:dwemer_metal_scrap" }
+			dependencies: ["0227E10CC14B9ADC"]
+			tasks: [
+				{ id: "0BD5EF69A544D8DA", type: "item", item: { count: 1, id: "mebahelcreaturesdwarven:dwemer_metal_scrap" }, count: 4L }
+			]
+			rewards: [
+				{ id: "002BCA513702ABA4", type: "item", item: { count: 1, id: "minecraft:arrow" }, count: 32 }
+				{ id: "0CDD7AA45AAD89AC", type: "xp_levels", xp_levels: 2 }
+			]
+		}
+		{
+			id: "036D8CD33DEF47BE"
+			x: 4.00d
+			y: -2.50d
+			icon: { count: 1, id: "runes:crafting_altar" }
+			dependencies: ["0C53DF4E475E4E7B"]
+			tasks: [
+				{ id: "03053CC09E7FB98B", type: "item", item: { count: 1, id: "runes:crafting_altar" } }
+			]
+			rewards: [
+				{ id: "035923F32FA68875", type: "item", item: { count: 1, id: "runes:arcane_stone" }, count: 16 }
+				{ id: "0FE164B043C9709E", type: "item", item: { count: 1, id: "runes:fire_stone" }, count: 16 }
+				{ id: "098DACC9ADD2D200", type: "item", item: { count: 1, id: "runes:healing_stone" }, count: 16 }
+			]
+		}
+		{
+			id: "029BA6C01B4A1DD8"
+			x: 6.00d
+			y: -2.50d
+			icon: { count: 1, id: "hollin:cimiento" }
+			dependencies: ["0F67912A267C6EF8"]
+			tasks: [
+				{ id: "0CB720E6D57BFE2E", type: "item", item: { count: 1, id: "hollin:cimiento" }, count: 4L }
+				{ id: "010724A5E8199C79", type: "item", item: { count: 1, id: "hollin:fogon" }, count: 4L }
+			]
+			rewards: [
+				{ id: "00575FA3124384F8", type: "item", item: { count: 1, id: "minecraft:stone_bricks" }, count: 32 }
+				{ id: "0AA7208349C9320B", type: "xp_levels", xp_levels: 2 }
+			]
+		}
+		{
+			id: "0F175C14C69D0515"
+			x: 8.00d
+			y: 0.00d
+			icon: { count: 1, id: "create:steam_engine" }
+			dependencies: ["0F67912A267C6EF8", "0BF74D4C0202B11C", "0CA916BDC3D15B05", "036D8CD33DEF47BE", "029BA6C01B4A1DD8"]
+			tasks: [
+				{ id: "070F17232ACDEC3A", type: "advancement", advancement: "hollin:era/vapor", criterion: "" }
+			]
+			rewards: [
+				{ id: "028F013772C88AE1", type: "item", item: { count: 1, id: "create:brass_ingot" }, count: 16 }
+				{ id: "0D85805FD4F54D25", type: "xp_levels", xp_levels: 5 }
+			]
+			shape: "hexagon"
+			size: 1.5d
+		}
+	]
+}

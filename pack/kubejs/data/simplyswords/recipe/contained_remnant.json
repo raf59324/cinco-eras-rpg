@@ -1,0 +1,26 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "pattern": [
+  "#O#",
+  "OTO",
+  "#S#"
+ ],
+ "result": {
+  "id": "simplyswords:contained_remnant",
+  "count": 1
+ },
+ "key": {
+  "#": {
+   "item": "minecraft:iron_ingot"
+  },
+  "O": {
+   "item": "simplyswords:empowered_remnant"
+  },
+  "S": {
+   "item": "minecraft:glass"
+  },
+  "T": {
+   "tag": "hollin:trofeo_mayor"
+  }
+ }
+}

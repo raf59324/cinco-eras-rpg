@@ -1,0 +1,107 @@
+{
+	id: "0E6D257C1F0B1E6E"
+	filename: "hollin_facciones"
+	group: ""
+	order_index: 12
+	icon: { count: 1, id: "minecraft:white_banner" }
+	default_quest_shape: "rsquare"
+	default_hide_dependency_lines: false
+	quest_links: [ ]
+	images: [ ]
+	quests: [
+		{
+			id: "07410964EB90BAE3"
+			x: 0.00d
+			y: 0.00d
+			icon: { count: 1, id: "hollin_gente:lumbre" }
+			tasks: [
+				{ id: "000F917BECC3B786", type: "checkmark" }
+			]
+			rewards: [
+				{ id: "0B9B374DCDC229FA", type: "item", item: { count: 1, id: "minecraft:white_banner" }, count: 4 }
+				{ id: "03AF01167B78E403", type: "xp_levels", xp_levels: 2 }
+			]
+		}
+		{
+			id: "0B3DA9DAAF86BFA8"
+			x: 0.00d
+			y: 2.00d
+			icon: { count: 1, id: "minecraft:bell" }
+			tasks: [
+				{ id: "0D137F8408619DEC", type: "checkmark" }
+			]
+			rewards: [
+				{ id: "021B03512764451B", type: "item", item: { count: 1, id: "minecraft:emerald" }, count: 8 }
+			]
+		}
+		{
+			id: "0E11D92B97A1CB6F"
+			x: 1.75d
+			y: 2.00d
+			icon: { count: 1, id: "minecraft:writable_book" }
+			dependencies: ["0B3DA9DAAF86BFA8"]
+			tasks: [
+				{ id: "0FCF6FD7E577F4ED", type: "checkmark" }
+			]
+			rewards: [
+				{ id: "019F38A351D4259F", type: "item", item: { count: 1, id: "minecraft:emerald" }, count: 8 }
+				{ id: "080F55B51348C61D", type: "xp_levels", xp_levels: 3 }
+			]
+		}
+		{
+			id: "0DFB1E9D8A65033F"
+			x: 3.50d
+			y: 2.00d
+			icon: { count: 1, id: "minecraft:shield" }
+			dependencies: ["0E11D92B97A1CB6F"]
+			tasks: [
+				{ id: "02CB42C757F984DC", type: "checkmark" }
+			]
+			rewards: [
+				{ id: "0BC5061ADF4145A0", type: "item", item: { count: 1, id: "minecraft:arrow" }, count: 32 }
+				{ id: "07250FE88D02944D", type: "item", item: { count: 1, id: "minecraft:golden_carrot" }, count: 8 }
+			]
+		}
+		{
+			id: "07AD3AB0BB97D7EB"
+			x: 5.25d
+			y: 2.00d
+			icon: { count: 1, id: "minecraft:gold_ingot" }
+			dependencies: ["0DFB1E9D8A65033F"]
+			tasks: [
+				{ id: "0A8905FA876345A4", type: "checkmark" }
+			]
+			rewards: [
+				{ id: "09CF9FABCB555EEB", type: "item", item: { count: 1, id: "minecraft:emerald" }, count: 16 }
+				{ id: "090941AB41BA1E0E", type: "xp_levels", xp_levels: 5 }
+			]
+		}
+		{
+			id: "03CB050004BD0369"
+			x: 7.00d
+			y: 2.00d
+			icon: { count: 1, id: "minecraft:filled_map" }
+			dependencies: ["07AD3AB0BB97D7EB"]
+			tasks: [
+				{ id: "0203E6F0A8D3315C", type: "checkmark" }
+			]
+			rewards: [
+				{ id: "0D6112B7D323DBE6", type: "item", item: { count: 1, id: "minecraft:diamond" }, count: 2 }
+				{ id: "0E915D88808DFFD2", type: "xp_levels", xp_levels: 8 }
+			]
+		}
+		{
+			id: "0A47DB57626EDB16"
+			x: 1.75d
+			y: 0.00d
+			icon: { count: 1, id: "minecraft:iron_sword" }
+			dependencies: ["07410964EB90BAE3"]
+			tasks: [
+				{ id: "0E850B66050204F8", type: "checkmark" }
+			]
+			rewards: [
+				{ id: "025DDC1A9481D679", type: "xp_levels", xp_levels: 2 }
+			]
+		}
+	]
+}

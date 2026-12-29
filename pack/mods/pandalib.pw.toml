@@ -1,0 +1,13 @@
+name = "PandaLib"
+filename = "pandalib-neoforge-1.0.3+1.21.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/mEEGbEIu/versions/18z9Y1wV/pandalib-neoforge-1.0.3%2B1.21.1.jar"
+hash-format = "sha512"
+hash = "3c8403016fdbe7cec7890f734fdadad059ad7b4a114ba79a6d276ddbc708438c66c5d6a36b0c696eb328df512b65b761f8334266ba9b5e603f8fc1248a29ba2b"
+
+[update]
+[update.modrinth]
+mod-id = "mEEGbEIu"
+version = "18z9Y1wV"

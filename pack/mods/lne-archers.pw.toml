@@ -1,0 +1,14 @@
+# bloque: clases y magia
+name = "LNE Archers Add-On"
+filename = "lne_archers-neoforge-1.3.1+1.21.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/Zl6rTul9/versions/wgaXkPas/lne_archers-neoforge-1.3.1%2B1.21.1.jar"
+hash-format = "sha512"
+hash = "2e73bc20ce57ae17b12eafddd415ba5d53801ea87563d608b331228350eced491e608d1fe7b529817ecc0ad030bbb92c9c0cc1153218d18903b2da9a3bac6bd4"
+
+[update]
+[update.modrinth]
+mod-id = "Zl6rTul9"
+version = "wgaXkPas"

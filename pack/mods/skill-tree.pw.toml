@@ -1,0 +1,14 @@
+# bloque: clases y magia
+name = "Skill Tree (RPG Series)"
+filename = "skill_tree-neoforge-1.7.0+1.21.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/PjDhruSC/versions/VEDm1s5j/skill_tree-neoforge-1.7.0%2B1.21.1.jar"
+hash-format = "sha512"
+hash = "72a899ce2b7d24f85ba0b82613d2996b62dc56a1f9a38f6a90af3e35639bf2b2022aeded5e76b31e06615c1fc96dd5acbee9caac09a82be617b4d997393b7a85"
+
+[update]
+[update.modrinth]
+mod-id = "PjDhruSC"
+version = "VEDm1s5j"
