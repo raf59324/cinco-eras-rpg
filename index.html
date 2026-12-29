@@ -1,0 +1,130 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cinco Eras RPG: cómo entrar a jugar</title>
+<meta name="description" content="Guía para instalar Cinco Eras RPG y entrar en el servidor, paso a paso.">
+<meta name="robots" content="noindex">
+<meta property="og:title" content="Cinco Eras RPG: cómo entrar a jugar">
+<meta property="og:description" content="Un ZIP, un doble clic y dentro.">
+<meta property="og:image" content="https://raf59324.github.io/cinco-eras-rpg/img/portada.jpg">
+<link rel="icon" href="img/icono.png">
+<style>
+:root{--fondo:#f4f1ec;--papel:#fffdf9;--tinta:#2a2521;--suave:#6a6057;--linea:#ddd5c9;--cobre:#a4552a;--sel:#f3e4d8;color-scheme:light dark}
+@media (prefers-color-scheme:dark){:root{--fondo:#191614;--papel:#231f1c;--tinta:#ece4da;--suave:#b3a89b;--linea:#3b352f;--cobre:#e08a54;--sel:#3a2a20}}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:1rem}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{margin:0;background:var(--fondo);color:var(--tinta);font:1.0625rem/1.6 system-ui,"Segoe UI",Roboto,sans-serif}
+main{max-width:44rem;margin:0 auto;padding:0 1.25rem 4rem}
+header{position:relative;min-height:min(56vh,27rem);display:flex;align-items:flex-end;background:#2a1a12 url(img/portada.jpg) center 60%/cover}
+header::before{content:"";position:absolute;inset:0;background:linear-gradient(to top,rgba(20,13,9,.88),rgba(20,13,9,.25) 65%,rgba(20,13,9,0))}
+header div{position:relative;max-width:44rem;width:100%;margin:0 auto;padding:2rem 1.25rem;color:#fff6ec}
+h1{margin:0;font-size:clamp(2.1rem,7vw,3.4rem);line-height:1.05;letter-spacing:-.02em;text-wrap:balance}
+header p{margin:.6rem 0 0;font-size:1.15rem;text-wrap:balance;color:#f3e3d3}
+h2{margin:3rem 0 1rem;font-size:1.5rem;line-height:1.2;letter-spacing:-.01em}
+h3{margin:0 0 .35rem;font-size:1.15rem;line-height:1.3}
+p{margin:.5rem 0}
+a{color:var(--cobre)}
+.antes{margin:0;padding:0;list-style:none;border-top:1px solid var(--linea)}
+.antes li{padding:.7rem 0;border-bottom:1px solid var(--linea)}
+.antes b{display:block}
+.antes span{color:var(--suave)}
+.pasos{margin:0;padding:0;list-style:none;counter-reset:n}
+.pasos>li{counter-increment:n;position:relative;padding:0 0 2rem 3.6rem}
+.pasos>li::before{content:counter(n);position:absolute;left:0;top:-.15rem;width:2.4rem;height:2.4rem;display:grid;place-items:center;background:var(--cobre);color:var(--papel);font-weight:700;font-size:1.15rem}
+.pasos>li:not(:last-child)::after{content:"";position:absolute;left:1.15rem;top:2.6rem;bottom:.5rem;width:2px;background:var(--linea)}
+.nota{margin:.8rem 0 0;padding:.7rem .9rem;background:var(--sel)}
+.perfil{display:flex;align-items:center;gap:.8rem;width:fit-content;max-width:100%;margin:.9rem 0 0;padding:.6rem 1.1rem .6rem .6rem;background:var(--papel);border:1px solid var(--linea)}
+.perfil img{width:3rem;height:3rem;image-rendering:pixelated}
+.perfil b,.perfil span{display:block;line-height:1.3}
+.perfil span{color:var(--suave);font-size:.92rem}
+figure{margin:1rem 0 0}
+figure img{display:block;width:100%;height:auto}
+figcaption{margin-top:.4rem;color:var(--suave);font-size:.95rem}
+.teclas{display:grid;grid-template-columns:repeat(auto-fit,minmax(15rem,1fr));gap:0 2rem;margin:0 0 1.4rem}
+.teclas div{display:flex;gap:.9rem;align-items:baseline;padding:.5rem 0;border-bottom:1px solid var(--linea)}
+.teclas dt{flex:0 0 3.2rem}
+.teclas dd{margin:0}
+kbd{display:inline-block;min-width:2rem;padding:.05rem .45rem;text-align:center;font:600 .95rem/1.5 ui-monospace,Consolas,monospace;background:var(--papel);border:1px solid var(--linea);border-bottom-width:3px}
+details{border-bottom:1px solid var(--linea)}
+details:first-of-type{border-top:1px solid var(--linea)}
+summary{padding:.8rem 0;cursor:pointer;font-weight:600}
+summary:focus-visible,a:focus-visible{outline:2px solid var(--cobre);outline-offset:3px}
+details p{margin:0 0 1rem}
+code{font:.92em ui-monospace,Consolas,monospace;overflow-wrap:anywhere}
+footer{margin-top:3rem;color:var(--suave);font-size:.95rem}
+</style>
+</head>
+<body>
+<header><div>
+<h1>Cinco Eras RPG</h1>
+<p>Cómo instalarlo y entrar en el servidor. Un ZIP, un doble clic y dentro.</p>
+</div></header>
+<main>
+
+<h2>Antes de empezar</h2>
+<ul class="antes">
+<li><b>Minecraft: Java Edition, comprado</b><span>Abre el launcher oficial al menos una vez con tu cuenta.</span></li>
+<li><b>Windows y 16 GB de RAM</b><span>Con 32 GB va holgado. Deja unos 5 GB libres en el disco.</span></li>
+<li><b>Estar en nuestro Discord</b><span>En <b style="display:inline">#general</b> hay un mensaje fijado con el ZIP y la dirección del servidor. Para verlo, pulsa la chincheta de arriba.</span></li>
+</ul>
+
+<h2>Instalar y entrar</h2>
+<ol class="pasos">
+<li><h3>Descarga el ZIP</h3>
+<p>Está en el mensaje fijado de Discord y se llama <code>CincoErasRPG.zip</code>.</p></li>
+
+<li><h3>Extráelo en un sitio fijo</h3>
+<p>Clic derecho en el ZIP y <b>Extraer todo</b>. Elige una carpeta que no vayas a mover ni a borrar, por ejemplo <code>C:\Juegos</code>: el juego se queda ahí dentro.</p>
+<p class="nota">No abras el instalador desde dentro del ZIP. Primero hay que extraerlo.</p></li>
+
+<li><h3>Cierra el launcher y abre INSTALAR</h3>
+<p>Entra en la carpeta <code>CincoErasRPG</code> y haz doble clic en <b>INSTALAR</b>. Baja solo todo lo que falta: Java, NeoForge, los mods y los shaders.</p>
+<p>Si Windows avisa, pulsa <b>Más información</b> y luego <b>Ejecutar de todas formas</b>.</p>
+<p>Espera a que ponga <b>Listo</b>. El launcher se abre solo.</p></li>
+
+<li><h3>Elige el perfil Cinco Eras RPG</h3>
+<p>En el launcher, abajo a la izquierda, al lado del botón de jugar.</p>
+<div class="perfil"><img src="img/icono.png" alt="" width="48" height="48"><div><b>Cinco Eras RPG</b><span>neoforge-21.1.269</span></div></div>
+<p>La primera carga tarda un par de minutos.</p></li>
+
+<li><h3>Añade el servidor</h3>
+<p><b>Multijugador</b>, <b>Añadir servidor</b>, y en la dirección pega la del mensaje fijado de Discord. Guárdalo y entra.</p>
+<figure><img src="img/menu.jpg" width="1280" height="720" loading="lazy" alt="El menú del juego: un atardecer con fábricas y los botones Un jugador, Multijugador, Mods y Opciones"><figcaption>Si ves este menú, lo tienes bien instalado. Pone «Hollín» porque así se llamaba antes el modpack.</figcaption></figure></li>
+</ol>
+
+<h2>Ya estás dentro</h2>
+<p>Empieza por las misiones: pulsa <kbd>J</kbd> y te van llevando.</p>
+<dl class="teclas">
+<div><dt><kbd>J</kbd></dt><dd>Misiones</dd></div>
+<div><dt><kbd>M</kbd></dt><dd>Mapa</dd></div>
+<div><dt><kbd>K</kbd></dt><dd>Árbol de habilidades de tu clase</dd></div>
+<div><dt><kbd>G</kbd></dt><dd>Libro de clase, anillos y colgantes</dd></div>
+<div><dt><kbd>B</kbd></dt><dd>Mochila</dd></div>
+<div><dt><kbd>R</kbd></dt><dd>Rodar. Sobre un objeto, ver su receta</dd></div>
+<div><dt><kbd>N</kbd></dt><dd>Silenciar el micro del chat de voz</dd></div>
+<div><dt><kbd>F8</kbd></dt><dd>Quitar o poner los shaders</dd></div>
+</dl>
+<p><b>Morir cuesta.</b> Parte de lo que llevas encima se pierde para siempre y el resto espera en tu cuerpo. Guarda en casa lo que no necesites.</p>
+<p><b>La noche es dura.</b> Ten un techo, una cama y luz antes de que oscurezca.</p>
+
+<h2 id="actualizar">Actualizar</h2>
+<p>Cuando el servidor cambia de versión, el mensaje fijado de Discord trae un ZIP nuevo.</p>
+<p>Extráelo <b>encima de la misma carpeta</b>, acepta reemplazar los archivos y abre <b>INSTALAR</b> otra vez. Solo baja lo que ha cambiado y no toca tus ajustes.</p>
+
+<h2>Si algo va mal</h2>
+<details><summary>«Abre una vez el launcher oficial de Minecraft»</summary><p>El instalador no encuentra tu launcher. Abre el oficial, entra con tu cuenta, ciérralo y vuelve a abrir INSTALAR.</p></details>
+<details><summary>«La descarga de mods no ha terminado»</summary><p>Se ha cortado la conexión. Abre INSTALAR otra vez: sigue por donde iba.</p></details>
+<details><summary>No me sale el perfil Cinco Eras RPG</summary><p>El launcher estaba abierto mientras se instalaba. Ciérralo del todo y ábrelo de nuevo.</p></details>
+<details><summary>El menú es el normal de Minecraft, sin mods</summary><p>Has abierto otro perfil. Vuelve al launcher y elige <b>Cinco Eras RPG</b>, no «NeoForge».</p></details>
+<details><summary>Al entrar dice que faltan mods o que no coinciden</summary><p>Hay una versión nueva. Sigue los pasos de <a href="#actualizar">Actualizar</a>.</p></details>
+<details><summary>Va a tirones</summary><p>Quita los shaders con <kbd>F8</kbd>. Si sigue igual, baja la distancia de dibujado a 8 o 10 en Opciones, Gráficos. El horizonte se seguirá viendo.</p></details>
+<details><summary>Se cierra al cargar</summary><p>Ábrelo otra vez: a veces pasa la primera y a la siguiente ya entra. Si se repite, manda por Discord el archivo <code>latest.log</code>, que está en <code>CincoErasRPG\cliente\juego\logs</code>.</p></details>
+<details><summary>Tengo Mac o Linux</summary><p>El instalador es solo para Windows. Escríbenos por Discord y te ayudamos a montarlo con Prism Launcher.</p></details>
+
+<footer><p>¿Sigues sin poder entrar? Escribe en <b>#general</b> con una captura de lo que te sale.</p><p>Modpack de aficionados para Minecraft 1.21.1. No es un producto oficial de Minecraft ni está relacionado con Mojang o Microsoft.</p></footer>
+</main>
+</body>
+</html>
