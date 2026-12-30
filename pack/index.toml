@@ -294,7 +294,7 @@ hash = "6c69f8af4ca61183c148ba41448b9ee15a664bbca0174331bb361e8a9a7a2cd2"
 
 [[files]]
 file = "kubejs/assets/anarchy_rpg/lang/es_es.json"
-hash = "aa5b4330533cbd2278c0db72a48a61a57d5123c54420b1370291097066f62e7c"
+hash = "b49576a3700f334ab5b20ee712737201ea67df0c67e28ef7690c45177c8b1067"
 
 [[files]]
 file = "kubejs/assets/apothic_attributes/lang/es_es.json"
@@ -541,6 +541,30 @@ file = "kubejs/assets/handcrafted/lang/es_es.json"
 hash = "1fbf0d9817bb2e1e3e9075608216e3ea964c675965819001242827893424ac0c"
 
 [[files]]
+file = "kubejs/assets/hollin/textures/gui/titulo/1280.png"
+hash = "61ab30a4b2e7787507874011aaabd2639ece16c91600b38a560ab5508460d7a3"
+
+[[files]]
+file = "kubejs/assets/hollin/textures/gui/titulo/1280.png.mcmeta"
+hash = "744695a9bf2559346c3adc641195aa7472ffc02afe117f08cb67f36a7096bd85"
+
+[[files]]
+file = "kubejs/assets/hollin/textures/gui/titulo/2048.png"
+hash = "c8b9dd9f7468210dcb777275b8e362009cc2150ea17b5c1f30040e5a1a2a5893"
+
+[[files]]
+file = "kubejs/assets/hollin/textures/gui/titulo/2048.png.mcmeta"
+hash = "744695a9bf2559346c3adc641195aa7472ffc02afe117f08cb67f36a7096bd85"
+
+[[files]]
+file = "kubejs/assets/hollin/textures/gui/titulo/640.png"
+hash = "d2f4aca2aacb0737ceaf548488b1cf637e766446bfc6f2065735b87458c52d2e"
+
+[[files]]
+file = "kubejs/assets/hollin/textures/gui/titulo/640.png.mcmeta"
+hash = "744695a9bf2559346c3adc641195aa7472ffc02afe117f08cb67f36a7096bd85"
+
+[[files]]
 file = "kubejs/assets/illagerinvasion/lang/es_es.json"
 hash = "a54fb5011fca78c5a93b95af1c0b72c887ec0710ec9395887cfa585ed48252fa"
 
@@ -627,18 +651,6 @@ hash = "437d7af026d43eb830bfde7e44781e351d8449974802075f24f201e6df889309"
 [[files]]
 file = "kubejs/assets/minecraft/textures/gui/title/background/panorama_5.png"
 hash = "371e1cf2c2c289426b26ee3c80ab76d59ead4a78f494d02df16e2c72377d9f99"
-
-[[files]]
-file = "kubejs/assets/minecraft/textures/gui/title/edition.png"
-hash = "181aceaf1d720a4c6c611226018f930cc16a3247db8475caa3781700ec2cd937"
-
-[[files]]
-file = "kubejs/assets/minecraft/textures/gui/title/minceraft.png"
-hash = "c1db4d6b3188e6a54555971aa551a850fb1364b5140255770bfd76f7f703417f"
-
-[[files]]
-file = "kubejs/assets/minecraft/textures/gui/title/minecraft.png"
-hash = "c1db4d6b3188e6a54555971aa551a850fb1364b5140255770bfd76f7f703417f"
 
 [[files]]
 file = "kubejs/assets/modernfix/lang/es_es.json"
@@ -1726,7 +1738,7 @@ metafile = true
 
 [[files]]
 file = "mods/hollin-0.1.0.jar"
-hash = "e5ccfa64a06580c3815725319787ff55111c4a2f7880b4759e9b5b0dec8e412a"
+hash = "43a76ffe0e12cff04b505e41d7b17e2bb2b8037ee58c0baaeae70e0febccf5a2"
 
 [[files]]
 file = "mods/hollin_arcano-0.1.0.jar"
@@ -1734,7 +1746,7 @@ hash = "fd70759c6017f601c5be7cf6a2dba7552cac37774f9c859136c497ab61589f68"
 
 [[files]]
 file = "mods/hollin_asedio-0.1.0.jar"
-hash = "376b66855ba18622e7dd3cd4bff378211a5c22449b76203043c97dc75c8c0896"
+hash = "af531b5791b774767ffbc08fb5d39962b032eeb7994dd84a87973f43234dfd5f"
 
 [[files]]
 file = "mods/hollin_ciencia-0.1.0.jar"
@@ -1742,19 +1754,19 @@ hash = "6752b6cbbe48c4e6f56cb34fb19c98fd150c79c886f99b9e26ad48ed8b8c9dfd"
 
 [[files]]
 file = "mods/hollin_compania-0.1.0.jar"
-hash = "801092398dbf3b42633c0dd50df8b57cbf5005a74dff596b8760b05c72748b8b"
+hash = "8716c2ffabddd74dd180904bd2d17cdac15e8d7e183fe9a9e8485eefa0507845"
 
 [[files]]
 file = "mods/hollin_facciones-0.1.0.jar"
-hash = "e419a55a68b94001816f7865fcc67239f22588aef2f9039eeb01d63fc40cd292"
+hash = "cc27cfa02b40b5f014ff64c56cd1ccf645d20152483487f0d1765b2b9682c065"
 
 [[files]]
 file = "mods/hollin_gente-0.1.0.jar"
-hash = "2e0e4d2ba1f8f5659925dcf80a043fe795e8594191ca7b1fb6b6f05d23d8c0de"
+hash = "54b57ac4cb7c982afd04a27132a31f971605c31bbca3a670883e54d4b1e009ca"
 
 [[files]]
 file = "mods/hollin_lazos-0.1.0.jar"
-hash = "3deecb2845f95ce5b03a0a42127239515c86b79b973c27b2b64c72d5503e5ea9"
+hash = "1ab5970881512854880d6f5aedb89f16a63beb766eca4ac5275b63dc44068beb"
 
 [[files]]
 file = "mods/hollin_metales-0.1.0.jar"

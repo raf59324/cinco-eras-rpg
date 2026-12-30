@@ -127,8 +127,43 @@ footer{margin-top:3rem;color:var(--suave);font-size:.95rem}
 <details><summary>Lo instalé con el ZIP de Discord y no tengo acceso directo</summary><p>Solo esta vez: descarga el <a href="CincoErasRPG.zip" download>instalador nuevo</a>, extráelo <b>encima de la misma carpeta</b>, acepta reemplazar los archivos y abre <b>INSTALAR</b>. No vuelve a bajar los mods que ya tienes.</p></details>
 
 <h2 id="novedades">Novedades</h2>
-<p class="fecha">Versión del 29/12/2026 a las 23:46</p>
+<p class="fecha">Versión del 30/12/2026 a las 06:43</p>
 <div class="cambios">
+<h3>🚄 El servidor, con mucha gente</h3>
+<ul>
+<li><b>Seis jugadores explorando a la vez, cada uno por su lado: de 2 a 20 tics por segundo.</b> Antes el servidor se quedaba parado hasta 17 segundos; ahora el peor tirón es de un cuarto de segundo</li>
+<li><b>El terreno nuevo se genera aparte y nadie lo espera.</b> Si alguien vuela muy deprisa puede llegar al borde y tener que aguardar un momento, pero ya no para a los demás</li>
+<li><b>Llegar lejos ya no para a los demás:</b> un viaje largo costaba 14 segundos a todo el servidor; reaparecer, volar con élitros o galopar, algo menos</li>
+<li><b>Portales por primera vez:</b> el del Nether, de 2,6 segundos a 0,1; el del Bosque del Crepúsculo, de 10 a menos de uno; el del Otro Lado, sin tirón. El personaje espera dentro del portal hasta que el otro lado está hecho</li>
+<li><b>Se acabó el parón de cada cinco minutos</b>, el de cuando se guardaba la partida</li>
+<li>Con diez en la misma zona, igual de fluido. Cómo se ha medido y qué se ha tocado, en Rendimiento</li>
+</ul>
+<h3>🗺️ Buscar cosas ya no congela a nadie</h3>
+<ul>
+<li><b>Abrir un cofre con mapa del tesoro podía parar el servidor 53 segundos.</b> Ahora el mapa sale al momento, «la tinta se está secando», y la cruz aparece sola en cuanto se sabe el sitio. Igual con los mapas del cartógrafo</li>
+<li><b>Los ojos de Cataclysm y los del End:</b> de 2 a 14 segundos de parón en cada tirada. Ahora el ojo tarda un poco en salir, y nadie más lo nota</li>
+<li><b>Preguntar por un rumor a un aventurero, o pedirle que os lleve a algún sitio:</b> hasta 4,5 segundos. Ahora hace memoria y contesta cuando lo sabe</li>
+<li><b>El rumor de las ruinas en las aldeas y <code>/locate</code></b>, también aparte</li>
+</ul>
+<h3>🔌 Si se va la luz</h3>
+<ul>
+<li><b>Quien os acompaña ya no puede perderse:</b> si el servidor se cae de viaje, vuelve a vuestro lado con lo que llevaba</li>
+<li><b>Lo que lleváis encima se guarda cada 45 segundos</b>, no cada cinco minutos. Los vecinos, cada minuto</li>
+<li><b>Una ciudad a medio levantar se termina donde iba.</b> Antes podía salir otra encima de la primera</li>
+</ul>
+<h3>🩹 Arreglos</h3>
+<ul>
+<li><b>Vuestra gente ya no se cura entera</b> al cambiar de mundo o al alejaros y volver</li>
+<li><b>Las bandas de renegados</b> ya no se dan por vencidas cuando os alejáis de su campamento</li>
+<li><b>Las ciudades de las potencias se acaban siempre</b>, aunque os vayáis mientras se construyen</li>
+<li><b>Una plataforma o una nave junto a agua o lava, al borde de lo explorado,</b> paraba el servidor cuatro segundos, y en un caso lo cerraba</li>
+<li>Los estandartes de campaña ya no se ponen a medias en terreno sin generar</li>
+</ul>
+<h3>🎨 El menú</h3>
+<ul>
+<li><b>Cartel nuevo, con el faro en medio</b>, hecho en 3D y con mucho más detalle. Hay otros dos preparados: los tres. <b>Decid cuál os gusta más</b></li>
+</ul>
+<details><summary>Versión del 29/12, de medianoche: compañía sin pueblo y actualizar en un clic</summary>
 <h3>⬇️ Instalar y actualizar</h3>
 <ul>
 <li><b>Un solo icono, «Cinco Eras RPG», en el escritorio:</b> mira qué ha cambiado, baja solo eso y abre el launcher. Si ya estáis al día, tarda un par de segundos</li>
@@ -162,6 +197,7 @@ footer{margin-top:3rem;color:var(--suave);font-size:.95rem}
 <li><b>Vuestra gente ya no se vuelve invisible</b> al viajar lejos de golpe, por ejemplo cuando morís y regresa a casa. Había que salir y entrar para volver a verla</li>
 <li>Arreglado el cierre que a veces daba el juego nada más abrirlo</li>
 </ul>
+</details>
 <details><summary>Versión del 29/12, de noche: más formas para el pueblo</summary>
 <ul>
 <li><b>Todos los edificios tienen ya al menos dos formas:</b> molino de aspas, plaza de mercado con toldos, torre del mago, taller con grúa…, con piezas de Create y otros mods</li>
@@ -220,51 +256,6 @@ footer{margin-top:3rem;color:var(--suave);font-size:.95rem}
 <li>Los constructores ya descortezan troncos: una obra no se para por eso</li>
 <li>Si faltan flores, macetas o alfombras, la obra se acaba igual</li>
 <li>Lo que ya está construido no cambia. Los edificios nuevos gastan más madera</li>
-</ul>
-</details>
-<details><summary>Versión del 29/12, de tarde: la compañía</summary>
-<h3>🧭 Vuestro grupo</h3>
-<ul>
-<li><b>Cuántos:</b> 2 en la Piedra, 3 en el Vapor y el Acero, 4 desde el Átomo, tengan clase o no</li>
-<li><b>Papeles:</b> lo que le deis decide. Escudo, delante y se lleva los golpes; espada o hacha, a por el que peguéis; arco, detrás; nada, porteador: recoge el botín y reparte munición y comida</li>
-<li><b>Órdenes:</b> seguidme, esperad (se defienden, no son estatuas), a por ese y replegaos</li>
-<li>Os siguen a unos cinco bloques, sin pegarse. Os alcanzan si os alejáis, cruzan portales con vosotros y se sientan a vuestro lado en los asientos de Create</li>
-<li>Si cae alguien, un minuto para levantarlo: agachaos tres segundos a su lado. Si caéis vosotros, os esperan allí diez minutos y después vuelven solos a casa</li>
-</ul>
-<h3>🧙 Gente con clase: las 23</h3>
-<ul>
-<li><b>Hay un vecino posible por cada clase vuestra</b>, y ya no son personajes fijos: cara y nombre al azar, puede haber varios, y si uno muere puede salir otro</li>
-<li>Una de cada diez personas rescatadas tiene clase. Y en el sitio de cada clase siempre hay alguien: dónde</li>
-<li><b>No están en jaulas: piden algo.</b> Un duelo limpio, un encargo, tumbar a una bestia o aguantar con ellos tres oleadas</li>
-<li>En la taberna, un rumor puede ser un mapa a uno de esos sitios</li>
-<li><b>Mejoran peleando o trabajando:</b> novato, curtido y veterano. Los que tienen clase abren así su segundo y su tercer hechizo</li>
-</ul>
-<h3>🛡️ Asedios</h3>
-<ul>
-<li><b>Cada cual a su puesto:</b> arqueros y magos, al puesto de tiro, en alto si lo hay, cerca de por donde vienen; los de cerca, en primera línea; y unos cuantos, con quien cura, junto al núcleo. Un aviso dice cuántos hay en cada sitio</li>
-<li>Cualquier vecino al que le hayáis dado un arma defiende también</li>
-<li>Sus flechas ya no se quedan clavadas en el compañero de delante</li>
-</ul>
-<h3>🔥 Por el camino</h3>
-<ul>
-<li><b>Hogueras:</b> se sientan alrededor, os curáis todos, alguien cuenta algo, y a los 30 segundos salís con dos corazones de más</li>
-<li><b>Bandas de renegados</b> acampadas lejos de casa desde el Vapor: se ve el humo. Pelean como un grupo y dejan esmeraldas y runas</li>
-<li>Las reacciones entre clases también saltan con ellos: uno prepara y otro remata</li>
-</ul>
-<h3>🎒 La pantalla, de Parse</h3>
-<ul>
-<li><b>Pulsad la E: hay una pestaña «Compañía».</b> Ahí les dais equipo, usáis su bolsa, elegís su papel y mandáis a uno solo</li>
-<li><b>Cada clase con su aspecto:</b> sus colores, su marco, su frase y sus hechizos</li>
-<li><b>Con la I, la rueda de órdenes</b> para todos. A la izquierda, un recuadro por cada uno con su vida</li>
-</ul>
-<h3>🏘️ El pueblo</h3>
-<ul>
-<li><b>La Lumbre, de nuevo:</b> una pila de piedra con dos postes y el caldero de cobre colgando sobre el fuego</li>
-<li><b>Texturas más suaves en 35 bloques nuestros</b> (taberna, tablón, apeadero, torreta, sirena, metales…): tonos vecinos de un mismo color y ninguna línea negra, como las de Minecraft</li>
-<li><b>Taller arcano:</b> la arcanista hace runas y copia pergaminos</li>
-<li><b>Bendición de la Lumbre:</b> salva una vez a cada vecino hasta el alba</li>
-<li><b>Ayudantes:</b> el golem de cobre recoge lo tirado y el Glare señala dónde falta luz</li>
-<li>El constructor ya no se atasca con el huerto y repara lo que rompen los monstruos; los oficios van más despacio; el leñador tira el árbol entero; y de noche, algún monstruo entra en las casas</li>
 </ul>
 </details>
 
