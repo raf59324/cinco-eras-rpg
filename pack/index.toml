@@ -1738,7 +1738,7 @@ metafile = true
 
 [[files]]
 file = "mods/hollin-0.1.0.jar"
-hash = "43a76ffe0e12cff04b505e41d7b17e2bb2b8037ee58c0baaeae70e0febccf5a2"
+hash = "4f454e6dfae8eba5856b286532d22bdc52fad88e9184e1062efda7ad005b962f"
 
 [[files]]
 file = "mods/hollin_arcano-0.1.0.jar"
@@ -1766,7 +1766,7 @@ hash = "54b57ac4cb7c982afd04a27132a31f971605c31bbca3a670883e54d4b1e009ca"
 
 [[files]]
 file = "mods/hollin_lazos-0.1.0.jar"
-hash = "8f45bc1061d57c546bb1ca3873c15b5478035c9b380edf8539d423917ea36122"
+hash = "f03f7938c6032c0a765df8870ac9e1ffa7c630714b02d4766969048185548898"
 
 [[files]]
 file = "mods/hollin_metales-0.1.0.jar"
