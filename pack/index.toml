@@ -1758,39 +1758,39 @@ metafile = true
 
 [[files]]
 file = "mods/hollin-0.1.0.jar"
-hash = "146befb29b4afe85deca56f7cf17a185d44063016e113f1c628f32cef92389d9"
+hash = "4aea0be84016a017c200850524783831cce4591b7ba318ba72adad4e539e2d80"
 
 [[files]]
 file = "mods/hollin_arcano-0.1.0.jar"
-hash = "fd70759c6017f601c5be7cf6a2dba7552cac37774f9c859136c497ab61589f68"
+hash = "ee5e7954427f0e70448102751b1bf8ef2a63267133d4e5fa3622f037025c0b1e"
 
 [[files]]
 file = "mods/hollin_asedio-0.1.0.jar"
-hash = "af531b5791b774767ffbc08fb5d39962b032eeb7994dd84a87973f43234dfd5f"
+hash = "4c93f829eb4859797896f618c8fd14cae8660a2d6de63dbb6bea981649c9f06a"
 
 [[files]]
 file = "mods/hollin_ciencia-0.1.0.jar"
-hash = "6752b6cbbe48c4e6f56cb34fb19c98fd150c79c886f99b9e26ad48ed8b8c9dfd"
+hash = "f7e83e74296fd987a7af62bbba1ce70c2ee1f7fbe5c95e0fa6740f77378e1796"
 
 [[files]]
 file = "mods/hollin_compania-0.1.0.jar"
-hash = "8716c2ffabddd74dd180904bd2d17cdac15e8d7e183fe9a9e8485eefa0507845"
+hash = "d472a73e0259f11bd30cef50ef88783d825595c35bf789589ae8afc909dc4a29"
 
 [[files]]
 file = "mods/hollin_facciones-0.1.0.jar"
-hash = "a61f2e7a1ff64dc04d40859091afa7e20dfe038d0ff19206f7bba9f07d3d1e4b"
+hash = "f78aa3569c48abf54946f9d90cf80854ecd18caafce546c39223683776dbe6d0"
 
 [[files]]
 file = "mods/hollin_gente-0.1.0.jar"
-hash = "e7cb1f24b8f37432a7f89adc0b43a3f8d57b230fe4147ec041fdb6b19179c851"
+hash = "226f5f6ccf2b504b5e78b44f0f287e28038843197061f290ace17b83fd6ac0e7"
 
 [[files]]
 file = "mods/hollin_lazos-0.1.0.jar"
-hash = "aaeefe31cda888de4d4a9e80b89cb85d453e9889a1b4e538c58ad7e6f93e3077"
+hash = "15f8f9470412d744c951aed85dbf0b0a3e996fb3d28316f3a73706f47fab7368"
 
 [[files]]
 file = "mods/hollin_metales-0.1.0.jar"
-hash = "29414c570061792878530f0039ecffc1e0c46314040d615382f6763c9e959b0a"
+hash = "96c56470786e62b7e6f552a3e4df2f771366f30311a9c65f524eca7f252c150b"
 
 [[files]]
 file = "mods/hollin_ruinas-0.1.0.jar"
@@ -1798,11 +1798,11 @@ hash = "2a5830b5948dab223cf273705d1be96b0ecfeecf69ee7e6756d7405a1fa65b06"
 
 [[files]]
 file = "mods/hollin_rutas-0.1.0.jar"
-hash = "3f49c667398813bed9bac09469bcee8be4465d3a257cc4e004ad84bc1fbe9329"
+hash = "b1f04ab9090b2771d0b0c24b59118ab034a61d893a5d5e94858232e01a872d1f"
 
 [[files]]
 file = "mods/hollin_taberna-0.1.0.jar"
-hash = "a30171749fb95da1a63d30e1b99e1be90dca5427429ee2fdb752ba6b20c31fb0"
+hash = "d3c3b2f74b1045a5fba385fd861af0752e0431b8c1e6521ca4553af6438977b9"
 
 [[files]]
 file = "mods/illager-invasion.pw.toml"
