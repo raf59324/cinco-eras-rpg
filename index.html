@@ -8,7 +8,10 @@
 <meta name="robots" content="noindex">
 <meta property="og:title" content="Cinco Eras RPG: cómo entrar a jugar">
 <meta property="og:description" content="Un doble clic para instalar, otro para actualizar.">
-<meta property="og:image" content="https://raf59324.github.io/cinco-eras-rpg/img/portada.jpg">
+<meta property="og:image" content="https://raf59324.github.io/cinco-eras-rpg/img/tarjeta.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="img/icono.png">
 <style>
 :root{--fondo:#f4f1ec;--papel:#fffdf9;--tinta:#2a2521;--suave:#6a6057;--linea:#ddd5c9;--cobre:#a4552a;--sel:#f3e4d8;color-scheme:light dark}
@@ -20,9 +23,11 @@ body{margin:0;background:var(--fondo);color:var(--tinta);font:1.0625rem/1.6 syst
 main{max-width:44rem;margin:0 auto;padding:0 1.25rem 4rem}
 header{position:relative;min-height:min(56vh,27rem);display:flex;align-items:flex-end;background:#2a1a12 url(img/portada.jpg) center 60%/cover}
 header::before{content:"";position:absolute;inset:0;background:linear-gradient(to top,rgba(20,13,9,.88),rgba(20,13,9,.25) 65%,rgba(20,13,9,0))}
-header div{position:relative;max-width:44rem;width:100%;margin:0 auto;padding:2rem 1.25rem;color:#fff6ec}
-h1{margin:0;font-size:clamp(2.1rem,7vw,3.4rem);line-height:1.05;letter-spacing:-.02em;text-wrap:balance}
-header p{margin:.6rem 0 0;font-size:1.15rem;text-wrap:balance;color:#f3e3d3}
+header div{position:relative;max-width:44rem;width:100%;margin:0 auto;padding:1.5rem 1.25rem 2rem;color:#fff6ec;display:flex;flex-wrap:wrap;align-items:center;gap:1rem 2rem}
+header section{flex:1 1 16rem}
+h1{margin:0;flex:0 0 auto}
+h1 img{display:block;width:clamp(12rem,38vw,18rem);height:auto}
+header p{margin:0;font-size:1.15rem;text-wrap:balance;color:#f3e3d3}
 h2{margin:3rem 0 1rem;font-size:1.5rem;line-height:1.2;letter-spacing:-.01em}
 h3{margin:0 0 .35rem;font-size:1.15rem;line-height:1.3}
 p{margin:.5rem 0}
@@ -37,7 +42,7 @@ a{color:var(--cobre)}
 .pasos>li:not(:last-child)::after{content:"";position:absolute;left:1.15rem;top:2.6rem;bottom:.5rem;width:2px;background:var(--linea)}
 .nota{margin:.8rem 0 0;padding:.7rem .9rem;background:var(--sel)}
 .perfil{display:flex;align-items:center;gap:.8rem;width:fit-content;max-width:100%;margin:.9rem 0 0;padding:.6rem 1.1rem .6rem .6rem;background:var(--papel);border:1px solid var(--linea)}
-.perfil img{width:3rem;height:3rem;image-rendering:pixelated}
+.perfil img{width:3rem;height:3rem}
 .perfil b,.perfil span{display:block;line-height:1.3}
 .perfil span{color:var(--suave);font-size:.92rem}
 figure{margin:1rem 0 0}
@@ -67,9 +72,11 @@ footer{margin-top:3rem;color:var(--suave);font-size:.95rem}
 </head>
 <body>
 <header><div>
-<h1>Cinco Eras RPG</h1>
+<h1><img src="img/emblema.png" width="619" height="640" alt="Cinco Eras RPG"></h1>
+<section>
 <p>Cómo instalarlo, entrar en el servidor y tenerlo al día.</p>
 <nav><a href="#instalar">Instalar</a><a href="#actualizar">Actualizar</a><a href="#novedades">Novedades</a><a href="#problemas">Si algo va mal</a></nav>
+</section>
 </div></header>
 <main>
 
@@ -127,7 +134,7 @@ footer{margin-top:3rem;color:var(--suave);font-size:.95rem}
 <details><summary>Lo instalé con el ZIP de Discord y no tengo acceso directo</summary><p>Solo esta vez: descarga el <a href="CincoErasRPG.zip" download>instalador nuevo</a>, extráelo <b>encima de la misma carpeta</b>, acepta reemplazar los archivos y abre <b>INSTALAR</b>. No vuelve a bajar los mods que ya tienes.</p></details>
 
 <h2 id="novedades">Novedades</h2>
-<p class="fecha">Versión del 30/12/2026 a las 12:22</p>
+<p class="fecha">Versión del 30/12/2026 a las 12:56</p>
 <div class="cambios">
 <h3>🏘️ Ciudades llenas de gente</h3>
 <ul>
@@ -155,6 +162,7 @@ footer{margin-top:3rem;color:var(--suave);font-size:.95rem}
 <ul>
 <li><b>Cartel rehecho al estilo del logo de Minecraft:</b> una era en cada letra y la torre en medio, todo con píxeles del mismo tamaño. Y un emblema redondo para la portada: los dos</li>
 <li><b>Retoque a las 12:30:</b> las letras «RPG» llevan su contorno negro completo, como las demás. Con esto, el cartel del menú queda aprobado</li>
+<li><b>El emblema redondo ya es el icono del pack:</b> en el launcher, en el acceso directo del escritorio, en la lista de servidores y en la guía</li>
 </ul>
 <details><summary>Versión del 30/12, por la mañana: que vaya fluido con gente</summary>
 <h3>🚄 El servidor, con mucha gente</h3>

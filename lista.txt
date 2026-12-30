@@ -1,8 +1,8 @@
-30/12/2026 a las 12:22
+30/12/2026 a las 12:56
 93654b76f282dcd88ecbf5fb56a8ef4be2f42544440571ab9fcb7cb581ff7c46  cliente/actualizar.ps1
 a4da3ef7e064d20fad094ee6610cefa09bdf45b1b144d0e6b9e34bef89e08eca  cliente/instalar.ps1
-54f7a6bf6f9e9f78cda713bba29fbc070d128cf2b38372e9395123d17ee8e6f5  docs/img/icono.ico
-42e3de022860d336b804434ce3d945bf07c78067d66893964d3bf7ba82fb55c1  docs/img/icono.png
+b148440d6f84b83715e716ad9f159a6f1d498f88cb3135b2eba7703ef8224751  docs/img/icono.ico
+f159cdcfd0e915516bcc63feba7bff0a3fd6962a05218af6306c0dae6b0f6594  docs/img/icono.png
 30272c9cc17a2d6d7a993e33b99a2dc1c5ef9538c45c1c189d85077ee27bf160  pack/.packwizignore
 dbaf6433efbfa77eb422a4ec3dffe5e43e23f1290913c154efdfff249e5f7a67  pack/config/DistantHorizons.toml
 fffce36e04e4e8b730518b46e141d11542a98c161191b2202a26722ec5f204d3  pack/config/EndRemastered-NeoForge/Eyes/black_eye.json
