@@ -1157,6 +1157,22 @@ file = "kubejs/data/enhancedcelestials2defaultlunarevents/enhancedcelestials2cor
 hash = "9f0bdae82f868d0156f7c8200257531491b989f2163591ba94f16031226c33bd"
 
 [[files]]
+file = "kubejs/data/hollin/function/incendium/despacio.mcfunction"
+hash = "03ea371f402e59c0dda5cb7e1d92ba77f3ae6c11637506de8a223daf9e985e1e"
+
+[[files]]
+file = "kubejs/data/hollin/function/incendium/fuera.mcfunction"
+hash = "580a9496e22528fcf6d4884894fb57de873529247213bcd6ad8cb5cc3d46adb7"
+
+[[files]]
+file = "kubejs/data/hollin/function/incendium/nether.mcfunction"
+hash = "7be173944d8d1e1a152579e620839a1e221f72bb70331463ecf1a0a30fd0c820"
+
+[[files]]
+file = "kubejs/data/hollin/function/incendium/nuevos.mcfunction"
+hash = "edd09606251e79752f689d44cc72c862772ca827e6407401bc13422e79d5d01f"
+
+[[files]]
 file = "kubejs/data/hollin/tags/worldgen/biome/campamento_desierto.json"
 hash = "3ed48a8eba15e2046e9ba58319a8b8850a4b51e1dc73fce1750e60f7b5585785"
 
@@ -1167,6 +1183,10 @@ hash = "2dc2c9d8a5c76aa24c38b9bbbf81c22d120ecca7d779068b989370e6b73e7411"
 [[files]]
 file = "kubejs/data/hollin/tags/worldgen/biome/campamento_nieve.json"
 hash = "738c24c33dc6d49a96185e4c57a21cfd539417f230ec76977696f48dc60e33b4"
+
+[[files]]
+file = "kubejs/data/incendium/function/clocks/main.mcfunction"
+hash = "f8c1b13079dee92b37f9b31a103e4bd8b65c1a44a34722c20a5afc3e28d510bd"
 
 [[files]]
 file = "kubejs/data/minecraft/enhancedcelestials2core/lunar/dimension_settings/overworld.json"
@@ -1738,7 +1758,7 @@ metafile = true
 
 [[files]]
 file = "mods/hollin-0.1.0.jar"
-hash = "cf523d2d03d5461aa6c129e26ebd7f0a8ed0278dccabdce4eb897d05016d6287"
+hash = "146befb29b4afe85deca56f7cf17a185d44063016e113f1c628f32cef92389d9"
 
 [[files]]
 file = "mods/hollin_arcano-0.1.0.jar"
@@ -1762,7 +1782,7 @@ hash = "a61f2e7a1ff64dc04d40859091afa7e20dfe038d0ff19206f7bba9f07d3d1e4b"
 
 [[files]]
 file = "mods/hollin_gente-0.1.0.jar"
-hash = "8050949b402c73e49daaa318d2c3764da77cd09cfbeeb406acd61fa756156777"
+hash = "e7cb1f24b8f37432a7f89adc0b43a3f8d57b230fe4147ec041fdb6b19179c851"
 
 [[files]]
 file = "mods/hollin_lazos-0.1.0.jar"
