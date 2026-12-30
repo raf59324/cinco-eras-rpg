@@ -15,7 +15,7 @@ $Ajustes = Join-Path $PSScriptRoot 'ajustes.local.json'   # no se sube al repo: 
 $a = if (Test-Path $Ajustes) { Get-Content $Ajustes -Raw -Encoding UTF8 | ConvertFrom-Json } else { New-Object psobject }
 if (-not $Juego) { $Juego = if ($a.juego) { $a.juego } else { Join-Path (Split-Path $Repo) 'cliente\juego' } }
 $Total = [math]::Round((Get-CimInstance Win32_ComputerSystem).TotalPhysicalMemory / 1GB)
-if (-not $Memoria) { $Memoria = if ($a.memoria) { $a.memoria } elseif ($Total -ge 30) { 10 } elseif ($Total -ge 15) { 8 } else { 6 } }
+if (-not $Memoria) { $Memoria = if ($a.memoria) { $a.memoria } elseif ($Total -ge 40) { 16 } elseif ($Total -ge 30) { 10 } elseif ($Total -ge 15) { 8 } else { 6 } }
 [pscustomobject]@{ juego = $Juego; memoria = $Memoria } | ConvertTo-Json | Out-File $Ajustes -Encoding utf8
 $Base = Split-Path $Juego; New-Item -ItemType Directory -Force $Juego, "$Base\tmp" | Out-Null
 function Paso($t) { Write-Host "`n» $t" -ForegroundColor Cyan }

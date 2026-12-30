@@ -542,7 +542,7 @@ hash = "1fbf0d9817bb2e1e3e9075608216e3ea964c675965819001242827893424ac0c"
 
 [[files]]
 file = "kubejs/assets/hollin/textures/gui/titulo/1280.png"
-hash = "61ab30a4b2e7787507874011aaabd2639ece16c91600b38a560ab5508460d7a3"
+hash = "9caee04c0be6689f154dd5ce7174e1222a44f0472fb10c6bad321da8e656104a"
 
 [[files]]
 file = "kubejs/assets/hollin/textures/gui/titulo/1280.png.mcmeta"
@@ -550,7 +550,7 @@ hash = "744695a9bf2559346c3adc641195aa7472ffc02afe117f08cb67f36a7096bd85"
 
 [[files]]
 file = "kubejs/assets/hollin/textures/gui/titulo/2048.png"
-hash = "c8b9dd9f7468210dcb777275b8e362009cc2150ea17b5c1f30040e5a1a2a5893"
+hash = "3ed9b60fdae5caa0eb9775ec36672740f37ba3522419f166892d0ddcfc4684d8"
 
 [[files]]
 file = "kubejs/assets/hollin/textures/gui/titulo/2048.png.mcmeta"
@@ -558,7 +558,7 @@ hash = "744695a9bf2559346c3adc641195aa7472ffc02afe117f08cb67f36a7096bd85"
 
 [[files]]
 file = "kubejs/assets/hollin/textures/gui/titulo/640.png"
-hash = "d2f4aca2aacb0737ceaf548488b1cf637e766446bfc6f2065735b87458c52d2e"
+hash = "fdbbd85521d681f66642327460cb0d46b3de9c6251d0ace4f8fbd43fa1777976"
 
 [[files]]
 file = "kubejs/assets/hollin/textures/gui/titulo/640.png.mcmeta"
@@ -1738,7 +1738,7 @@ metafile = true
 
 [[files]]
 file = "mods/hollin-0.1.0.jar"
-hash = "4f454e6dfae8eba5856b286532d22bdc52fad88e9184e1062efda7ad005b962f"
+hash = "cf523d2d03d5461aa6c129e26ebd7f0a8ed0278dccabdce4eb897d05016d6287"
 
 [[files]]
 file = "mods/hollin_arcano-0.1.0.jar"
@@ -1758,15 +1758,15 @@ hash = "8716c2ffabddd74dd180904bd2d17cdac15e8d7e183fe9a9e8485eefa0507845"
 
 [[files]]
 file = "mods/hollin_facciones-0.1.0.jar"
-hash = "cc27cfa02b40b5f014ff64c56cd1ccf645d20152483487f0d1765b2b9682c065"
+hash = "a61f2e7a1ff64dc04d40859091afa7e20dfe038d0ff19206f7bba9f07d3d1e4b"
 
 [[files]]
 file = "mods/hollin_gente-0.1.0.jar"
-hash = "54b57ac4cb7c982afd04a27132a31f971605c31bbca3a670883e54d4b1e009ca"
+hash = "8050949b402c73e49daaa318d2c3764da77cd09cfbeeb406acd61fa756156777"
 
 [[files]]
 file = "mods/hollin_lazos-0.1.0.jar"
-hash = "f03f7938c6032c0a765df8870ac9e1ffa7c630714b02d4766969048185548898"
+hash = "aaeefe31cda888de4d4a9e80b89cb85d453e9889a1b4e538c58ad7e6f93e3077"
 
 [[files]]
 file = "mods/hollin_metales-0.1.0.jar"
