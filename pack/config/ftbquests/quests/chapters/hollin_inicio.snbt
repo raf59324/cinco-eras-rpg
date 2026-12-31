@@ -20,6 +20,7 @@
 			rewards: [
 				{ id: "024DAFFF44ABD5D1", type: "item", item: { count: 1, id: "minecraft:bread" }, count: 8 }
 				{ id: "024F08C8D19A9A18", type: "xp_levels", xp_levels: 1 }
+				{ id: "0DA3DB344EE8891A", type: "item", item: { count: 1, id: "minecraft:amethyst_shard" }, count: 3 }
 			]
 		}
 		{

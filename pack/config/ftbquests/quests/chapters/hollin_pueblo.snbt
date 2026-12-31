@@ -175,6 +175,20 @@
 			]
 		}
 		{
+			id: "023F052C86CBDB10"
+			x: 5.25d
+			y: 4.00d
+			icon: { count: 1, id: "minecraft:shield" }
+			dependencies: ["0941883E1B25521F"]
+			tasks: [
+				{ id: "02DB5E9618FE0BAB", type: "checkmark" }
+			]
+			rewards: [
+				{ id: "0D2F5D9489125922", type: "item", item: { count: 1, id: "minecraft:bread" }, count: 16 }
+				{ id: "0F87E890FB3043F2", type: "xp_levels", xp_levels: 2 }
+			]
+		}
+		{
 			id: "09958609121BF1FD"
 			x: 5.25d
 			y: 2.50d

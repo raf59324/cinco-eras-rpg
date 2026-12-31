@@ -177,7 +177,7 @@ hash = "babcb9b6243c8e655d4ee7154a2263aa5dcb19dfbd003a353789e28e2c522bdc"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/hollin_inicio.snbt"
-hash = "c8a11f3e465017472ffd2d5744a549263f09f8ba331a6d28a76ff6ec3f711006"
+hash = "e468ca15ba1f124398440ab3e25eb81e1d33cbf420ed9d9b4c365f7237b4c329"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/hollin_jefes.snbt"
@@ -197,7 +197,7 @@ hash = "f11669f29941f3ca82302b364ed603aa90f89c24f598d01bc13b814a28a6e7c6"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/hollin_pueblo.snbt"
-hash = "e5b9920a3b07f89ab1df1b63b553ed5ea7e147e8810e0d1b72f8474ce67ac979"
+hash = "addb338b2c0fc095bb8118aa0d4c498dc8bb24b44111ac9e09584825788e46f3"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/hollin_rutas.snbt"
@@ -217,11 +217,11 @@ hash = "9d9fec6f1acd9ff42e343fc735e53315e6d1c3a35cad0b798af6a28c550ebe8c"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us.snbt"
-hash = "37fb91e7952dfc1a2c54604db904ef1daec15065ddb563f3e07838ea1cbfdc46"
+hash = "329508831b306f038c12f6ac6e31d4d265bf2e452b678b687b0b8e28483bfb08"
 
 [[files]]
 file = "config/ftbquests/quests/lang/es_es.snbt"
-hash = "37fb91e7952dfc1a2c54604db904ef1daec15065ddb563f3e07838ea1cbfdc46"
+hash = "329508831b306f038c12f6ac6e31d4d265bf2e452b678b687b0b8e28483bfb08"
 
 [[files]]
 file = "config/graveyard/graveyard.json5"
@@ -262,11 +262,11 @@ hash = "1d97f412e0217461f29e62ccfe84efaab486cfddb117a7bc42a64ae2679bac3d"
 
 [[files]]
 file = "config/xaero/minimap/server_profiles/default.cfg"
-hash = "8eb6d687e1f4dead1d1cda51d8a6d8221e0a5fb88ffbee48e97754c8eddd90a2"
+hash = "4d9cbe6799fb5dbcd97227b3d67627d49407b18aee4356e2464abe6e3b70bbd6"
 
 [[files]]
 file = "config/xaero/world-map/server_profiles/default.cfg"
-hash = "3f97e5344c4734917da196c86de87201fdcf37035a344bcc1236ab041d91da99"
+hash = "b8a95695aa872e91baee0e58bb2dc6169fba35b178848b1f0ce698560c2de2e4"
 
 [[files]]
 file = "kubejs/assets/additional_rpg_jewelry/lang/es_es.json"
@@ -1758,7 +1758,7 @@ metafile = true
 
 [[files]]
 file = "mods/hollin-0.1.0.jar"
-hash = "4aea0be84016a017c200850524783831cce4591b7ba318ba72adad4e539e2d80"
+hash = "90d73e55067c53c029be32afc48fd830287e483f1e61858e21730ab8d2e5845f"
 
 [[files]]
 file = "mods/hollin_arcano-0.1.0.jar"
@@ -1774,7 +1774,7 @@ hash = "f7e83e74296fd987a7af62bbba1ce70c2ee1f7fbe5c95e0fa6740f77378e1796"
 
 [[files]]
 file = "mods/hollin_compania-0.1.0.jar"
-hash = "d472a73e0259f11bd30cef50ef88783d825595c35bf789589ae8afc909dc4a29"
+hash = "058e71276f1c8539344552dfe932eac2c62a967154294d6b0339b8fc8843e6ff"
 
 [[files]]
 file = "mods/hollin_facciones-0.1.0.jar"
@@ -1782,11 +1782,11 @@ hash = "f78aa3569c48abf54946f9d90cf80854ecd18caafce546c39223683776dbe6d0"
 
 [[files]]
 file = "mods/hollin_gente-0.1.0.jar"
-hash = "226f5f6ccf2b504b5e78b44f0f287e28038843197061f290ace17b83fd6ac0e7"
+hash = "876da6a2222c28a93339b6ec66d92c13bd46d795c534f41249d3b53650a32960"
 
 [[files]]
 file = "mods/hollin_lazos-0.1.0.jar"
-hash = "15f8f9470412d744c951aed85dbf0b0a3e996fb3d28316f3a73706f47fab7368"
+hash = "555a5817fc2257e5e8b5829fb52ec060256f508c22e8f1d30b0cc66b90c6c6b9"
 
 [[files]]
 file = "mods/hollin_metales-0.1.0.jar"

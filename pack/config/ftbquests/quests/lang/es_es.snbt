@@ -204,6 +204,16 @@
 		"Mercenario, pícaro y mago errante, desde la Era del Vapor; templario y coloso, desde la del Acero. Uno de cada por pueblo. Pelean mucho mejor que un guardia, y cada cual con lo suyo."
 	]
 	"quest.023347D2A5CDA088.title": "Colgar la mochila"
+	"quest.023F052C86CBDB10.quest_desc": [
+		"Podéis llevar gente de aventura: dos personas en la Piedra, tres en el Vapor y el Acero, cuatro desde el Átomo. Su equipo y sus órdenes, en la pestaña «Compañía» del inventario; órdenes para todos, con la tecla I."
+		""
+		"&6Si salís de la partida,&r se quedan donde estaban y os esperan. Al volver a entrar siguen con vosotros."
+		""
+		"Si no queda nadie jugando, no les pasa nada. Pero &csi sigue otra persona conectada&r y hay monstruos cerca, tienen que defenderse solos y pueden morir. Antes de salir, dejadlos en el pueblo (la puerta, «Que vuelva al pueblo», en la pestaña «Compañía») o en un sitio cerrado y con luz."
+		""
+		"Si sois vosotros quienes morís, os esperan donde caísteis: diez minutos de juego, y luego vuelven al pueblo si lo tienen."
+	]
+	"quest.023F052C86CBDB10.title": "Quien va con vosotros"
 	"quest.024D48B2A7813B1B.quest_desc": [
 		"Dos cristales que no te sirvan, un ascua viva y ocho runas de tu oficio, a fuego de blaze con pastel: sale el tuyo."
 	]
@@ -335,6 +345,10 @@
 	"quest.03B3E2E4AFBABAD7.quest_desc": [
 		"Nadie llega gratis. Soltad a quien cogieron de camino a vuestro fuego, sacad a quien tengan en las ruinas de los Antiguos o convenced a alguien en una aldea."
 		""
+		"&6Gente corriente&r, en las aldeas: a quien no tenga profesión, clic derecho con una esmeralda o con comida en la mano, y otra vez para confirmar. Cuesta una esmeralda, o comida como para dos panes. Si cabe en vuestra compañía, se viene con vosotros. Si no, hace falta una casa libre y que vuestro pueblo esté a menos de 400 bloques: irá por su cuenta."
+		""
+		"A esa gente le dais el oficio que queráis, y se lo cambiáis cuando haga falta. Quien tiene &dclase&r (maga, guerrero, arquero de guerra…) es para pelear: su oficio es ese y no se cambia. Entre los rescatados, la mayoría no la tiene."
+		""
 		"Hablad con quien llegue y dadle un oficio. Sin casa no se quedan; sin comida trabajan a medio gas."
 	]
 	"quest.03B3E2E4AFBABAD7.title": "Ya somos dos"
@@ -374,6 +388,10 @@
 	"quest.042B4EBBE26A7B1E.title": "Lo hecho en casa"
 	"quest.04356FC292E11E18.quest_desc": [
 		"A quien lleve la obra se le pide una casa, una torre, un almacén o una muralla entera entre dos esquinas. La levanta con lo que haya en el almacén."
+		""
+		"Las piezas que falten las hace a partir de troncos y piedra: tablones, escaleras, losas, puertas, vallas… Tened en el pueblo una mesa de trabajo y un cortapiedras."
+		""
+		"Lo que sale del &6horno&r, como el cristal, la piedra lisa o los ladrillos, es cosa de quien lleve los hornos: encargádselo en el tablón, o dejadlo ya hecho en el almacén."
 		""
 		"Si tenéis un plano de Create, también vale: lo construye igual."
 		""
@@ -608,6 +626,8 @@
 		"El Regente hizo sus cuentas y apagó todos los fuegos. Y a quienes los encendían. Sus ruinas y sus autómatas siguen ahí abajo."
 		""
 		"Ahora el mundo vuelve a repartirse. Hay potencias que ya levantan murallas y dos que nunca dejaron de avanzar. Os toca a vosotros: fundar la vuestra y llegar de la piedra a la IA."
+		""
+		"Guardad los tres fragmentos de amatista: uno es para fabricar el Gran Proyecto y los otros dos, para la mesa donde se elige clase."
 	]
 	"quest.084D06B342B39B62.title": "El cielo de antes"
 	"quest.085165E5200FB217.quest_desc": [
@@ -625,7 +645,7 @@
 	"quest.0893B77EF0074556.quest_desc": [
 		"Talan, pican, siembran, crían, cuecen y fabrican. No hace falta mirarlos: decidles dónde y marchaos a otra cosa."
 		""
-		"Quien mina se señala con una zona, y la vacía, o con una pared, y abre una mina con galerías."
+		"Quien mina se señala con una zona, y la vacía, o con una pared, y abre una mina con galerías. Si queréis un pasillo recto, en su ficha, «Qué mina abrir», elegís ancho, alto y largo."
 		""
 		"Lo que hacen es más lento que una buena máquina de Create. Para eso está la máquina."
 	]
@@ -800,6 +820,8 @@
 	"quest.0AF582A26EE3F038.title": "Una cuadrilla de torretas"
 	"quest.0B19B3D0CB5A3B78.quest_desc": [
 		"Es el corazón de vuestra capital y marca la era de la facción. Fabricadlo y ponedlo dentro de un asentamiento vuestro, donde lo queráis defender. Clic derecho para ver qué pide."
+		""
+		"Lleva un fragmento de &damatista&r. Si gastasteis los del principio, buscad una geoda: aunque no tenga cristales crecidos, picad sus bloques de amatista, poned uno en una &6tabla de picar&r y dadle clic derecho con un pico. Salen cuatro fragmentos por bloque."
 		""
 		"Cada era pide dos cosas. &6Donar&r: materiales de cada oficio (mina, fábrica, cocina, combate y magia) que se meten dentro. Y &6colocar alrededor&r: piezas que fabricáis y que lo van haciendo más grande."
 		""
@@ -1145,7 +1167,9 @@
 	"quest.0F71C42E32DF2375.quest_desc": [
 		"Con esto empieza un pueblo. Ponedla donde queráis vivir: el terreno de alrededor pasa a ser vuestro y crece con la gente."
 		""
-		"Cada vecino necesita &lsu casa&r: una habitación cerrada con cama, puerta, luz y algún mueble, y una persona en cada una. La choza del menú de obras ya cumple."
+		"Cada vecino necesita &lsu casa&r: una habitación cerrada con cama, puerta, luz y algún mueble, y una persona en cada una. Vale de mueble un cofre, un horno, una mesa de trabajo o una estantería. La choza del menú de obras ya cumple."
+		""
+		"&6Primero la casa y luego la persona.&r Quien llega y no tiene una libre se queda esperando junto a la Lumbre, sin trabajar; mientras tanto podéis llevárosla otra vez. Con la vara, tocad una cama sin nadie elegido y os dirá si esa habitación vale o qué le falta."
 		""
 		"Un fuego encendido se ve de lejos. Con una casa libre, alguien vendrá hacia él… y lo cogerán por el camino. El chat os dirá dónde está."
 		""
