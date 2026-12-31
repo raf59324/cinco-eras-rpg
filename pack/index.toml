@@ -217,11 +217,11 @@ hash = "9d9fec6f1acd9ff42e343fc735e53315e6d1c3a35cad0b798af6a28c550ebe8c"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us.snbt"
-hash = "329508831b306f038c12f6ac6e31d4d265bf2e452b678b687b0b8e28483bfb08"
+hash = "e9a033a0121a907b78995a1582fa43fd996081f2e16e20338e6e1582b6cdf06f"
 
 [[files]]
 file = "config/ftbquests/quests/lang/es_es.snbt"
-hash = "329508831b306f038c12f6ac6e31d4d265bf2e452b678b687b0b8e28483bfb08"
+hash = "e9a033a0121a907b78995a1582fa43fd996081f2e16e20338e6e1582b6cdf06f"
 
 [[files]]
 file = "config/graveyard/graveyard.json5"
@@ -1758,7 +1758,7 @@ metafile = true
 
 [[files]]
 file = "mods/hollin-0.1.0.jar"
-hash = "90d73e55067c53c029be32afc48fd830287e483f1e61858e21730ab8d2e5845f"
+hash = "b1665693903c90ef35baa1b3e21cc41fb398b4a209f42830da44b70961326352"
 
 [[files]]
 file = "mods/hollin_arcano-0.1.0.jar"
@@ -1766,7 +1766,7 @@ hash = "ee5e7954427f0e70448102751b1bf8ef2a63267133d4e5fa3622f037025c0b1e"
 
 [[files]]
 file = "mods/hollin_asedio-0.1.0.jar"
-hash = "4c93f829eb4859797896f618c8fd14cae8660a2d6de63dbb6bea981649c9f06a"
+hash = "4da4179a9b1429533e86bf1d4edf0f0a6769e9d3f7156044103118b14c83cae8"
 
 [[files]]
 file = "mods/hollin_ciencia-0.1.0.jar"
@@ -1778,15 +1778,15 @@ hash = "058e71276f1c8539344552dfe932eac2c62a967154294d6b0339b8fc8843e6ff"
 
 [[files]]
 file = "mods/hollin_facciones-0.1.0.jar"
-hash = "f78aa3569c48abf54946f9d90cf80854ecd18caafce546c39223683776dbe6d0"
+hash = "8827aab6c6db9025a7178aafb926c20dd311b20b132bffbf811c3f74555c06e0"
 
 [[files]]
 file = "mods/hollin_gente-0.1.0.jar"
-hash = "7167e69797200ce8b9da1ce6c40a57029aec4f9d0d2d742121e58d3aaeffc28c"
+hash = "a98081ca8b0ccaba47c1f5a712f5a107e9568e5014373271e4ef6164a46629f3"
 
 [[files]]
 file = "mods/hollin_lazos-0.1.0.jar"
-hash = "555a5817fc2257e5e8b5829fb52ec060256f508c22e8f1d30b0cc66b90c6c6b9"
+hash = "c2669820c6e3bd823cfdc9a2029319432290e4883c74bfa7f8cba1fbbf3c9f48"
 
 [[files]]
 file = "mods/hollin_metales-0.1.0.jar"

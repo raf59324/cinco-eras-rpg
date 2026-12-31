@@ -945,11 +945,11 @@
 	]
 	"quest.0C2D04F874DC826B.title": "Perdido en la mina"
 	"quest.0C476CEB9E4D54F2.quest_desc": [
-		"Con la vara se manda. Clic derecho en un vecino para elegirlo y otro clic donde queráis que trabaje. Al aire, sale el menú de órdenes."
+		"Con la vara se manda. Clic derecho en un vecino para elegirlo y otro clic donde queráis que trabaje. Al aire, sale el menú de órdenes. Si no sabéis por dónde anda, elegidle o llamadle desde la lista de la Lumbre."
 		""
 		"Para darle casa a alguien, elegidle y tocad su cama. Si ya era de otra persona, se la cambian. Sin nadie elegido, la vara os dice qué le falta a esa habitación."
 		""
-		"Agachándoos y con clic derecho en un cofre, ese cofre pasa a ser almacén: de ahí sacan lo que gastan y ahí dejan lo que traen. En el suelo, marcáis dos esquinas y sale una zona."
+		"Agachándoos y con clic derecho en un cofre, ese cofre pasa a ser almacén: de ahí sacan lo que gastan y ahí dejan lo que traen. También se dice en la pestaña que sale a la izquierda al abrirlo, y ahí podéis reservarlo para unas cosas y no otras. En el suelo, marcáis dos esquinas y sale una zona."
 	]
 	"quest.0C476CEB9E4D54F2.title": "La vara de capataz"
 	"quest.0C53DF4E475E4E7B.quest_desc": [
