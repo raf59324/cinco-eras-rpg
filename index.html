@@ -134,8 +134,13 @@ footer{margin-top:3rem;color:var(--suave);font-size:.95rem}
 <details><summary>Lo instalé con el ZIP de Discord y no tengo acceso directo</summary><p>Solo esta vez: descarga el <a href="CincoErasRPG.zip" download>instalador nuevo</a>, extráelo <b>encima de la misma carpeta</b>, acepta reemplazar los archivos y abre <b>INSTALAR</b>. No vuelve a bajar los mods que ya tienes.</p></details>
 
 <h2 id="novedades">Novedades</h2>
-<p class="fecha">Versión del 31/12/2026 a las 02:16</p>
+<p class="fecha">Versión del 31/12/2026 a las 09:51</p>
 <div class="cambios">
+<ul>
+<li><b>El hornero ya no coge y deja la misma patata sin parar.</b> Le pasaba si al horno le quedaba un poco de leña de la que ya no había en el almacén. Ahora gasta ese resto y sigue con la que haya; si no hay otra, hornea lo que dé y deja lo demás guardado (Parse)</li>
+<li><b>En «Rebaño» se ve cada animal,</b> no su huevo generador (Parse)</li>
+</ul>
+<details><summary>Versión del 31/12, de madrugada: lo que salió en la partida del 30</summary>
 <h3>⛏️ Minas y madera a vuestro gusto (Parse)</h3>
 <ul>
 <li><b>Pasillos rectos a medida:</b> en la ficha de quien mina, botón «Qué mina abrir». Ancho y alto hasta 5, largo hasta 64, con galerías o sin ellas. Señaladle con la vara la pared donde empieza, y va recto a esa altura. La mina con escalera sigue igual</li>
@@ -188,6 +193,7 @@ footer{margin-top:3rem;color:var(--suave);font-size:.95rem}
 <li><b>Lo que pongáis dentro de un túnel o un hueco de hechizo</b> se rompe a la primera; antes, el primer golpe no hacía nada</li>
 <li><b>Un fallo que podía tirar el servidor al entrar alguien,</b> según cómo coincidieran los mods al arrancar. Ha salido en el servidor de pruebas; en el vuestro, no</li>
 </ul>
+</details>
 <details><summary>Versión del 30/12 por la tarde: objetos redibujados y vuestro grupo en el minimapa</summary>
 <h3>🎨 Los objetos de nuestros mods, al estilo de Minecraft</h3>
 <ul>
@@ -238,42 +244,6 @@ footer{margin-top:3rem;color:var(--suave);font-size:.95rem}
 <li><b>Cartel rehecho al estilo del logo de Minecraft:</b> una era en cada letra y la torre en medio, todo con píxeles del mismo tamaño. Y un emblema redondo para la portada: los dos</li>
 <li><b>Retoque a las 12:30:</b> las letras «RPG» llevan su contorno negro completo, como las demás. Con esto, el cartel del menú queda aprobado</li>
 <li><b>El emblema redondo ya es el icono del pack:</b> en el launcher, en el acceso directo del escritorio, en la lista de servidores y en la guía</li>
-</ul>
-</details>
-<details><summary>Versión del 30/12, por la mañana: que vaya fluido con gente</summary>
-<h3>🚄 El servidor, con mucha gente</h3>
-<ul>
-<li><b>Seis jugadores explorando a la vez, cada uno por su lado: de 2 a 20 tics por segundo.</b> Antes el servidor se quedaba parado hasta 17 segundos; ahora el peor tirón es de un cuarto de segundo</li>
-<li><b>El terreno nuevo se genera aparte y nadie lo espera.</b> Si alguien vuela muy deprisa puede llegar al borde y tener que aguardar un momento, pero ya no para a los demás</li>
-<li><b>Llegar lejos ya no para a los demás:</b> un viaje largo costaba 14 segundos a todo el servidor; reaparecer, volar con élitros o galopar, algo menos. Y si llegan varios a la vez, tampoco: eran otros 11 segundos</li>
-<li><b>Portales por primera vez:</b> el del Nether, de 2,6 segundos a 0,1; el del Bosque del Crepúsculo, de 10 a menos de uno; el del Otro Lado, sin tirón. El personaje espera dentro del portal hasta que el otro lado está hecho</li>
-<li><b>Se acabó el parón de cada cinco minutos</b>, el de cuando se guardaba la partida</li>
-<li>Con diez en la misma zona, igual de fluido. Cómo se ha medido y qué se ha tocado, en Rendimiento</li>
-</ul>
-<h3>🗺️ Buscar cosas ya no congela a nadie</h3>
-<ul>
-<li><b>Abrir un cofre con mapa del tesoro podía parar el servidor 53 segundos.</b> Ahora el mapa sale al momento, «la tinta se está secando», y la cruz aparece sola en cuanto se sabe el sitio. Igual con los mapas del cartógrafo</li>
-<li><b>Los ojos de Cataclysm y los del End:</b> de 2 a 14 segundos de parón en cada tirada. Ahora el ojo tarda un poco en salir, y nadie más lo nota</li>
-<li><b>Preguntar por un rumor a un aventurero, o pedirle que os lleve a algún sitio:</b> hasta 4,5 segundos. Ahora hace memoria y contesta cuando lo sabe. Y los sitios, los rumbos y lo que dicen los compañeros, en español</li>
-<li><b>El rumor de las ruinas en las aldeas y <code>/locate</code></b>, también aparte</li>
-</ul>
-<h3>🔌 Si se va la luz</h3>
-<ul>
-<li><b>Quien os acompaña ya no puede perderse:</b> si el servidor se cae de viaje, vuelve a vuestro lado con lo que llevaba</li>
-<li><b>Lo que lleváis encima se guarda cada 45 segundos</b>, no cada cinco minutos. Los vecinos, cada minuto</li>
-<li><b>Una ciudad a medio levantar se termina donde iba.</b> Antes podía salir otra encima de la primera</li>
-</ul>
-<h3>🩹 Arreglos</h3>
-<ul>
-<li><b>Vuestra gente ya no se cura entera</b> al cambiar de mundo o al alejaros y volver</li>
-<li><b>Las bandas de renegados</b> ya no se dan por vencidas cuando os alejáis de su campamento</li>
-<li><b>Las ciudades de las potencias se acaban siempre</b>, aunque os vayáis mientras se construyen</li>
-<li><b>Una plataforma o una nave junto a agua o lava, al borde de lo explorado,</b> paraba el servidor cuatro segundos, y en un caso lo cerraba</li>
-<li>Los estandartes de campaña ya no se ponen a medias en terreno sin generar</li>
-</ul>
-<h3>🎨 El menú</h3>
-<ul>
-<li><b>Cartel nuevo, con el faro en medio</b>, hecho en 3D y con mucho más detalle</li>
 </ul>
 </details>
 
