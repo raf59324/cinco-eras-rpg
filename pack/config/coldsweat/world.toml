@@ -1,8 +1,0 @@
-# Solo lo que cambiamos; el resto lo rellena el propio mod.
-[Dimensions]
-	# El Nether, de serie +32 °F: sin equipo se aguantaba un minuto. Con -18, dos y medio hasta empezar a quemarse; con ropa, agua o una lámpara de almas, para lo que haga falta.
-	"Dimension Temperature Offsets" = [
-	    ["minecraft:the_nether", -18, "f"],
-	    ["minecraft:the_end", -5, "f"],
-	    ["twilightforest:twilight_forest_type", 10, "f"]
-	]

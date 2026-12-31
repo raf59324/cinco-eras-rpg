@@ -95,19 +95,6 @@ file = "config/c2me.toml"
 hash = "89ba9361518fa065d08c8d5eb365e86d688c6462338397906a50007e2b4e26b0"
 
 [[files]]
-file = "config/coldsweat/client.toml"
-hash = "ec647e2bec47c16213a015b7ea0bb1664073237ad895395b8a800fd257191ba2"
-preserve = true
-
-[[files]]
-file = "config/coldsweat/main.toml"
-hash = "60fc9d3c461626f262f98462bd06e420d44ccfbbc3017e29c46c754f3f7fad2d"
-
-[[files]]
-file = "config/coldsweat/world.toml"
-hash = "461e91c07ef5cdc9a0e3b462b30d1cb8255d9db486ca11e53e9b44940d557878"
-
-[[files]]
 file = "config/createnuclear-server.toml"
 hash = "3caf04ed5162576a59eacb14487f07a0b29defd6232d09c8ce336a26a2f39f60"
 
@@ -185,7 +172,7 @@ hash = "a719c582b8399f9ba56bb723d2c444c7686b47508159623436d8722b23852ec7"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/hollin_lazos.snbt"
-hash = "ab7bd79d3a08fc845682232f5351a72ccbe60e7c215fe42b7efabaffc270ae87"
+hash = "abaf939da4ec06765f3e870e44ce04b55434a3ad33a7060a8e74300ab59f1cf2"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/hollin_ojos.snbt"
@@ -193,7 +180,7 @@ hash = "2070bc6fd9ca8b37d2c10b5f50567d82f4ae327f8f9de17cbe3ee6656b71de78"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/hollin_piedra.snbt"
-hash = "f11669f29941f3ca82302b364ed603aa90f89c24f598d01bc13b814a28a6e7c6"
+hash = "2663f32a4fd29aa27c31ac7260eb7f8b9593d96f0c13af38dd52e8c657b66f40"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/hollin_pueblo.snbt"
@@ -217,11 +204,11 @@ hash = "9d9fec6f1acd9ff42e343fc735e53315e6d1c3a35cad0b798af6a28c550ebe8c"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us.snbt"
-hash = "e9a033a0121a907b78995a1582fa43fd996081f2e16e20338e6e1582b6cdf06f"
+hash = "966d0529b028c81db81090442a797af724a7326d4a1ab0a5599f70a28fd9bc3c"
 
 [[files]]
 file = "config/ftbquests/quests/lang/es_es.snbt"
-hash = "e9a033a0121a907b78995a1582fa43fd996081f2e16e20338e6e1582b6cdf06f"
+hash = "966d0529b028c81db81090442a797af724a7326d4a1ab0a5599f70a28fd9bc3c"
 
 [[files]]
 file = "config/graveyard/graveyard.json5"
@@ -245,6 +232,10 @@ file = "config/rpg_series/loot_scrolls_v2.json"
 hash = "905bafd78e49744ff87cff5b1629f8b98f83a858c0580dc980aeedc6ca3e53e7"
 
 [[files]]
+file = "config/simplybows/config.toml"
+hash = "e3835b74842104d7ca87d3962159268ee2413f501c6d317dcf596eaa3a1f10e6"
+
+[[files]]
 file = "config/smog-common.toml"
 hash = "7e3ba44ae8ba5caacc7bb16ebb1a42830ae93f3946346e13b02e19d2fd078ab2"
 
@@ -254,7 +245,7 @@ hash = "cf450d3cb3107f703e92f9bbb9bdc3de03433168ebb6f267f26f4dcef7eb95cf"
 
 [[files]]
 file = "config/twilightforest-common.toml"
-hash = "4b86fece6ace5edd494071a7e93ea4336c30c59a7c4a5e71a349314e874b76ff"
+hash = "13727bf53738f7b03e5649890ab04dde19af2eea2a06b6905ea76c5c1c205841"
 
 [[files]]
 file = "config/xaero/minimap/profiles/default.cfg"
@@ -733,6 +724,10 @@ file = "kubejs/assets/sereneseasons/lang/es_es.json"
 hash = "a881257ee2bc9bb887a2a395d3941ceede06ff0f284b031eaf1ae3e3b540f76d"
 
 [[files]]
+file = "kubejs/assets/simplybows/lang/es_es.json"
+hash = "cc259b8a14f8ce4088b2344a91a084708e2ce394af63f09a1359fdce107f1bf5"
+
+[[files]]
 file = "kubejs/assets/simplyswords/lang/es_es.json"
 hash = "835bc3b7935a3b9c3cd204d9044822af759b0e05292d906d854a05659e585b96"
 
@@ -791,6 +786,10 @@ hash = "c5f037425ff148bdac010b534492666bf2ca6bb3b03814312a92061ede6a1ca6"
 [[files]]
 file = "kubejs/assets/tfmg/lang/es_es.json"
 hash = "22cab560f0d250d78d1df1b50635debd67931402d5741a3a314724261fe02059"
+
+[[files]]
+file = "kubejs/assets/trashslot/lang/es_es.json"
+hash = "5ebc5a9d8d3fe68d9468e6ce0a1027d6d23dcc560482983fe1c1b2634d003661"
 
 [[files]]
 file = "kubejs/assets/twigs/lang/es_es.json"
@@ -1422,11 +1421,6 @@ hash = "caf5c2836f6df2bcbc2533fe402246bbf37a5a462a6f5a872a9e2e419e22dfce"
 metafile = true
 
 [[files]]
-file = "mods/cold-sweat.pw.toml"
-hash = "fc2913e3ebca5ebfa90e44af933c1a28499202638214e54ef039872413d8f9b1"
-metafile = true
-
-[[files]]
 file = "mods/colorwheel.pw.toml"
 hash = "fe7b10cb741f92fac2bf7cdb1692bb02380d951cd7bdb543e6a9951bd813b9f0"
 metafile = true
@@ -1489,11 +1483,6 @@ metafile = true
 [[files]]
 file = "mods/create-central-kitchen.pw.toml"
 hash = "57f13f8af4e3e76b5966bd9376971040ee8ec32e2603f92764c0e9425e38ac0c"
-metafile = true
-
-[[files]]
-file = "mods/create-cold-sweat.pw.toml"
-hash = "397f4a853d238d4a8ac166d9e861fd56699850075d0c935942eff88f3681a84d"
 metafile = true
 
 [[files]]
@@ -1758,7 +1747,7 @@ metafile = true
 
 [[files]]
 file = "mods/hollin-0.1.0.jar"
-hash = "b1665693903c90ef35baa1b3e21cc41fb398b4a209f42830da44b70961326352"
+hash = "9da349b8c741a5147126c38db169dc86632657762448b2633b367e60e80a223a"
 
 [[files]]
 file = "mods/hollin_arcano-0.1.0.jar"
@@ -1778,15 +1767,15 @@ hash = "058e71276f1c8539344552dfe932eac2c62a967154294d6b0339b8fc8843e6ff"
 
 [[files]]
 file = "mods/hollin_facciones-0.1.0.jar"
-hash = "2a54d475f3c1d43adcc827731360c1e25eba2d04107661545d692d62b2854324"
+hash = "f80a1bb1407d7c7a0e994559534e7d700d3b2eea67f76de2ab70b897d9785368"
 
 [[files]]
 file = "mods/hollin_gente-0.1.0.jar"
-hash = "b76b662cd0599b7a88a98c08c66a1f2124e61b320b99eb8232b540ee7a8164fb"
+hash = "d61592cdd52a0463c789156ee8f3fe10e26988b1ad05d47affda7b678b3654f5"
 
 [[files]]
 file = "mods/hollin_lazos-0.1.0.jar"
-hash = "c2669820c6e3bd823cfdc9a2029319432290e4883c74bfa7f8cba1fbbf3c9f48"
+hash = "6ed50d540facc2af04f1ca1d6b43875bb5c442479e482b1d1d4bcea95743c3f4"
 
 [[files]]
 file = "mods/hollin_metales-0.1.0.jar"
@@ -1802,7 +1791,7 @@ hash = "b1f04ab9090b2771d0b0c24b59118ab034a61d893a5d5e94858232e01a872d1f"
 
 [[files]]
 file = "mods/hollin_taberna-0.1.0.jar"
-hash = "d3c3b2f74b1045a5fba385fd861af0752e0431b8c1e6521ca4553af6438977b9"
+hash = "bb07ec49496911263d476284969102aa572a49088680b1890ad9912bf0d77352"
 
 [[files]]
 file = "mods/illager-invasion.pw.toml"
@@ -2195,6 +2184,11 @@ hash = "eff4662e471ebad11a4c05ed707391c7135dffe9899bf9facf4b30b600e37fb3"
 metafile = true
 
 [[files]]
+file = "mods/simply-bows.pw.toml"
+hash = "91d80881ea32be7e113ca983d8a499bc3afa569a03ec68a99bf001f2721a647a"
+metafile = true
+
+[[files]]
 file = "mods/simply-swords.pw.toml"
 hash = "badd1107da04f672006764445118d25c3c4dcbb1a0568ae62222f5c3a38cb643"
 metafile = true
@@ -2317,6 +2311,11 @@ metafile = true
 [[files]]
 file = "mods/towns-and-towers.pw.toml"
 hash = "9c21d6e941a36f2cca6b89f658136702802e3c9d2ec431e13cb167d7501261c5"
+metafile = true
+
+[[files]]
+file = "mods/trashslot.pw.toml"
+hash = "c1e0c805d5ccd49535a6820aa8a2461a516437f90312fcadd393f928e3ce7bf2"
 metafile = true
 
 [[files]]

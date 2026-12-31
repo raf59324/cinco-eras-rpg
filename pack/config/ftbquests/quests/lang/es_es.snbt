@@ -227,7 +227,7 @@
 	]
 	"quest.028F77994DD24640.title": "Mecanismo de precisión"
 	"quest.029B40B37896EECA.quest_desc": [
-		"El último hechizo de cada libro. Pide nivel 48, treinta niveles, treinta de lapislázuli y la mesa rodeada de estanterías."
+		"El último hechizo de cada libro. Pide nivel 48, treinta niveles, treinta de lapislázuli y la mesa rodeada de 18 librerías."
 		""
 		"Gasta entre 8 y 12 runas, flechas o cargas y tarda más de tres minutos en volver. Nada la baja de dos."
 	]
@@ -287,7 +287,7 @@
 	]
 	"quest.03057BA4DE00E8EF.title": "Con piedras"
 	"quest.0329F4EF11DF4BC5.quest_desc": [
-		"El remate del &6Vapor&r. Duerme en la nieve y parece una loma con pelo. Llevad ropa de abrigo."
+		"El remate del &6Vapor&r. Duerme en la nieve y parece una loma con pelo. Pisad lejos si no venís a por él."
 		""
 		"Guarda el &6cristal del Devastador&r, el del &cBerserker&r y el &bCazador de la Tundra&r, y el &bojo frío&r. Su cristal de hielo se transforma en la &bPiedra de Permafrost&r."
 	]
@@ -380,6 +380,12 @@
 		"Una tolva debajo recoge el premio y un comparador avisa al llenarse. Con dos encargos completos, la aldea gana guardia y paga mejor."
 	]
 	"quest.03F1C6A97DA349B9.title": "La línea regular"
+	"quest.0423E9330D91954E.quest_desc": [
+		"Aquí despierta una espada única. Tiene ocho huecos: cada tablilla le sube un nivel, y con él, su poder."
+		""
+		"Las que sueltan los jefes de asedio ya vienen a nivel cuatro."
+	]
+	"quest.0423E9330D91954E.title": "La Forja rúnica"
 	"quest.042B4EBBE26A7B1E.quest_desc": [
 		"Todo lo que sale en la pestaña creativa &6Cinco Eras RPG&r es nuestro: el Gran Proyecto, las facciones, los asedios, las torretas, la clase Ingeniero y los metales."
 		""
@@ -439,7 +445,7 @@
 	]
 	"quest.04F3260558783204.title": "Más allá"
 	"quest.04F7058C8E6CBD24.quest_desc": [
-		"Fortalezas del Nether: en los torreones y al lado de los altares. Agua no, pero ropa fresca sí."
+		"Fortalezas del Nether: en los torreones y al lado de los altares."
 	]
 	"quest.04F7058C8E6CBD24.title": "Abajo también miran"
 	"quest.04F94816C0977348.quest_desc": [
@@ -457,13 +463,21 @@
 	]
 	"quest.052FC7EDFF97957B.title": "¡Patata!"
 	"quest.053F1DBD3C4878C2.quest_desc": [
-		"Desde el Acero, si el humo dobla lo que aguanta la zona, alguien con nombre abre el asedio. Vencedlo y una pieza de su equipo es vuestra."
+		"Desde el Acero, si el humo dobla lo que aguanta la zona, alguien con nombre abre el asedio. Vencedlo y una pieza de su armadura es vuestra."
+		""
+		"En la última era, algunos traen un arma única. Casi nunca la sueltan."
 	]
 	"quest.053F1DBD3C4878C2.title": "Quien manda ahí"
 	"quest.05875F58E53D090E.quest_desc": [
 		"En lo más hondo de las ruinas enanas, en los cofres buenos. Y dicen que, a quien encanta mucho, un día le aparece en la mochila."
 	]
 	"quest.05875F58E53D090E.title": "No se deja leer"
+	"quest.05A7780A71BE98CD.quest_desc": [
+		"Las mejoras sí se fabrican. La cuerda se baña en experiencia líquida con un surtidor, y el armazón sale del ensamblador mecánico. Se ponen en el yunque, cinco por arco como mucho."
+		""
+		"Una runa le cambia el poder entero: dolor, gracia, botín o caos. Se graba en el altar de runas, sobre una tablilla rúnica."
+	]
+	"quest.05A7780A71BE98CD.title": "Ponerlo a punto"
 	"quest.05A96A9C317D6AFF.quest_desc": [
 		"La capa del vapor: ocho columnas, que levantan el primer cuerpo de la torre y su pasarela, y cuatro calderas con sus tubos. Llevan muchas chapas: que las haga la prensa sola."
 	]
@@ -601,7 +615,7 @@
 	]
 	"quest.07D7F3ED78A2F03D.title": "Arqueros"
 	"quest.07F78FA017D1D1E6.quest_desc": [
-		"Iglús con sótano y cabañas de escarchadores, en la nieve. Abrigaos."
+		"Iglús con sótano y cabañas de escarchadores, en la nieve."
 	]
 	"quest.07F78FA017D1D1E6.title": "Mirada helada"
 	"quest.07F79AF619C5C44A.quest_desc": [
@@ -677,7 +691,7 @@
 	]
 	"quest.08D7E84431B24070.title": "Cosecha propia"
 	"quest.08E5362C18CA95D5.quest_desc": [
-		"Torres enanas, solo en tierras frías. Llevad abrigo."
+		"Torres enanas, solo en tierras frías."
 	]
 	"quest.08E5362C18CA95D5.title": "Vigías"
 	"quest.08E745BC450F116C.quest_desc": [
@@ -827,7 +841,7 @@
 		""
 		"Clic derecho en el núcleo, o al lado, con una pieza en la mano y se pone sola en su sitio. Con una pieza en la mano, o agachados al lado, se ven las siluetas de lo que falta; en rojo, donde algo estorba. Dejadle un llano de 21 × 21 y el cielo libre: acabará siendo una torre de 44 de alto."
 		""
-		"Cuando esté completo lo encendéis &ovosotros&r, cuando queráis. Vendrán a apagarlo. Si perdéis, ni lo donado ni las piezas se pierden."
+		"Con todo donado y puesto empieza sola una cuenta de media hora para prepararos, y al acabar vienen a apagarlo. Con prisa, &6Que vengan ya&r. Solo corre con alguien vuestro conectado, y se para si falta una pieza. Si perdéis, ni lo donado ni las piezas se pierden."
 		""
 		"Si le pegan se agrieta, y si cae se queda averiado. Clic derecho con cobre, hierro, latón o acero para arreglarlo; solo también se recupera, pero despacio."
 		""
@@ -846,12 +860,6 @@
 		"Desde el Acero, los más grandes vienen forrados de planchas. A golpes se tarda; de un cañonazo, no."
 	]
 	"quest.0B33E859FDAD9DF3.title": "Abrelatas"
-	"quest.0B3590EBE8332DCB.quest_desc": [
-		"En casa el clima no molesta; al viajar, sí. En la nieve, cuero y un fuego cerca. En el desierto, sombra. Si se os pone la pantalla rara, es eso."
-		""
-		"En el Nether tenéis unos &6dos minutos y medio&r antes de empezar a quemaros. Un odre lleno de agua, usado encima, alarga la visita. Y en la mesa de costura se forra la ropa para aguantar más."
-	]
-	"quest.0B3590EBE8332DCB.title": "Frío y calor"
 	"quest.0B3D8EE777BBFB9E.quest_desc": [
 		"Potencia en poco sitio. Se montan a mano: poned el bloque, mirad con las gafas qué pieza pide y metedla con clic derecho; el eje también. Cada cilindro quema lo que diga su receta. Arrancan con una señal de redstone y solo ensucian mientras giran. Una sirena pasada por una antorcha de redstone los para sola en cuanto el cielo se carga."
 	]
@@ -1012,6 +1020,12 @@
 		"A las máquinas les sienta fatal. El Regente es una máquina."
 	]
 	"quest.0D09BE5776AD68E8.title": "Manual del rayo"
+	"quest.0D1B136D051C958C.quest_desc": [
+		"Hay siete y cada uno tiene su poder: flores que curan, abejas, un muro de hielo, un temblor de tierra… Aparecen en los cofres de cualquier ruina, muy de vez en cuando, y nadie sabe en cuál."
+		""
+		"Para un arquero son arcos de verdad: valen con sus habilidades."
+	]
+	"quest.0D1B136D051C958C.title": "Un arco con nombre"
 	"quest.0D6945D33F2DCF5E.quest_desc": [
 		"Tongbi vive en un monasterio de montaña y no tiene ganas de pelea: os propone subir saltando por sus pilares."
 		""
@@ -1206,6 +1220,8 @@
 	"quest.0FB97AFD83AFBDB9.title": "Mudanza de criaderos"
 	"quest.0FE7B434726A4807.quest_desc": [
 		"Aquí se eligen los libros de clase: ponéis un libro, lapislázuli y escogéis. No es para siempre: podéis llevar otro libro cuando queráis."
+		""
+		"Si un hechizo sale con letras raras, a la mesa le faltan librerías: van a dos bloques, con aire en medio. Con 4 se vinculan los de nivel 16; con 7, los de 20; con 10, los de 24; con 14, los de 30; con 18, todos."
 		""
 		"Combinaciones que funcionan: uno que aguante, uno que cure y dos que peguen."
 	]

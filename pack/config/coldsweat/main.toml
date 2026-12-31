@@ -1,9 +1,0 @@
-# Solo lo que cambiamos; el resto lo rellena el propio mod.
-# La idea: el clima importa al viajar (desierto, nieve, Nether), no en la puerta de casa.
-# De serie, una noche de invierno sin abrigo mataba en minuto y medio, y a mediodía de verano daba una insolación en la pradera.
-[Difficulty]
-	"Minimum Habitable Temperature" = 0.1
-	"Maximum Habitable Temperature" = 1.85
-	"Rate Multiplier" = 0.5
-	"Temperature Damage" = 1.0
-	"Temperature Hurt Interval" = 60

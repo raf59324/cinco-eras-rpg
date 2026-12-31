@@ -40,20 +40,6 @@
 			]
 		}
 		{
-			id: "0B3590EBE8332DCB"
-			x: 2.00d
-			y: -3.50d
-			icon: { count: 1, id: "minecraft:leather_chestplate" }
-			dependencies: ["0C53DF4E475E4E7B"]
-			tasks: [
-				{ id: "04AFBF2AC484CC18", type: "checkmark" }
-			]
-			rewards: [
-				{ id: "0EAFEC0CC247C3B3", type: "item", item: { count: 1, id: "minecraft:leather" }, count: 8 }
-				{ id: "0D7FE631E83FA2C1", type: "item", item: { count: 1, id: "cold_sweat:waterskin" }, count: 2 }
-			]
-		}
-		{
 			id: "00D1E82EAE05F74C"
 			x: 2.00d
 			y: 0.00d

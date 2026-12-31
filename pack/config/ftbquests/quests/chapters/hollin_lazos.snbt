@@ -146,6 +146,47 @@
 			]
 		}
 		{
+			id: "0423E9330D91954E"
+			x: 6.00d
+			y: 5.00d
+			icon: { count: 1, id: "simplyswords:runic_forge" }
+			dependencies: ["0DE35D2736920492"]
+			tasks: [
+				{ id: "0FC9A8B51207D92F", type: "item", item: { count: 1, id: "simplyswords:runic_forge" } }
+			]
+			rewards: [
+				{ id: "04D50FB3066DA747", type: "item", item: { count: 1, id: "simplyswords:runic_tablet" }, count: 2 }
+				{ id: "058312F9A6046E70", type: "xp_levels", xp_levels: 3 }
+			]
+		}
+		{
+			id: "0D1B136D051C958C"
+			x: 6.00d
+			y: 3.00d
+			icon: { count: 1, id: "simplybows:vine_bow/vine_bow" }
+			tasks: [
+				{ id: "08CB6CBB26E78418", type: "checkmark" }
+			]
+			rewards: [
+				{ id: "09316B39777A2A53", type: "item", item: { count: 1, id: "minecraft:spectral_arrow" }, count: 16 }
+				{ id: "04A5BB3DE7EC5019", type: "xp_levels", xp_levels: 5 }
+			]
+		}
+		{
+			id: "05A7780A71BE98CD"
+			x: 8.00d
+			y: 3.00d
+			icon: { count: 1, id: "simplybows:upgrades/enchanted_bow_string" }
+			dependencies: ["0D1B136D051C958C"]
+			tasks: [
+				{ id: "0FBB0228D8A52F15", type: "item", item: { count: 1, id: "simplybows:upgrades/enchanted_bow_string" } }
+				{ id: "03E3948D741A9C4E", type: "item", item: { count: 1, id: "simplybows:upgrades/reinforced_bow_frame" } }
+			]
+			rewards: [
+				{ id: "01E384623AB49DA5", type: "xp_levels", xp_levels: 5 }
+			]
+		}
+		{
 			id: "06395643B549C409"
 			x: 4.00d
 			y: 3.00d
