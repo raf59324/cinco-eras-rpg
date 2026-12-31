@@ -1,4 +1,4 @@
-31/12/2026 a las 14:10
+31/12/2026 a las 14:56
 93654b76f282dcd88ecbf5fb56a8ef4be2f42544440571ab9fcb7cb581ff7c46  cliente/actualizar.ps1
 a4da3ef7e064d20fad094ee6610cefa09bdf45b1b144d0e6b9e34bef89e08eca  cliente/instalar.ps1
 b148440d6f84b83715e716ad9f159a6f1d498f88cb3135b2eba7703ef8224751  docs/img/icono.ico
@@ -70,7 +70,7 @@ cf450d3cb3107f703e92f9bbb9bdc3de03433168ebb6f267f26f4dcef7eb95cf  pack/config/su
 1d97f412e0217461f29e62ccfe84efaab486cfddb117a7bc42a64ae2679bac3d  pack/config/xaero/minimap/profiles/default.cfg
 4d9cbe6799fb5dbcd97227b3d67627d49407b18aee4356e2464abe6e3b70bbd6  pack/config/xaero/minimap/server_profiles/default.cfg
 b8a95695aa872e91baee0e58bb2dc6169fba35b178848b1f0ce698560c2de2e4  pack/config/xaero/world-map/server_profiles/default.cfg
-30d08a9a2702230d673b103d8a3e6a88d5b1816ed2c1aeaf55cf4966f0c46cd1  pack/index.toml
+7fa95413d209684525049c49ff38a025d9621d7f075f7fdfa15277a0dc7f2640  pack/index.toml
 979ac9d5b9805ba98f230fc0a68a89a1eff5e96d944ffeef32310ec394094195  pack/kubejs/assets/additional_rpg_jewelry/lang/es_es.json
 18326590934f70f2d792fb88f03a227479f5f11f142b1e89e2104ba6c6609a6d  pack/kubejs/assets/aeronautics/lang/es_es.json
 410347d7669aa85d412c127decbbc15c56deca00dfe073f3dbe064598c18d6e2  pack/kubejs/assets/aeroworks/lang/es_es.json
@@ -419,11 +419,11 @@ abae13676f6cddc0758f4cec2269a5814474eeb1c56247d2fadbb56d6a0eb975  pack/mods/glit
 18f5133fbf1546595f34ab7faf08baa90da154ddbf15c182187e2eaedaf11cf1  pack/mods/handcrafted.pw.toml
 b1665693903c90ef35baa1b3e21cc41fb398b4a209f42830da44b70961326352  pack/mods/hollin-0.1.0.jar
 ee5e7954427f0e70448102751b1bf8ef2a63267133d4e5fa3622f037025c0b1e  pack/mods/hollin_arcano-0.1.0.jar
-4da4179a9b1429533e86bf1d4edf0f0a6769e9d3f7156044103118b14c83cae8  pack/mods/hollin_asedio-0.1.0.jar
+8c5d6429a4085de77a47b9a692eb982707932a2407238a8f56a190285cc86bdc  pack/mods/hollin_asedio-0.1.0.jar
 f7e83e74296fd987a7af62bbba1ce70c2ee1f7fbe5c95e0fa6740f77378e1796  pack/mods/hollin_ciencia-0.1.0.jar
 058e71276f1c8539344552dfe932eac2c62a967154294d6b0339b8fc8843e6ff  pack/mods/hollin_compania-0.1.0.jar
-8827aab6c6db9025a7178aafb926c20dd311b20b132bffbf811c3f74555c06e0  pack/mods/hollin_facciones-0.1.0.jar
-a98081ca8b0ccaba47c1f5a712f5a107e9568e5014373271e4ef6164a46629f3  pack/mods/hollin_gente-0.1.0.jar
+2a54d475f3c1d43adcc827731360c1e25eba2d04107661545d692d62b2854324  pack/mods/hollin_facciones-0.1.0.jar
+b76b662cd0599b7a88a98c08c66a1f2124e61b320b99eb8232b540ee7a8164fb  pack/mods/hollin_gente-0.1.0.jar
 c2669820c6e3bd823cfdc9a2029319432290e4883c74bfa7f8cba1fbbf3c9f48  pack/mods/hollin_lazos-0.1.0.jar
 96c56470786e62b7e6f552a3e4df2f771366f30311a9c65f524eca7f252c150b  pack/mods/hollin_metales-0.1.0.jar
 2a5830b5948dab223cf273705d1be96b0ecfeecf69ee7e6756d7405a1fa65b06  pack/mods/hollin_ruinas-0.1.0.jar
@@ -553,7 +553,7 @@ d93be4bfad8c1f5206f144f8a021d76da677e597d4424cfed501f3926de8b6b5  pack/mods/yung
 f51b59b63973e618d745e18583ccbf9dad1626aa9f59a13eabb8609e98e292c9  pack/mods/yungs-better-witch-huts.pw.toml
 1147c326d9d98c0bcea22cabcabd307c84b7dda42f9dd39cb74c58786e1ed16e  pack/mods/yungs-bridges.pw.toml
 134736efdd44e379b0db26e12f99d22bf2ea2506d13693fd31794aa86b784614  pack/mods/zfastnoise.pw.toml
-ae6b7034f3886910720ba3f92900f0b337576efef75997dad28851bcdc2a4044  pack/pack.toml
+0d0dce43e320334873685f489dca4796532314096a7bec57e8e811f809b2d762  pack/pack.toml
 c5590bf9d3b22b948752841931bc9844105cea4aa9d8eb57a46f5938becd1b1f  pack/shaderpacks/complementary-reimagined.pw.toml
 132528eb38009ce6a177e5010b9ceb2f1ee9171f683004ae3e4997d015a4665f  pack/shaderpacks/complementary-unbound.pw.toml
 a8fbb24dc604278e97f4688e82d3d91a318b98efc08d5dbfcbcbcab6443d116c  server/packwiz-installer-bootstrap.jar
