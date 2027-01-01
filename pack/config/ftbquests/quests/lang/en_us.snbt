@@ -563,9 +563,9 @@
 	]
 	"quest.073707F933FED31C.title": "Ocho trofeos"
 	"quest.07410964EB90BAE3.quest_desc": [
-		"Poner una Lumbre funda vuestra facción y reclama el terreno. Nadie de otra facción podrá romper, construir ni abrir cofres en él."
+		"Poner el Gran Proyecto funda vuestra facción y reclama el terreno; cada Lumbre, después, añade una aldea. Nadie de otra facción podrá romper, construir ni abrir cofres en él."
 		""
-		"Con el botón «Facción» de la Lumbre, o con &o/faccion&r, se invita a gente y se eligen nombre y color. Con la vara en la mano se ve la frontera."
+		"Con el botón «Facción» del pueblo, o con &o/faccion&r, se invita a gente y se eligen nombre y color. Con la vara en la mano se ve la frontera."
 		""
 		"Mientras juguéis todos en la misma, no notaréis nada de esto."
 	]
@@ -641,7 +641,7 @@
 		""
 		"Ahora el mundo vuelve a repartirse. Hay potencias que ya levantan murallas y dos que nunca dejaron de avanzar. Os toca a vosotros: fundar la vuestra y llegar de la piedra a la IA."
 		""
-		"Guardad los tres fragmentos de amatista: uno es para fabricar el Gran Proyecto y los otros dos, para la mesa donde se elige clase."
+		"Guardad los dos fragmentos de amatista: son para la mesa donde se elige clase. Si los gastáis, buscad una geoda: aunque no tenga cristales crecidos, picad sus bloques de amatista, poned uno en una &6tabla de picar&r y dadle clic derecho con un pico. Salen cuatro fragmentos por bloque."
 	]
 	"quest.084D06B342B39B62.title": "El cielo de antes"
 	"quest.085165E5200FB217.quest_desc": [
@@ -791,7 +791,7 @@
 	"quest.0A47DB57626EDB16.quest_desc": [
 		"Las facciones grandes son siempre de personas. Si el servidor crece, podéis aliaros o retaros, pero nada empieza si la otra parte no acepta."
 		""
-		"Un pueblo se gana aguantando junto a su Lumbre sin que nadie la defienda. Los cofres no se tocan ni en guerra: perder no es perderlo todo."
+		"Un pueblo se gana aguantando junto a su Lumbre (o a su Gran Proyecto) sin que nadie la defienda. Los cofres no se tocan ni en guerra: perder no es perderlo todo."
 	]
 	"quest.0A47DB57626EDB16.title": "Si llega más gente"
 	"quest.0A691C41B58086E8.quest_desc": [
@@ -833,13 +833,11 @@
 	]
 	"quest.0AF582A26EE3F038.title": "Una cuadrilla de torretas"
 	"quest.0B19B3D0CB5A3B78.quest_desc": [
-		"Es el corazón de vuestra capital y marca la era de la facción. Fabricadlo y ponedlo dentro de un asentamiento vuestro, donde lo queráis defender. Clic derecho para ver qué pide."
-		""
-		"Lleva un fragmento de &damatista&r. Si gastasteis los del principio, buscad una geoda: aunque no tenga cristales crecidos, picad sus bloques de amatista, poned uno en una &6tabla de picar&r y dadle clic derecho con un pico. Salen cuatro fragmentos por bloque."
+		"Al ponerlo se funda vuestra facción, y a su alrededor nace la capital. También marca la era. Hay uno por facción, así que elegid bien el sitio: donde queráis vivir y podáis defenderlo. Clic derecho para ver qué pide; en la pestaña &6Pueblo&r está vuestra gente."
 		""
 		"Cada era pide dos cosas. &6Donar&r: materiales de cada oficio (mina, fábrica, cocina, combate y magia) que se meten dentro. Y &6colocar alrededor&r: piezas que fabricáis y que lo van haciendo más grande."
 		""
-		"Clic derecho en el núcleo, o al lado, con una pieza en la mano y se pone sola en su sitio. Con una pieza en la mano, o agachados al lado, se ven las siluetas de lo que falta; en rojo, donde algo estorba. Dejadle un llano de 21 × 21 y el cielo libre: acabará siendo una torre de 44 de alto."
+		"Clic derecho en el núcleo, o al lado, con una pieza en la mano y se pone sola en su sitio. Con una pieza en la mano, o agachados al lado, se ven las siluetas de lo que falta; en rojo, donde algo estorba. Si en el pueblo hay un constructor, entregad dentro todas las piezas que faltan y tocad &6Empezar obra&r: la levanta él. Dejadle un llano de 21 × 21 y el cielo libre: acabará siendo una torre de 44 de alto."
 		""
 		"Con todo donado y puesto empieza sola una cuenta de media hora para prepararos, y al acabar vienen a apagarlo. Con prisa, &6Que vengan ya&r. Solo corre con alguien vuestro conectado, y se para si falta una pieza. Si perdéis, ni lo donado ni las piezas se pierden."
 		""
@@ -929,7 +927,7 @@
 	]
 	"quest.0C0353CDF980E26E.title": "La veta madre"
 	"quest.0C07C3FA3F7B0345.quest_desc": [
-		"Quien muere deja un candil donde cayó. Id a por él: en la Lumbre, con dos ascuas vivas o diez niveles, esa persona vuelve con lo que sabía."
+		"Quien muere deja un candil donde cayó. Id a por él: en la Lumbre o en el Gran Proyecto, con dos ascuas vivas o diez niveles, esa persona vuelve con lo que sabía."
 		""
 		"Las ascuas salen de los asedios. También podéis dejarlo estar y buscar a otra persona. A veces sale más barato, y no por eso cuesta menos."
 	]
@@ -1179,15 +1177,15 @@
 	]
 	"quest.0F6B532FFC53B519.title": "Tres cabezas, un ojo"
 	"quest.0F71C42E32DF2375.quest_desc": [
-		"Con esto empieza un pueblo. Ponedla donde queráis vivir: el terreno de alrededor pasa a ser vuestro y crece con la gente."
+		"Vuestra capital es la del Gran Proyecto, y su territorio llega el doble de lejos que el de una aldea de su nivel. Para tener más aldeas, poned una Lumbre en cada sitio: el terreno de alrededor pasa a ser vuestro y crece con la gente."
 		""
 		"Cada vecino necesita &lsu casa&r: una habitación cerrada con cama, puerta, luz y algún mueble, y una persona en cada una. Vale de mueble un cofre, un horno, una mesa de trabajo o una estantería. La choza del menú de obras ya cumple."
 		""
-		"&6Primero la casa y luego la persona.&r Quien llega y no tiene una libre se queda esperando junto a la Lumbre, sin trabajar; mientras tanto podéis llevárosla otra vez. Con la vara, tocad una cama sin nadie elegido y os dirá si esa habitación vale o qué le falta."
+		"&6Primero la casa y luego la persona.&r Quien llega y no tiene una libre se queda esperando en la plaza, sin trabajar; mientras tanto podéis llevárosla otra vez. Con la vara, tocad una cama sin nadie elegido y os dirá si esa habitación vale o qué le falta."
 		""
 		"Un fuego encendido se ve de lejos. Con una casa libre, alguien vendrá hacia él… y lo cogerán por el camino. El chat os dirá dónde está."
 		""
-		"Clic derecho en la Lumbre para verlo todo: quién vive, qué hace, qué falta."
+		"Clic derecho en la Lumbre, o en el Gran Proyecto si es la capital, para verlo todo: quién vive, qué hace, qué falta."
 	]
 	"quest.0F71C42E32DF2375.title": "Encender la Lumbre"
 	"quest.0F89059A23E1F7AF.quest_desc": [

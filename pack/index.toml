@@ -164,7 +164,7 @@ hash = "babcb9b6243c8e655d4ee7154a2263aa5dcb19dfbd003a353789e28e2c522bdc"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/hollin_inicio.snbt"
-hash = "e468ca15ba1f124398440ab3e25eb81e1d33cbf420ed9d9b4c365f7237b4c329"
+hash = "0aa1df75170a9f2258a3013ff28185421de0bc039207fe0b310aeb64b182131b"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/hollin_jefes.snbt"
@@ -204,11 +204,11 @@ hash = "9d9fec6f1acd9ff42e343fc735e53315e6d1c3a35cad0b798af6a28c550ebe8c"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us.snbt"
-hash = "966d0529b028c81db81090442a797af724a7326d4a1ab0a5599f70a28fd9bc3c"
+hash = "91a19b7f64950907a52ded87c4779fe887e388dd651b0b8ebdc0d12354cbcf9a"
 
 [[files]]
 file = "config/ftbquests/quests/lang/es_es.snbt"
-hash = "966d0529b028c81db81090442a797af724a7326d4a1ab0a5599f70a28fd9bc3c"
+hash = "91a19b7f64950907a52ded87c4779fe887e388dd651b0b8ebdc0d12354cbcf9a"
 
 [[files]]
 file = "config/graveyard/graveyard.json5"
@@ -718,10 +718,6 @@ hash = "adfed4054ea61d4fe9bc4d5a2c2536f60d801607d7197d3372e11dc7d499dd65"
 [[files]]
 file = "kubejs/assets/reeses-sodium-options/lang/es_es.json"
 hash = "c9f4ae5387f9e6edae9047ede98e57f51c519a17c891292008cbf134dc7ca774"
-
-[[files]]
-file = "kubejs/assets/sereneseasons/lang/es_es.json"
-hash = "a881257ee2bc9bb887a2a395d3941ceede06ff0f284b031eaf1ae3e3b540f76d"
 
 [[files]]
 file = "kubejs/assets/simplybows/lang/es_es.json"
@@ -1736,18 +1732,13 @@ hash = "2a06edbe9062e09aff79f8ba934683d53fd86d31dbb10670a74de661f480c7e3"
 metafile = true
 
 [[files]]
-file = "mods/glitchcore.pw.toml"
-hash = "abae13676f6cddc0758f4cec2269a5814474eeb1c56247d2fadbb56d6a0eb975"
-metafile = true
-
-[[files]]
 file = "mods/handcrafted.pw.toml"
 hash = "18f5133fbf1546595f34ab7faf08baa90da154ddbf15c182187e2eaedaf11cf1"
 metafile = true
 
 [[files]]
 file = "mods/hollin-0.1.0.jar"
-hash = "9da349b8c741a5147126c38db169dc86632657762448b2633b367e60e80a223a"
+hash = "6ec838b23b85427400af71102f8be6ef9511a32d00a9332e01fd3ecdacad097a"
 
 [[files]]
 file = "mods/hollin_arcano-0.1.0.jar"
@@ -1755,7 +1746,7 @@ hash = "ee5e7954427f0e70448102751b1bf8ef2a63267133d4e5fa3622f037025c0b1e"
 
 [[files]]
 file = "mods/hollin_asedio-0.1.0.jar"
-hash = "8c5d6429a4085de77a47b9a692eb982707932a2407238a8f56a190285cc86bdc"
+hash = "a94a6721fa555f2f48e04962552e0332bd6d9d9abafa1c39176ee65ed9cc3936"
 
 [[files]]
 file = "mods/hollin_ciencia-0.1.0.jar"
@@ -1763,19 +1754,19 @@ hash = "f7e83e74296fd987a7af62bbba1ce70c2ee1f7fbe5c95e0fa6740f77378e1796"
 
 [[files]]
 file = "mods/hollin_compania-0.1.0.jar"
-hash = "058e71276f1c8539344552dfe932eac2c62a967154294d6b0339b8fc8843e6ff"
+hash = "6fdd0c4a9b1aeb1a70ded049ad2c47c63904ead4e899349c2beb56b400725ef8"
 
 [[files]]
 file = "mods/hollin_facciones-0.1.0.jar"
-hash = "f80a1bb1407d7c7a0e994559534e7d700d3b2eea67f76de2ab70b897d9785368"
+hash = "c191e025c4e986768b53f4e230b856a4182b40b612b69e89ab3e5288fffc9cc5"
 
 [[files]]
 file = "mods/hollin_gente-0.1.0.jar"
-hash = "d61592cdd52a0463c789156ee8f3fe10e26988b1ad05d47affda7b678b3654f5"
+hash = "a25c767cc2672a8928b80b4d095ae6f05897f6b93fa34f36f8ab21a070fbc710"
 
 [[files]]
 file = "mods/hollin_lazos-0.1.0.jar"
-hash = "6ed50d540facc2af04f1ca1d6b43875bb5c442479e482b1d1d4bcea95743c3f4"
+hash = "aebbf0d2c0a99703f21c05b8da5193eab5e11b961992ce602052a79c84f83490"
 
 [[files]]
 file = "mods/hollin_metales-0.1.0.jar"
@@ -2161,11 +2152,6 @@ metafile = true
 [[files]]
 file = "mods/searchables.pw.toml"
 hash = "7c7cc63291d48f58357e3c271dd77f8914374ca90778ba70256c78da29439dc0"
-metafile = true
-
-[[files]]
-file = "mods/serene-seasons.pw.toml"
-hash = "04cd2d08689c7195f1532d5699ac03b191605db60623f59715a44f01e534b846"
 metafile = true
 
 [[files]]
