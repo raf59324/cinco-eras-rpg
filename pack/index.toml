@@ -1738,7 +1738,7 @@ metafile = true
 
 [[files]]
 file = "mods/hollin-0.1.0.jar"
-hash = "6ec838b23b85427400af71102f8be6ef9511a32d00a9332e01fd3ecdacad097a"
+hash = "c2bfa93a6059c9690e362901d0dd849a1c0ac8c8e743de3c8eaaf7cb9d57ad02"
 
 [[files]]
 file = "mods/hollin_arcano-0.1.0.jar"
@@ -1762,11 +1762,11 @@ hash = "3fe17282233a42f0c734d8e25f403096b52b8e767c63abf1188223e8b11c1f1e"
 
 [[files]]
 file = "mods/hollin_gente-0.1.0.jar"
-hash = "0f4b480d6d6fbd33aec621c04f23f8746d7a75c4c324578a4f8cdfbabc953ba6"
+hash = "a30249a9ecd0af543fb891c57d1ec542e8cacc07887f0507d4b37dfa75fd9541"
 
 [[files]]
 file = "mods/hollin_lazos-0.1.0.jar"
-hash = "8c1d5b95e162e2a1a9ae0b5ce681870304f5a366b100ca314e51553e763b4a48"
+hash = "3d09d2c6d789db706d2a1a7a9513588ba9a98fbf0c638e0472575a3889ea4cca"
 
 [[files]]
 file = "mods/hollin_metales-0.1.0.jar"
@@ -1778,7 +1778,7 @@ hash = "2a5830b5948dab223cf273705d1be96b0ecfeecf69ee7e6756d7405a1fa65b06"
 
 [[files]]
 file = "mods/hollin_rutas-0.1.0.jar"
-hash = "b1f04ab9090b2771d0b0c24b59118ab034a61d893a5d5e94858232e01a872d1f"
+hash = "d65876b9a69fc27f23b199a08616d312033008187c5ac13755df924e572068af"
 
 [[files]]
 file = "mods/hollin_taberna-0.1.0.jar"
